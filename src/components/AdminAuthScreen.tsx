@@ -128,7 +128,7 @@ export const AdminAuthScreen: React.FC<AdminAuthScreenProps> = ({
           className="inline-flex items-center gap-1.5 text-xs font-semibold text-[var(--text-muted)] hover:text-[var(--accent-teal)] cursor-pointer"
         >
           <ArrowLeft className="w-3.5 h-3.5" />
-          <span>Back to GharShala</span>
+          <span>Back to GharShalaHub</span>
         </button>
 
         <div className="rounded-2xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] p-6 sm:p-8 space-y-6">
@@ -137,7 +137,7 @@ export const AdminAuthScreen: React.FC<AdminAuthScreenProps> = ({
               <ShieldCheck className="w-6 h-6" />
             </div>
             <p className="text-xs font-mono font-semibold text-[var(--accent-teal)] uppercase tracking-wider">
-              GharShala Operations Console
+              GharShalaHub Operations Console
             </p>
             <h1 className="font-display text-2xl font-bold text-[var(--text-main)]">
               {checkingStatus

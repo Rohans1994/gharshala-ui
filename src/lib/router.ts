@@ -149,7 +149,7 @@ export function buildTitle(route: RouteState, ctx: Pick<RouteContext, 'isParentL
   let page = SCREEN_ROUTES[route.screen].title;
   if (route.screen === 'auth' && ctx.isParentLoggedIn) page = 'Parent Account';
   if (route.screen === 'dashboard') page = `${DASHBOARD_TAB_TITLES[route.dashboardTab]} · Family Dashboard`;
-  return route.screen === 'landing' ? `GharShala — ${page}` : `${page} · GharShala`;
+  return route.screen === 'landing' ? `GharShalaHub — ${page}` : `${page} · GharShalaHub`;
 }
 
 const PARENT_SCREENS: ReadonlySet<AppScreen> = new Set(['auth', 'consent', 'children', 'dashboard']);

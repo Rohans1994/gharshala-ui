@@ -95,7 +95,7 @@ const SEQUENTIAL_CHALLENGE_SOLUTIONS = [
       'Children internalize guilt/perfectionism when parents quit careers, and miss coping skills for external authority or boredom.',
     gharshalaSolution: 'Dual-Career Preservation + External Workshop Mentors',
     mechanismDetail:
-      'Because GharShala plans around full-time office & commute blocks, parents keep their careers and identity—while Saturday cohorts expose kids to external mentors, rules, and group deadlines.',
+      'Because GharShalaHub plans around full-time office & commute blocks, parents keep their careers and identity—while Saturday cohorts expose kids to external mentors, rules, and group deadlines.',
   },
   {
     number: '03',
@@ -311,7 +311,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({
             <div className="lg:col-span-6 flex flex-col justify-between">
               <div>
                 <div className="flex flex-wrap items-center gap-2 text-xs font-mono font-semibold text-[var(--accent-teal)] mb-3">
-                  <span>What Is GharShala</span>
+                  <span>What Is GharShalaHub</span>
                   <span aria-hidden="true">·</span>
                   <span>NIOS &amp; OBE Aligned</span>
                   <span aria-hidden="true">·</span>
@@ -326,7 +326,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({
                 </h1>
 
                 <p className="text-sm sm:text-base text-[var(--text-muted)] leading-relaxed mb-4">
-                  <strong className="text-[var(--text-main)]">GharShala</strong> (literally{' '}
+                  <strong className="text-[var(--text-main)]">GharShalaHub</strong> (literally{' '}
                   <em>“Home School”</em>) is a guided home-education operating system for Indian
                   families—starting in Mumbai—who want deep, joyful, stress-free learning at home
                   without either parent having to quit their career or invent a curriculum from
@@ -344,7 +344,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({
                 </p>
                 <p className="text-sm sm:text-[15px] text-[var(--text-muted)] leading-relaxed">
                   Every year, parents spend lakhs on admission, fees, transport and tuition, and
-                  still worry whether their child is really learning. GharShala helps working
+                  still worry whether their child is really learning. GharShalaHub helps working
                   parents homeschool with confidence: a NIOS-recognised path, a timetable that fits
                   your job, trusted tutors, and real-world workshops near you, from pottery to
                   football. Less money on buildings. More time and attention for your child.
@@ -369,7 +369,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({
                     <div className="w-full h-full flex flex-col items-center justify-center p-8 text-center">
                       <BookOpen className="w-10 h-10 text-[var(--accent-teal)] mb-2" />
                       <p className="font-display font-bold text-base text-[var(--text-main)]">
-                        GharShala Home Learning Workspace
+                        GharShalaHub Home Learning Workspace
                       </p>
                     </div>
                   )}
@@ -404,7 +404,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({
 
                 <div className="p-4 sm:p-5 bg-[var(--bg-surface)] border-t border-[var(--border-subtle)]">
                   <p className="text-sm text-[var(--text-muted)] leading-relaxed">
-                    Instead of unstructured tuition or rigid school commutes, GharShala pairs
+                    Instead of unstructured tuition or rigid school commutes, GharShalaHub pairs
                     official{' '}
                     <strong className="text-[var(--text-main)]">
                       National Institute of Open Schooling (NIOS)
@@ -479,7 +479,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({
                     01 · Official Academic &amp; Certification Framework
                   </p>
                   <h2 className="font-display text-xl sm:text-2xl font-bold text-[var(--text-main)] mb-2.5">
-                    How GharShala Follows NIOS &amp; OBE Step by Step
+                    How GharShalaHub Follows NIOS &amp; OBE Step by Step
                   </h2>
                   <p className="text-sm text-[var(--text-muted)] leading-relaxed mb-4">
                     Homeschooling is 100% legal in India under the Right to Education (RTE) framework,
@@ -549,11 +549,11 @@ export const LandingPage: React.FC<LandingPageProps> = ({
                     02 · Built for working parents &amp; shared caregiving
                   </p>
                   <h2 className="font-display text-xl sm:text-2xl font-bold text-[var(--text-main)] mb-2.5">
-                    How GharShala Helps Busy Working Parents Succeed
+                    How GharShalaHub Helps Busy Working Parents Succeed
                   </h2>
                   <p className="text-sm text-[var(--text-muted)] leading-relaxed mb-4">
                     Most working couples assume homeschooling requires one parent to leave their job.
-                    GharShala removes that trade-off by planning around real office, commute, and
+                    GharShalaHub removes that trade-off by planning around real office, commute, and
                     family support schedules.
                   </p>
 
@@ -824,13 +824,13 @@ export const LandingPage: React.FC<LandingPageProps> = ({
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8">
           <div className="max-w-3xl">
             <p className="text-xs font-mono font-semibold text-[var(--accent-teal)] tracking-wide mb-2">
-              How GharShala helps · Challenges 01–06
+              How GharShalaHub helps · Challenges 01–06
             </p>
             <h2 className="font-display text-2xl sm:text-3xl font-bold text-[var(--text-main)] mb-2">
-              How GharShala Systematically Solves the 6 Core Homeschooling Challenges
+              How GharShalaHub Systematically Solves the 6 Core Homeschooling Challenges
             </h2>
             <p className="text-sm sm:text-base text-[var(--text-muted)] leading-relaxed">
-              Unstructured homeschooling often fails when one parent bears the entire teaching load, quits their job, or struggles with advanced STEM labs and peer socialization. Here is how GharShala solves all six challenges step by step.
+              Unstructured homeschooling often fails when one parent bears the entire teaching load, quits their job, or struggles with advanced STEM labs and peer socialization. Here is how GharShalaHub solves all six challenges step by step.
             </p>
           </div>
 
@@ -910,7 +910,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({
                 Challenge by challenge
               </p>
               <h3 className="font-display text-lg sm:text-2xl font-bold text-[var(--text-main)]">
-                Every Homeschooling Challenge Matched to Its GharShala Solution
+                Every Homeschooling Challenge Matched to Its GharShalaHub Solution
               </h3>
             </div>
             <span className="text-xs font-mono tabular-nums text-[var(--text-muted)] shrink-0">
@@ -944,7 +944,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({
 
                 <div className="pt-3.5 mt-1">
                   <p className="text-xs font-mono font-semibold text-[var(--accent-teal)] mb-1">
-                    GharShala Solution: {item.gharshalaSolution}
+                    GharShalaHub Solution: {item.gharshalaSolution}
                   </p>
                   <p className="text-xs text-[var(--text-main)] leading-relaxed">
                     {item.mechanismDetail}
@@ -968,7 +968,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({
                 How Every Week Balances Core Subjects &amp; Hands-On Discovery
               </h2>
               <p className="text-sm sm:text-base text-[var(--text-muted)] leading-relaxed">
-                Explore how GharShala’s planner places core subjects into parent windows, independent practice into helper-covered hours, and collaborative projects into weekends.
+                Explore how GharShalaHub’s planner places core subjects into parent windows, independent practice into helper-covered hours, and collaborative projects into weekends.
               </p>
             </div>
 

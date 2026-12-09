@@ -792,7 +792,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
             <div className="rounded-2xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
               <div>
                 <p className="text-xs font-mono font-semibold text-[var(--accent-teal)] uppercase tracking-wider">
-                  GharShala Admin Console
+                  GharShalaHub Admin Console
                   {' · Live'}
                 </p>
                 <h1 className="font-display text-xl sm:text-2xl font-bold text-[var(--text-main)] mt-0.5">

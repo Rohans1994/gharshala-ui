@@ -442,7 +442,7 @@ export default function App() {
     return (
       <div className="gs-clay min-h-screen bg-[var(--bg-canvas)] flex items-center justify-center p-6">
         <p className="text-sm font-medium text-[var(--text-main)]">
-          Loading GharShala workspace...
+          Loading GharShalaHub workspace...
         </p>
       </div>
     );
@@ -992,10 +992,10 @@ export default function App() {
               <GharShalaLogo className="w-9 h-9 shrink-0" />
               <div>
                 <p className="font-semibold text-[var(--text-main)]">
-                  GharShala · Mumbai Working-Parent Homeschooling Companion
+                  GharShalaHub · Mumbai Working-Parent Homeschooling Companion
                 </p>
                 <p className="mt-1">
-                  NIOS Board Only · GharShala is not a school; NIOS (Govt. of India) conducts exams and issues official certificates.
+                  NIOS Board Only · GharShalaHub is not a school; NIOS (Govt. of India) conducts exams and issues official certificates.
                 </p>
               </div>
             </div>

@@ -510,7 +510,7 @@ export const TimetableGrid: React.FC<TimetableGridProps> = ({
   const handleCopyWhatsAppSummary = async () => {
     try {
       await navigator.clipboard.writeText(
-        `GharShala NIOS Timetable (${childName}): ${computedSummary}`
+        `GharShalaHub NIOS Timetable (${childName}): ${computedSummary}`
       );
       setCopiedWhatsApp(true);
       setTimeout(() => setCopiedWhatsApp(false), 2500);
@@ -924,7 +924,7 @@ export const TimetableGrid: React.FC<TimetableGridProps> = ({
             {/* Right Brand & Curriculum Lockup */}
             <div className="flex flex-col md:items-end shrink-0">
               <span className="font-display text-lg sm:text-xl font-extrabold text-[#0B2545] tracking-tight">
-                GharShala Kids
+                GharShalaHub Kids
               </span>
               <span className="text-xs font-bold text-[#0D4A3E] bg-white/80 px-2.5 py-0.5 rounded-md mt-0.5">
                 NIOS study material · English medium

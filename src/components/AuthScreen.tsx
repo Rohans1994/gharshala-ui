@@ -773,7 +773,7 @@ export const AuthScreen: React.FC<AuthScreenProps> = ({
         {/* Card Header */}
         <div className="mb-6 text-center sm:text-left">
           <p className="text-xs font-semibold text-[var(--accent-teal)] tracking-wide mb-1">
-            GharShala · Mumbai Parent Portal
+            GharShalaHub · Mumbai Parent Portal
           </p>
           <h1 className="font-display text-2xl font-bold text-[var(--text-main)]">
             {authMode === 'login'
@@ -1292,7 +1292,7 @@ export const AuthScreen: React.FC<AuthScreenProps> = ({
               onClick={onBackToLanding}
               className="text-xs font-medium text-[var(--text-muted)] hover:text-[var(--accent-teal)] cursor-pointer"
             >
-              ← Back to GharShala overview & FAQs
+              ← Back to GharShalaHub overview & FAQs
             </button>
             {onSwitchToTutorAuth && (
               <button

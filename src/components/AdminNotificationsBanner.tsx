@@ -71,7 +71,7 @@ export const AdminNotificationsBanner: React.FC<AdminNotificationsBannerProps> =
 
   return (
     <section
-      aria-label="GharShala Admin Notifications"
+      aria-label="GharShalaHub Admin Notifications"
       className="rounded-2xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] overflow-hidden"
     >
       <button
@@ -85,7 +85,7 @@ export const AdminNotificationsBanner: React.FC<AdminNotificationsBannerProps> =
           </div>
           <div className="min-w-0">
             <p className="text-xs sm:text-sm font-bold text-[var(--text-main)] truncate">
-              Announcements &amp; Messages from GharShala Admin
+              Announcements &amp; Messages from GharShalaHub Admin
             </p>
             <p className="text-[11px] font-mono tabular-nums text-[var(--text-muted)]">
               {unreadCount > 0

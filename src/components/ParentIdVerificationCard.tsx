@@ -14,7 +14,7 @@ const formatFileSize = (bytes: number) =>
   bytes >= 1024 * 1024 ? `${(bytes / (1024 * 1024)).toFixed(1)} MB` : `${Math.max(1, Math.round(bytes / 1024))} KB`;
 
 const STATUS_COPY: Record<ParentVerification['verificationStatus'], { label: string; className: string }> = {
-  verified: { label: 'Verified by GharShala', className: 'bg-emerald-50 text-emerald-700 border-emerald-200' },
+  verified: { label: 'Verified by GharShalaHub', className: 'bg-emerald-50 text-emerald-700 border-emerald-200' },
   pending: { label: 'Pending admin review', className: 'bg-amber-50 text-amber-800 border-amber-200' },
   rejected: { label: 'Rejected — please re-upload', className: 'bg-rose-50 text-rose-700 border-rose-200' },
   unverified: { label: 'Not verified yet', className: 'bg-[var(--bg-canvas)] text-[var(--text-muted)] border-[var(--border-subtle)]' },
@@ -102,7 +102,7 @@ export const ParentIdVerificationCard: React.FC = () => {
             <span>Identity Verification</span>
           </h2>
           <p className="text-xs text-[var(--text-muted)] max-w-2xl">
-            Upload a valid government ID. It is stored privately and only GharShala Admin can view it. Verified
+            Upload a valid government ID. It is stored privately and only GharShalaHub Admin can view it. Verified
             parents can join neighbourhood circles and meetups with other families.
           </p>
         </div>

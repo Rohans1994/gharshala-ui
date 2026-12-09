@@ -141,7 +141,7 @@ export const CommunityCirclesSection: React.FC<CommunityCirclesSectionProps> = (
         kind === 'leave'
           ? `You left ${circle.name}.`
           : now === 'pending'
-            ? 'Request sent. The GharShala team will review it shortly.'
+            ? 'Request sent. The GharShalaHub team will review it shortly.'
             : `Welcome to ${circle.name}!`,
     });
   };
@@ -206,7 +206,7 @@ export const CommunityCirclesSection: React.FC<CommunityCirclesSectionProps> = (
     }
     switch (circle.joinBlockedReason) {
       case 'removed':
-        return <span className="text-xs font-semibold text-rose-700">Removed by the GharShala team</span>;
+        return <span className="text-xs font-semibold text-rose-700">Removed by the GharShalaHub team</span>;
       case 'blocked':
         return <span className="text-xs font-semibold text-rose-700">Account restricted. Please contact support</span>;
       case 'id_pending':

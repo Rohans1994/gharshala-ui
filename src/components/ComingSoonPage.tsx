@@ -173,7 +173,7 @@ const ANSWERED_QUESTIONS: { question: string; answer: string }[] = [
   {
     question: 'Who teaches maths when both of us are at the office?',
     answer:
-      'You do, just never during office hours. GharShala puts parent-led lessons before work and in the evening, gives midday blocks to a grandparent or helper if you have one, and fills the rest with independent study from the NIOS book. For a subject you would rather hand over, you can book a tutor.',
+      'You do, just never during office hours. GharShalaHub puts parent-led lessons before work and in the evening, gives midday blocks to a grandparent or helper if you have one, and fills the rest with independent study from the NIOS book. For a subject you would rather hand over, you can book a tutor.',
   },
   {
     question: 'What does a Saturday look like when weekends hold projects, not drills?',
@@ -191,7 +191,7 @@ const ANSWERED_QUESTIONS: { question: string; answer: string }[] = [
 const LAUNCH_QUESTIONS = [
   'How do we register our child with NIOS, and when are the exams?',
   'Can our child learn alongside other homeschooled children nearby?',
-  'What will GharShala cost?',
+  'What will GharShalaHub cost?',
 ];
 
 // ---- Shared sign-up state ---------------------------------------------------------------------
@@ -232,7 +232,7 @@ function Countdown({ tone }: { tone: 'dark' | 'light' }) {
     <div
       className="flex items-end gap-2 sm:gap-3"
       role="timer"
-      aria-label={`${parts.days} days, ${parts.hours} hours and ${parts.minutes} minutes until GharShala opens`}
+      aria-label={`${parts.days} days, ${parts.hours} hours and ${parts.minutes} minutes until GharShalaHub opens`}
     >
       {units.map(([label, value]) => (
         <div
@@ -594,7 +594,7 @@ function WaitlistForm({ tone, signup }: { tone: 'dark' | 'light'; signup: Signup
         )}
       </div>
       <p id={`${fieldId}-note`} className={`text-xs ${dark ? 'text-white/60' : 'text-[var(--text-muted)]'}`}>
-        We’ll only email you about the GharShala launch. No spam.
+        We’ll only email you about the GharShalaHub launch. No spam.
       </p>
     </form>
   );
@@ -835,7 +835,7 @@ export const ComingSoonPage: React.FC<ComingSoonPageProps> = ({ onSignIn }) => {
         <div className="relative z-10 max-w-6xl w-full mx-auto px-4 sm:px-6 lg:px-8 pt-5 flex items-center justify-between">
           <span className="inline-flex items-center gap-2.5">
             <GharShalaLogo className="w-9 h-9 shrink-0" />
-            <span className="font-display font-extrabold text-lg tracking-tight text-white">GharShala</span>
+            <span className="font-display font-extrabold text-lg tracking-tight text-white">GharShalaHub</span>
           </span>
           <button
             type="button"
@@ -868,7 +868,7 @@ export const ComingSoonPage: React.FC<ComingSoonPageProps> = ({ onSignIn }) => {
                 className="cs-rise mt-5 text-base sm:text-lg text-white/85 leading-relaxed max-w-lg"
                 style={{ '--cs-delay': '180ms' } as React.CSSProperties}
               >
-                For working parents choosing NIOS homeschooling. Tell us when you’re both busy, and GharShala plans
+                For working parents choosing NIOS homeschooling. Tell us when you’re both busy, and GharShalaHub plans
                 your child’s whole week around it. We can’t wait to show you how.
               </p>
 
@@ -1049,7 +1049,7 @@ export const ComingSoonPage: React.FC<ComingSoonPageProps> = ({ onSignIn }) => {
       </main>
 
       <footer className="border-t border-[var(--border-subtle)] py-6 text-center text-xs text-[var(--text-muted)]">
-        © {new Date().getFullYear()} GharShala · NIOS homeschooling for working parents
+        © {new Date().getFullYear()} GharShalaHub · NIOS homeschooling for working parents
       </footer>
     </div>
   );

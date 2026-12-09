@@ -462,7 +462,7 @@ export const NiosCentersPage: React.FC<NiosCentersPageProps> = ({
           onClick={onBackToLanding}
           className="inline-flex items-center gap-2 text-xs sm:text-sm font-semibold text-[var(--accent-teal)] hover:underline cursor-pointer"
         >
-          <span aria-hidden="true">←</span> Back to GharShala Home
+          <span aria-hidden="true">←</span> Back to GharShalaHub Home
         </button>
 
         <div className="flex flex-wrap items-center gap-2.5">

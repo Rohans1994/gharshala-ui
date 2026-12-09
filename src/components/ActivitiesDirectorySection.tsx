@@ -1226,7 +1226,7 @@ export const ActivitiesDirectorySection: React.FC<
                           </span>
                           {item.verification_status === 'verified' ? (
                             <span
-                              title="Identity verified by GharShala Admin"
+                              title="Identity verified by GharShalaHub Admin"
                               className="inline-flex items-center gap-0.5 text-[11px] font-semibold text-emerald-700"
                             >
                               <BadgeCheck className="w-4 h-4 fill-emerald-600 text-white shrink-0" />
@@ -1234,7 +1234,7 @@ export const ActivitiesDirectorySection: React.FC<
                             </span>
                           ) : (
                             <span
-                              title="Identity not yet verified by GharShala Admin"
+                              title="Identity not yet verified by GharShalaHub Admin"
                               className="inline-flex items-center gap-0.5 text-[11px] font-semibold text-amber-700"
                             >
                               <AlertCircle className="w-3.5 h-3.5 shrink-0" />

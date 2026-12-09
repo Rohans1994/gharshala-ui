@@ -331,7 +331,7 @@ export const HomeschoolingChallengesPage: React.FC<HomeschoolingChallengesPagePr
                 <div className="mt-6 pt-4 border-t border-[var(--border-subtle)] bg-[var(--bg-canvas)]/60 -mx-6 -mb-6 p-5 rounded-b-xl">
                   <div className="flex items-center gap-1.5 text-[11px] font-mono font-semibold uppercase tracking-wider text-[var(--accent-teal)] mb-1">
                     <ShieldAlert className="w-3.5 h-3.5 shrink-0" />
-                    <span>GharShala Safeguard for Challenge {challenge.index}</span>
+                    <span>GharShalaHub Safeguard for Challenge {challenge.index}</span>
                   </div>
                   <p className="text-xs text-[var(--text-main)] leading-relaxed">
                     {challenge.householdSafeguard}

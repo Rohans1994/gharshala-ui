@@ -161,7 +161,7 @@ export const HostCirclePanel: React.FC<{ circleId: string }> = ({ circleId }) =>
         </ul>
         <p className="text-xs text-[var(--text-muted)] inline-flex items-start gap-1.5">
           <Info className="w-3.5 h-3.5 shrink-0 mt-0.5" aria-hidden="true" />
-          Only the GharShala team can remove members. If someone breaks the guidelines, report them from their post or
+          Only the GharShalaHub team can remove members. If someone breaks the guidelines, report them from their post or
           comment.
         </p>
       </section>

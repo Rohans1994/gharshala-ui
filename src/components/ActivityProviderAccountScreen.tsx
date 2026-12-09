@@ -887,7 +887,7 @@ export const ActivityProviderAccountScreen: React.FC<
                     onChange={(e) => setBookingEnabled(e.target.checked)}
                     className="w-4 h-4 accent-[var(--accent-teal)] cursor-pointer"
                   />
-                  <span>Enable instant parent slot booking on GharShala</span>
+                  <span>Enable instant parent slot booking on GharShalaHub</span>
                 </label>
                 <label className="inline-flex items-center gap-2 text-xs font-semibold text-[var(--text-main)] cursor-pointer">
                   <input
@@ -1506,7 +1506,7 @@ export const ActivityProviderAccountScreen: React.FC<
                 </h2>
                 <p className="text-xs text-[var(--text-muted)]">
                   Upload a valid government ID of the owner. It is stored privately and only
-                  GharShala Admin can view it. Once approved, a Verified tick appears on your
+                  GharShalaHub Admin can view it. Once approved, a Verified tick appears on your
                   activity card in the Parent Dashboard.
                 </p>
               </div>

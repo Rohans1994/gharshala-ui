@@ -86,7 +86,7 @@ export const INDIA_HOMESCHOOL_FAQS_2025: ComprehensiveFaqItem[] = [
     detailedPoints: [
       'NIOS (National Institute of Open Schooling): The largest open schooling board in the world, run by the Government of India. Offers Open Basic Education (OBE Levels A, B, C equivalent to Classes 3, 5, 8) and Secondary (Class 10) & Senior Secondary (Class 12) certificates.',
       'Flexible NIOS Features: Students can mix STEM, humanities, and vocational subjects, take exams in April/October cycles or via On-Demand Examinations (ODE), and accumulate credits over 5 years.',
-      'GharShala Focus: GharShala is built specifically around the NIOS pathway for Mumbai families. (Note: GharShala is a planning platform, not a school; NIOS issues all certificates.)',
+      'GharShalaHub Focus: GharShalaHub is built specifically around the NIOS pathway for Mumbai families. (Note: GharShalaHub is a planning platform, not a school; NIOS issues all certificates.)',
     ],
     actionTip:
       'Minimum age for NIOS Secondary (Class 10) registration is 14 years. Younger learners follow NCERT/NIOS OBE foundations without board exam pressure.',
@@ -105,7 +105,7 @@ export const INDIA_HOMESCHOOL_FAQS_2025: ComprehensiveFaqItem[] = [
       '4. Connect with Communities & Digital Tools: Pair free digital platforms (Khan Academy, NCERT ePathshala, DIKSHA) with neighbourhood sports batches and parent groups.',
     ],
     actionTip:
-      'Use GharShala’s 10-question check to generate your conflict-free weekly timetable in under 10 minutes.',
+      'Use GharShalaHub’s 10-question check to generate your conflict-free weekly timetable in under 10 minutes.',
   },
   {
     id: 'time-needed',
@@ -136,7 +136,7 @@ export const INDIA_HOMESCHOOL_FAQS_2025: ComprehensiveFaqItem[] = [
       'Active parent communities across Mumbai (Andheri, Bandra, Powai, Dadar, Thane, Navi Mumbai) host weekly park meetups and group science labs.',
     ],
     actionTip:
-      'In the activities question of our quiz, pick the sports and hobby classes you want your child to attend—GharShala’s planner books those activity slots first.',
+      'In the activities question of our quiz, pick the sports and hobby classes you want your child to attend—GharShalaHub’s planner books those activity slots first.',
   },
   {
     id: 'hybrid-and-pods',
@@ -181,7 +181,7 @@ export const INDIA_HOMESCHOOL_FAQS_2025: ComprehensiveFaqItem[] = [
       'Unschooling / Child-Led: Allowing curiosity and real-world problem solving to drive daily exploration before transitioning to formal exam prep in middle/high school.',
     ],
     actionTip:
-      'GharShala keeps weekends for projects, not drills, plus a Sunday Buffer Half-Day so learning stays joyful.',
+      'GharShalaHub keeps weekends for projects, not drills, plus a Sunday Buffer Half-Day so learning stays joyful.',
   },
   {
     id: 'return-to-school',
@@ -304,7 +304,7 @@ export const FaqPage: React.FC<FaqPageProps> = ({
               className="text-xs font-semibold text-[var(--text-muted)] hover:text-[var(--accent-teal)] inline-flex items-center gap-1.5 cursor-pointer"
             >
               <ArrowLeft className="w-4 h-4" />
-              <span>Back to GharShala Overview</span>
+              <span>Back to GharShalaHub Overview</span>
             </button>
           </div>
 

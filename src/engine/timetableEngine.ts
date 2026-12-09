@@ -3514,7 +3514,7 @@ export function generateTimetableIcs(
     'PRODID:-//GharShala//Mumbai NIOS Homeschool Timetable//EN',
     'CALSCALE:GREGORIAN',
     'METHOD:PUBLISH',
-    `X-WR-CALNAME:GharShala - ${childName} NIOS Timetable`,
+    `X-WR-CALNAME:GharShalaHub - ${childName} NIOS Timetable`,
     `X-WR-CALDESC:${oneLineSummary}`,
   ];
 
@@ -3557,7 +3557,7 @@ export function buildWhatsAppShareUrl(
   });
 
   const text = [
-    `*GharShala NIOS Weekly Timetable — ${childName}*`,
+    `*GharShalaHub NIOS Weekly Timetable — ${childName}*`,
     `Summary: ${oneLineSummary}`,
     '',
     ...sampleLines,

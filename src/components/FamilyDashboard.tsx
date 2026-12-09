@@ -2845,7 +2845,7 @@ export const FamilyDashboard: React.FC<FamilyDashboardProps> = ({
                             Feature in development
                           </p>
                           <h3 className="font-display text-xl sm:text-2xl font-bold text-[var(--text-main)]">
-                            Coming soon to GharShala
+                            Coming soon to GharShalaHub
                           </h3>
                           <p className="text-sm text-[var(--text-muted)] leading-relaxed">
                             {comingSoon.message}

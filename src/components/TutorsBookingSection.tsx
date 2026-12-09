@@ -1270,7 +1270,7 @@ export const TutorsBookingSection: React.FC<TutorsBookingSectionProps> = ({
                         <span>{tutor.name}</span>
                         {tutor.adminVerifiedCredentials ? (
                           <span
-                            title="Credentials verified by GharShala Admin"
+                            title="Credentials verified by GharShalaHub Admin"
                             className="inline-flex items-center gap-1 text-xs font-sans font-semibold text-emerald-700"
                           >
                             <BadgeCheck className="w-4 h-4 fill-emerald-600 text-white shrink-0" />
@@ -1278,7 +1278,7 @@ export const TutorsBookingSection: React.FC<TutorsBookingSectionProps> = ({
                           </span>
                         ) : (
                           <span
-                            title="Credentials not yet verified by GharShala Admin"
+                            title="Credentials not yet verified by GharShalaHub Admin"
                             className="inline-flex items-center gap-1 text-xs font-sans font-semibold text-amber-700"
                           >
                             <AlertCircle className="w-3.5 h-3.5 shrink-0" />
@@ -1548,7 +1548,7 @@ export const TutorsBookingSection: React.FC<TutorsBookingSectionProps> = ({
                     <span>{bookingTutor.name}</span>
                     {bookingTutor.adminVerifiedCredentials ? (
                       <span
-                        title="Credentials verified by GharShala Admin"
+                        title="Credentials verified by GharShalaHub Admin"
                         className="inline-flex items-center gap-1 text-xs font-sans font-semibold text-emerald-700"
                       >
                         <BadgeCheck className="w-4 h-4 fill-emerald-600 text-white shrink-0" />
@@ -1556,7 +1556,7 @@ export const TutorsBookingSection: React.FC<TutorsBookingSectionProps> = ({
                       </span>
                     ) : (
                       <span
-                        title="Credentials not yet verified by GharShala Admin"
+                        title="Credentials not yet verified by GharShalaHub Admin"
                         className="inline-flex items-center gap-1 text-xs font-sans font-semibold text-amber-700"
                       >
                         <AlertCircle className="w-3.5 h-3.5 shrink-0" />

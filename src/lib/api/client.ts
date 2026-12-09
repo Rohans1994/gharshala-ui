@@ -118,7 +118,7 @@ export async function apiRequest<T = unknown>(path: string, options: RequestOpti
       aborted ? 'TIMEOUT' : 'NETWORK_ERROR',
       aborted
         ? 'The server took too long to respond. Please try again.'
-        : 'Unable to reach the GharShala server. Please check your connection and try again.'
+        : 'Unable to reach the GharShalaHub server. Please check your connection and try again.'
     );
   } finally {
     clearTimeout(timeout);

@@ -131,7 +131,7 @@ const BOARD_PROFILES: BoardSummaryRow[] = [
       'More time for sports, arts, projects and family.',
     ],
     thingsToThinkAbout: [
-      'Needs steady parent involvement and planning (this is where GharShala helps).',
+      'Needs steady parent involvement and planning (this is where GharShalaHub helps).',
       'Social life has to be planned through groups, classes and pods.',
       'Board registration starts at age 14; earlier years are your own plan, with optional NIOS checkpoints.',
     ],
@@ -327,7 +327,7 @@ const HONEST_ADVICE_POINTS = [
   },
   {
     label: 'Flexibility & Personalised Path',
-    text: 'If you want flexibility, lower cost and a personalised path, NIOS homeschooling is a real, recognised choice, and GharShala gives you the plan, community and support to do it well.',
+    text: 'If you want flexibility, lower cost and a personalised path, NIOS homeschooling is a real, recognised choice, and GharShalaHub gives you the plan, community and support to do it well.',
   },
   {
     label: 'Global Universities',
@@ -362,7 +362,7 @@ export const WhichBoardPage: React.FC<WhichBoardPageProps> = ({
         <div className="gs-card rounded-2xl p-6 sm:p-9">
           <div className="pb-6 border-b border-[var(--border-subtle)]">
             <p className="text-xs font-mono text-[var(--accent-teal)] font-semibold mb-2">
-              GharShala Parent Decision Guide · Mumbai 2026 Approximate Figures
+              GharShalaHub Parent Decision Guide · Mumbai 2026 Approximate Figures
             </p>
             <h1 className="font-display text-2xl sm:text-4xl font-bold text-[var(--text-main)] text-balance max-w-3xl">
               Which board is right for my child?

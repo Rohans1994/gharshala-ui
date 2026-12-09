@@ -120,7 +120,7 @@ export interface TranslationStrings {
 
 export const TRANSLATIONS: Record<SupportedLocale, TranslationStrings> = {
   en: {
-    brandName: 'GharShala',
+    brandName: 'GharShalaHub',
     nav: {
       faq: 'NIOS FAQs',
       howItWorks: 'How It Works',
@@ -138,7 +138,7 @@ export const TRANSLATIONS: Record<SupportedLocale, TranslationStrings> = {
       primaryCta: 'Take the 10-minute check',
       secondaryCta: 'Read the 4 Essential FAQs',
       disclaimer:
-        'GharShala is a family planning and learning companion platform—not a school. Official board examinations and certificates are issued exclusively by NIOS (National Institute of Open Schooling, Govt. of India).',
+        'GharShalaHub is a family planning and learning companion platform—not a school. Official board examinations and certificates are issued exclusively by NIOS (National Institute of Open Schooling, Govt. of India).',
       howItWorksTitle: 'Designed around real Mumbai workdays and commutes',
       howItWorksSubtitle:
         'Whether you commute on the Western Line, work hybrid shifts in BKC, or share mentoring with grandparents, we map out when and how learning actually happens.',
@@ -185,7 +185,7 @@ export const TRANSLATIONS: Record<SupportedLocale, TranslationStrings> = {
           shortAnswer:
             'NIOS (National Institute of Open Schooling), an autonomous institution under the Ministry of Education, Govt. of India, issues the official mark sheet and certificate.',
           detailedPoints: [
-            'GharShala is not a school and does not issue certificates. NIOS certifies your child directly.',
+            'GharShalaHub is not a school and does not issue certificates. NIOS certifies your child directly.',
             'NIOS Secondary (Class 10) and Senior Secondary (Class 12) certificates carry the exact same legal weight as CBSE, ICSE, and Maharashtra State Board.',
             'Recognized for FYJC admissions across Mumbai colleges, as well as JEE, NEET, CUET, and international universities.',
           ],
@@ -211,7 +211,7 @@ export const TRANSLATIONS: Record<SupportedLocale, TranslationStrings> = {
           detailedPoints: [
             'Instead of sitting silently at a desk for 6 hours, your child has the energy for evening football, classical music, swimming, or theatre batches in your locality.',
             'Mumbai has active homeschooling parent groups across Bandra, Andheri, Powai, Thane, Dadar, and Navi Mumbai.',
-            'GharShala’s planner protects your child’s fixed sports and activity hours first so peer time is never compromised.',
+            'GharShalaHub’s planner protects your child’s fixed sports and activity hours first so peer time is never compromised.',
           ],
         },
       ],
@@ -236,10 +236,10 @@ export const TRANSLATIONS: Record<SupportedLocale, TranslationStrings> = {
       kicker: 'Mandatory Child Data Safeguard',
       title: 'Parental Consent & Family Privacy Agreement',
       subtitle:
-        'Before adding your child’s learning profile, please review and confirm how GharShala protects your family’s data.',
+        'Before adding your child’s learning profile, please review and confirm how GharShalaHub protects your family’s data.',
       versionCode: 'v1.0-2026-11',
       versionText:
-        'I am the parent or legal guardian of the child profile(s) being added. I understand that GharShala is a planning platform (not a school), that NIOS issues all official board certificates, that my child will never have a separate login or direct messaging, and I consent to storing my child’s name, date of birth, class level, and study schedule strictly under my parent-owned account.',
+        'I am the parent or legal guardian of the child profile(s) being added. I understand that GharShalaHub is a planning platform (not a school), that NIOS issues all official board certificates, that my child will never have a separate login or direct messaging, and I consent to storing my child’s name, date of birth, class level, and study schedule strictly under my parent-owned account.',
       clauses: [
         {
           title: '1. Zero Child Logins or Messaging',
@@ -308,7 +308,7 @@ export const TRANSLATIONS: Record<SupportedLocale, TranslationStrings> = {
   },
   hi: {
     // Ready fallback mirroring 'en' structure so Hindi strings can be populated seamlessly
-    brandName: 'घरशाला (GharShala)',
+    brandName: 'घरशाला (GharShalaHub)',
     nav: {
       faq: 'NIOS सामान्य प्रश्न',
       howItWorks: 'यह कैसे काम करता है',
@@ -423,7 +423,7 @@ export const TRANSLATIONS: Record<SupportedLocale, TranslationStrings> = {
     },
   },
   mr: {
-    brandName: 'घरशाळा (GharShala)',
+    brandName: 'घरशाळा (GharShalaHub)',
     nav: {
       faq: 'NIOS प्रश्नोत्तरे',
       howItWorks: 'हे कसे चालते',

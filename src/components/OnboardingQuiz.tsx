@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import {
   ArrowLeft,
   ArrowRight,
@@ -10,6 +10,7 @@ import {
   Calendar,
   ChevronDown,
   ChevronUp,
+  Lock,
 } from 'lucide-react';
 import { TranslationStrings } from '../i18n/translations.ts';
 import {
@@ -287,6 +288,17 @@ export const OnboardingQuiz: React.FC<OnboardingQuizProps> = ({
     };
   });
 
+  // A subject can be guided by only one parent: Parent A's choices are not available to Parent B.
+  // If Parent A takes a subject Parent B already had (going back, or saved answers), Parent B loses it.
+  useEffect(() => {
+    setQuiz((prev) => {
+      const takenByA = new Set(prev.parentA.subjectsComfortable.map((s) => s.toLowerCase()));
+      const parentBSubjects = prev.parentB.subjectsComfortable.filter((s) => !takenByA.has(s.toLowerCase()));
+      if (parentBSubjects.length === prev.parentB.subjectsComfortable.length) return prev;
+      return { ...prev, parentB: { ...prev.parentB, subjectsComfortable: parentBSubjects } };
+    });
+  }, [quiz.parentA.subjectsComfortable]);
+
   const [newHelperRole, setNewHelperRole] = useState<
     'grandparent' | 'relative' | 'guardian' | 'tutor' | 'pod'
   >('grandparent');
@@ -375,8 +387,17 @@ export const OnboardingQuiz: React.FC<OnboardingQuizProps> = ({
   const renderGroupedSubjectSelector = (targetParent: 'parentA' | 'parentB') => {
     const selectedList = quiz[targetParent].subjectsComfortable;
     const customSubjects = quiz.customSubjects || [];
+    // On Parent B's step, subjects Parent A already guides are shown but cannot be selected.
+    const takenByParentA = new Set(
+      targetParent === 'parentB'
+        ? quiz.parentA.subjectsComfortable.map((s) => s.toLowerCase())
+        : []
+    );
+    const isTakenByParentA = (subjectLabel: string) => takenByParentA.has(subjectLabel.toLowerCase());
+    const takenByParentAText = `Guided by ${quiz.parentA.label}`;
 
     const handleToggleSubject = (subjectLabel: string) => {
+      if (isTakenByParentA(subjectLabel)) return;
       setQuiz((prev) => ({
         ...prev,
         [targetParent]: {
@@ -441,25 +462,32 @@ export const OnboardingQuiz: React.FC<OnboardingQuizProps> = ({
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
                 {visibleSubjects.map((item) => {
-                  const selected = selectedList.includes(item.label);
+                  const takenByA = isTakenByParentA(item.label);
+                  const selected = !takenByA && selectedList.includes(item.label);
                   return (
                     <button
                       key={item.code}
                       type="button"
                       onClick={() => handleToggleSubject(item.label)}
-                      className={`min-h-[52px] px-3.5 py-2.5 rounded-xl border text-left font-semibold text-sm flex items-center justify-between gap-2 transition-all cursor-pointer ${
-                        selected
-                          ? 'bg-[var(--accent-teal)] text-white border-[var(--accent-teal)]'
-                          : 'bg-[var(--bg-canvas)] text-[var(--text-main)] border-[var(--border-subtle)] hover:border-slate-300'
+                      disabled={takenByA}
+                      title={takenByA ? `${takenByParentAText} — choose a different subject for ${quiz.parentB.label}` : undefined}
+                      className={`min-h-[52px] px-3.5 py-2.5 rounded-xl border text-left font-semibold text-sm flex items-center justify-between gap-2 transition-all ${
+                        takenByA
+                          ? 'bg-amber-50 text-amber-900 border-amber-300 border-dashed cursor-not-allowed'
+                          : selected
+                            ? 'bg-[var(--accent-teal)] text-white border-[var(--accent-teal)] cursor-pointer'
+                            : 'bg-[var(--bg-canvas)] text-[var(--text-main)] border-[var(--border-subtle)] hover:border-slate-300 cursor-pointer'
                       }`}
                     >
                       <span className="flex items-center gap-2 min-w-0">
                         {displaySubjectCode(item.code) && (
                           <span
                             className={`font-mono text-[11px] px-1.5 py-0.5 rounded shrink-0 ${
-                              selected
-                                ? 'bg-white/20 text-white'
-                                : 'bg-[var(--bg-surface)] text-[var(--text-muted)] border border-[var(--border-subtle)]'
+                              takenByA
+                                ? 'bg-amber-100 text-amber-800 border border-amber-200'
+                                : selected
+                                  ? 'bg-white/20 text-white'
+                                  : 'bg-[var(--bg-surface)] text-[var(--text-muted)] border border-[var(--border-subtle)]'
                             }`}
                           >
                             {displaySubjectCode(item.code)}
@@ -470,15 +498,24 @@ export const OnboardingQuiz: React.FC<OnboardingQuizProps> = ({
                           {item.bookNote && (
                             <span
                               className={`block text-[11px] font-normal leading-snug ${
-                                selected ? 'text-white/85' : 'text-[var(--text-muted)]'
+                                takenByA ? 'text-amber-800/80' : selected ? 'text-white/85' : 'text-[var(--text-muted)]'
                               }`}
                             >
                               {item.bookNote}
                             </span>
                           )}
+                          {takenByA && (
+                            <span className="block text-[11px] font-semibold text-amber-700">
+                              {takenByParentAText}
+                            </span>
+                          )}
                         </span>
                       </span>
-                      {selected && <CheckCircle2 className="w-4 h-4 shrink-0" />}
+                      {takenByA ? (
+                        <Lock className="w-4 h-4 shrink-0 text-amber-600" aria-hidden="true" />
+                      ) : (
+                        selected && <CheckCircle2 className="w-4 h-4 shrink-0" />
+                      )}
                     </button>
                   );
                 })}
@@ -527,25 +564,39 @@ export const OnboardingQuiz: React.FC<OnboardingQuizProps> = ({
                 Custom Subjects Added by You
               </h3>
               <span className="text-[11px] font-mono font-semibold text-[var(--accent-teal)]">
-                {customSubjects.filter((c) => selectedList.includes(c)).length} selected
+                {customSubjects.filter((c) => !isTakenByParentA(c) && selectedList.includes(c)).length} selected
               </span>
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
               {customSubjects.map((customSubj) => {
-                const selected = selectedList.includes(customSubj);
+                const takenByA = isTakenByParentA(customSubj);
+                const selected = !takenByA && selectedList.includes(customSubj);
                 return (
                   <button
                     key={customSubj}
                     type="button"
                     onClick={() => handleToggleSubject(customSubj)}
-                    className={`min-h-[52px] px-3.5 py-2.5 rounded-xl border text-left font-semibold text-sm flex items-center justify-between gap-2 transition-all cursor-pointer ${
-                      selected
-                        ? 'bg-[var(--accent-teal)] text-white border-[var(--accent-teal)]'
-                        : 'bg-[var(--bg-canvas)] text-[var(--text-main)] border-[var(--border-subtle)] hover:border-slate-300'
+                    disabled={takenByA}
+                    title={takenByA ? `${takenByParentAText} — choose a different subject for ${quiz.parentB.label}` : undefined}
+                    className={`min-h-[52px] px-3.5 py-2.5 rounded-xl border text-left font-semibold text-sm flex items-center justify-between gap-2 transition-all ${
+                      takenByA
+                        ? 'bg-amber-50 text-amber-900 border-amber-300 border-dashed cursor-not-allowed'
+                        : selected
+                          ? 'bg-[var(--accent-teal)] text-white border-[var(--accent-teal)] cursor-pointer'
+                          : 'bg-[var(--bg-canvas)] text-[var(--text-main)] border-[var(--border-subtle)] hover:border-slate-300 cursor-pointer'
                     }`}
                   >
-                    <span className="truncate">{customSubj}</span>
-                    {selected && <CheckCircle2 className="w-4 h-4 shrink-0" />}
+                    <span className="min-w-0">
+                      <span className="block truncate">{customSubj}</span>
+                      {takenByA && (
+                        <span className="block text-[11px] font-semibold text-amber-700">{takenByParentAText}</span>
+                      )}
+                    </span>
+                    {takenByA ? (
+                      <Lock className="w-4 h-4 shrink-0 text-amber-600" aria-hidden="true" />
+                    ) : (
+                      selected && <CheckCircle2 className="w-4 h-4 shrink-0" />
+                    )}
                   </button>
                 );
               })}
@@ -568,9 +619,12 @@ export const OnboardingQuiz: React.FC<OnboardingQuizProps> = ({
         : [...existingCustom, trimmed];
 
       const parentObj = prev[targetParent];
-      const alreadySelected = parentObj.subjectsComfortable.some(
-        (s) => s.toLowerCase() === trimmed.toLowerCase()
-      );
+      const takenByParentA =
+        targetParent === 'parentB' &&
+        prev.parentA.subjectsComfortable.some((s) => s.toLowerCase() === trimmed.toLowerCase());
+      const alreadySelected =
+        takenByParentA ||
+        parentObj.subjectsComfortable.some((s) => s.toLowerCase() === trimmed.toLowerCase());
       const updatedParentSubjects = alreadySelected
         ? parentObj.subjectsComfortable
         : [...parentObj.subjectsComfortable, trimmed];

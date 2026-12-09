@@ -1189,7 +1189,7 @@ export const TutorAccountScreen: React.FC<TutorAccountScreenProps> = ({
                     </h3>
                     <p className="text-[11px] text-[var(--text-muted)] mt-0.5">
                       Upload your degree certificate and a valid government ID (JPEG, PNG,
-                      WebP, or PDF up to 5 MB) for GharShala admin verification.
+                      WebP, or PDF up to 5 MB) for GharShalaHub admin verification.
                     </p>
                   </div>
                   <span className="inline-flex items-center gap-1 text-[11px] font-mono text-[var(--text-muted)] bg-white px-2.5 py-1 rounded-lg border border-[var(--border-subtle)]">

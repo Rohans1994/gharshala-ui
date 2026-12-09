@@ -149,7 +149,7 @@ export const GharShalaExplainerPlayer = React.forwardRef<
               <span className="tabular-nums">{durationLabel} HD · English</span>
             </div>
             <h2 className="font-display text-2xl sm:text-3xl font-bold text-[var(--text-main)] tracking-tight">
-              Watch How GharShala Works — From 10-Q Quiz to Weekly Timetable
+              Watch How GharShalaHub Works — From 10-Q Quiz to Weekly Timetable
             </h2>
             <p className="text-sm sm:text-base text-[var(--text-muted)] mt-2 leading-relaxed">
               See every step of the parent journey: exploring NIOS study centres, signing up,
@@ -197,7 +197,7 @@ export const GharShalaExplainerPlayer = React.forwardRef<
                 setLoadError('The walkthrough video could not be loaded. Please check your connection.')
               }
               className="w-full h-full block object-contain cursor-pointer"
-              aria-label="GharShala walkthrough video player"
+              aria-label="GharShalaHub walkthrough video player"
             >
               {CAPTIONS_SRC && (
                 <track kind="captions" src={CAPTIONS_SRC} srcLang="en" label="English" default />

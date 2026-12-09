@@ -335,7 +335,7 @@ export const ActivityProviderAuthScreen: React.FC<
         <div className="space-y-1.5">
           <div className="inline-flex items-center gap-1.5 text-xs font-mono font-semibold text-[var(--accent-teal)]">
             <Palette className="w-4 h-4" />
-            <span>GharShala · Mumbai Activity Provider Portal</span>
+            <span>GharShalaHub · Mumbai Activity Provider Portal</span>
           </div>
           <h1 className="font-display text-2xl sm:text-3xl font-bold text-[var(--text-main)]">
             {authMode === 'signup'

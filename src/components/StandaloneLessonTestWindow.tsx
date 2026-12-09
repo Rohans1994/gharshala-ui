@@ -199,7 +199,7 @@ export const StandaloneLessonTestWindow: React.FC<
       <div className="min-h-screen bg-[var(--bg-canvas)] flex items-center justify-center p-6">
         <div className="gs-card rounded-2xl p-8 max-w-md w-full text-center space-y-3">
           <p className="text-xs font-mono font-semibold text-[var(--accent-teal)]">
-            GharShala Practice Test
+            GharShalaHub Practice Test
           </p>
           <h2 className="font-display text-xl font-bold text-[var(--text-main)]">
             Loading Question Set...
@@ -455,7 +455,7 @@ export const StandaloneLessonTestWindow: React.FC<
             <div className="flex flex-wrap items-center gap-2 text-xs font-mono font-semibold text-[var(--accent-teal)]">
               <span className="inline-flex items-center gap-1">
                 <ExternalLink className="w-3.5 h-3.5" />
-                <span>GharShala Practice Test</span>
+                <span>GharShalaHub Practice Test</span>
               </span>
               <span>·</span>
               <span>

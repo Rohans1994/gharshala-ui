@@ -53,10 +53,10 @@ describe('buildPath / buildTitle', () => {
   });
 
   it('builds readable titles', () => {
-    assert.equal(buildTitle({ screen: 'faqs', dashboardTab: 'timetable' }, { isParentLoggedIn: false }), 'FAQs · GharShala');
+    assert.equal(buildTitle({ screen: 'faqs', dashboardTab: 'timetable' }, { isParentLoggedIn: false }), 'FAQs · GharShalaHub');
     assert.equal(
       buildTitle({ screen: 'dashboard', dashboardTab: 'activities' }, { isParentLoggedIn: true }),
-      'Activities · Family Dashboard · GharShala'
+      'Activities · Family Dashboard · GharShalaHub'
     );
   });
 });

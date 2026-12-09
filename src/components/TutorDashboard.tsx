@@ -670,7 +670,7 @@ export const TutorDashboard: React.FC<TutorDashboardProps> = ({
         <div className="gs-card rounded-2xl p-6 sm:p-8 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
           <div>
             <p className="text-xs font-mono font-semibold text-[var(--accent-teal)] mb-1">
-              GharShala Tutor Dashboard · Weekly Calendar &amp; Parent Bookings
+              GharShalaHub Tutor Dashboard · Weekly Calendar &amp; Parent Bookings
             </p>
             <h1 className="font-display text-2xl sm:text-3xl font-bold text-[var(--text-main)]">
               Welcome, {session.fullName}
