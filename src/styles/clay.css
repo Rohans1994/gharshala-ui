@@ -1,0 +1,129 @@
+/*
+ * GharShala claymorphism skin — whole app (App.tsx root carries .gs-clay).
+ * Active only when <html data-ui="clay"> (set from UI_STYLE in App.tsx) AND inside an
+ * element with class "gs-clay". To turn it off: set UI_STYLE = 'flat' in App.tsx.
+ * Originals of every edited file: gharshala-ui/_backups/before-clay-2026-12-08/
+ * Previous version (dashboard + account only): gharshala-ui/_backups/clay-v1-dashboard-and-account-only/
+ */
+html[data-ui="clay"] .gs-clay {
+  --clay-ground: #E8EFF9;
+  --clay-surface: #F7FAFF;
+  --clay-well: #EEF4FC;
+  --clay-raised: 10px 12px 24px rgba(30, 64, 120, 0.14), inset -6px -8px 14px rgba(30, 64, 120, 0.06), inset 6px 6px 12px rgba(255, 255, 255, 0.9);
+  --clay-raised-sm: 5px 6px 12px rgba(30, 64, 120, 0.14), inset -3px -4px 8px rgba(30, 64, 120, 0.08), inset 3px 3px 6px rgba(255, 255, 255, 0.85);
+  --clay-pressed: inset 4px 4px 8px rgba(30, 64, 120, 0.12), inset -4px -4px 8px rgba(255, 255, 255, 0.9);
+  --bg-canvas: var(--clay-ground);
+  background-color: var(--clay-ground);
+}
+
+/* Softer, rounder corners */
+html[data-ui="clay"] .gs-clay .rounded-md { border-radius: 12px; }
+html[data-ui="clay"] .gs-clay .rounded-lg { border-radius: 16px; }
+html[data-ui="clay"] .gs-clay .rounded-xl { border-radius: 20px; }
+html[data-ui="clay"] .gs-clay .rounded-2xl { border-radius: 28px; }
+html[data-ui="clay"] .gs-clay .rounded-3xl { border-radius: 36px; }
+
+/* Raised clay surfaces: cards and rounded white panels */
+html[data-ui="clay"] .gs-clay .gs-card,
+html[data-ui="clay"] .gs-clay .gs-card-interactive,
+html[data-ui="clay"] .gs-clay [class~="bg-[var(--bg-surface)]"]:is(.rounded-lg, .rounded-xl, .rounded-2xl, .rounded-3xl),
+html[data-ui="clay"] .gs-clay [class~="bg-white"]:is(.rounded-xl, .rounded-2xl, .rounded-3xl) {
+  background-color: var(--clay-surface);
+  border-color: transparent;
+  box-shadow: var(--clay-raised);
+}
+html[data-ui="clay"] .gs-clay .gs-card-interactive:hover {
+  box-shadow: 12px 16px 28px rgba(30, 64, 120, 0.18), inset -6px -8px 14px rgba(30, 64, 120, 0.06), inset 6px 6px 12px rgba(255, 255, 255, 0.9);
+}
+
+/* Pressed-in wells: sub-cards and rounded canvas-coloured boxes inside cards */
+html[data-ui="clay"] .gs-clay .gs-subcard,
+html[data-ui="clay"] .gs-clay [class~="bg-[var(--bg-canvas)]"]:is(.rounded-md, .rounded-lg, .rounded-xl, .rounded-2xl) {
+  background-color: var(--clay-well);
+  border-color: transparent;
+  box-shadow: var(--clay-pressed);
+}
+
+/* Accent fills: deeper blue so white text passes contrast (5.9:1), with a soft clay highlight */
+html[data-ui="clay"] .gs-clay [class~="bg-[var(--accent-teal)]"] {
+  background-color: var(--accent-teal-hover);
+  box-shadow: inset 2px 2px 5px rgba(255, 255, 255, 0.25), inset -2px -3px 6px rgba(0, 0, 0, 0.15);
+}
+
+/* Buttons */
+html[data-ui="clay"] .gs-clay .gs-btn-primary {
+  background-color: var(--accent-teal-hover);
+  box-shadow: 6px 8px 14px rgba(3, 105, 161, 0.28), inset 3px 3px 6px rgba(255, 255, 255, 0.25), inset -3px -4px 8px rgba(0, 0, 0, 0.18);
+}
+html[data-ui="clay"] .gs-clay .gs-btn-primary:hover:not(:disabled) { background-color: #075985; }
+html[data-ui="clay"] .gs-clay .gs-btn-amber { color: #0F172A; box-shadow: var(--clay-raised-sm); }
+html[data-ui="clay"] .gs-clay .gs-btn-outline {
+  background-color: var(--clay-surface);
+  border-color: transparent;
+  box-shadow: var(--clay-raised-sm);
+}
+html[data-ui="clay"] .gs-clay :is(.gs-btn-primary, .gs-btn-amber, .gs-btn-outline):active:not(:disabled) {
+  transform: translateY(1px);
+  box-shadow: var(--clay-pressed);
+}
+
+/* Inputs sit pressed into the surface */
+html[data-ui="clay"] .gs-clay .gs-input {
+  background-color: var(--clay-well);
+  border-color: transparent;
+  box-shadow: var(--clay-pressed);
+}
+html[data-ui="clay"] .gs-clay .gs-input:focus {
+  box-shadow: var(--clay-pressed), 0 0 0 3px #BAE6FD;
+}
+
+/* ---- Pastel clay tints for text-only cards -------------------------------------------------
+ * Manual: add gs-tint-sky | gs-tint-marigold | gs-tint-mint | gs-tint-lilac | gs-tint-peach to a card.
+ * Automatic: add gs-tint-cycle to a grid; its direct children rotate through the five tints.
+ * Inside a tinted card the accent colours switch to the tint's deep shade (all pass 4.5:1).
+ */
+html[data-ui="clay"] .gs-clay.gs-clay.gs-clay :is(.gs-tint-sky, .gs-tint-cycle > :nth-child(5n+1)) { --tint-bg: #DCEEFC; --tint-deep: #075985; }
+html[data-ui="clay"] .gs-clay.gs-clay.gs-clay :is(.gs-tint-marigold, .gs-tint-cycle > :nth-child(5n+2)) { --tint-bg: #FEF3C7; --tint-deep: #92400E; }
+html[data-ui="clay"] .gs-clay.gs-clay.gs-clay :is(.gs-tint-mint, .gs-tint-cycle > :nth-child(5n+3)) { --tint-bg: #D7F5E3; --tint-deep: #166534; }
+html[data-ui="clay"] .gs-clay.gs-clay.gs-clay :is(.gs-tint-lilac, .gs-tint-cycle > :nth-child(5n+4)) { --tint-bg: #E9E3FB; --tint-deep: #5B21B6; }
+html[data-ui="clay"] .gs-clay.gs-clay.gs-clay :is(.gs-tint-peach, .gs-tint-cycle > :nth-child(5n+5)) { --tint-bg: #FDE4D3; --tint-deep: #9A3412; }
+
+html[data-ui="clay"] .gs-clay.gs-clay.gs-clay :is(.gs-tint-sky, .gs-tint-marigold, .gs-tint-mint, .gs-tint-lilac, .gs-tint-peach, .gs-tint-cycle > *) {
+  --accent-teal: var(--tint-deep);
+  --accent-teal-hover: var(--tint-deep);
+  --accent-amber: var(--tint-deep);
+  --border-subtle: transparent;
+  background-color: var(--tint-bg);
+  border-color: transparent;
+  box-shadow: 8px 10px 22px rgba(30, 64, 120, 0.13), inset -6px -8px 14px rgba(15, 23, 42, 0.06), inset 6px 6px 12px rgba(255, 255, 255, 0.75);
+}
+
+/* ---- Timetable list view (TimetableGrid "List view") ------------------------------------- */
+/* Base look (flat skin) */
+.gs-ledger-row { background-color: var(--bg-surface); border: 1px solid var(--border-subtle); }
+.gs-ledger-row-conflict { background-color: #FEF2F2; border: 2px solid #DC2626; }
+.gs-ledger-lead { background-color: var(--bg-canvas); }
+.gs-subject-blob { box-shadow: 0 2px 6px rgba(15, 23, 42, 0.15); }
+
+/* Clay skin */
+html[data-ui="clay"] .gs-clay .gs-ledger-row {
+  background-color: var(--clay-surface);
+  border-color: transparent;
+  box-shadow: 6px 8px 18px rgba(30, 64, 120, 0.12), inset -4px -6px 10px rgba(30, 64, 120, 0.05), inset 4px 4px 8px rgba(255, 255, 255, 0.95);
+  transition: transform 180ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 180ms ease;
+}
+html[data-ui="clay"] .gs-clay .gs-ledger-row:hover {
+  transform: translateY(-1px);
+  box-shadow: 8px 12px 22px rgba(30, 64, 120, 0.16), inset -4px -6px 10px rgba(30, 64, 120, 0.05), inset 4px 4px 8px rgba(255, 255, 255, 0.95);
+}
+html[data-ui="clay"] .gs-clay .gs-ledger-row-conflict {
+  background-color: #FEF2F2;
+  box-shadow: 0 0 0 2px #DC2626, 6px 8px 18px rgba(220, 38, 38, 0.15);
+}
+html[data-ui="clay"] .gs-clay .gs-ledger-lead { background-color: var(--clay-well); box-shadow: var(--clay-pressed); }
+html[data-ui="clay"] .gs-clay .gs-subject-blob {
+  box-shadow: 4px 6px 12px rgba(15, 23, 42, 0.18), inset 3px 3px 6px rgba(255, 255, 255, 0.35), inset -3px -4px 8px rgba(0, 0, 0, 0.18);
+}
+@media (prefers-reduced-motion: reduce) {
+  html[data-ui="clay"] .gs-clay .gs-ledger-row, html[data-ui="clay"] .gs-clay .gs-ledger-row:hover { transition: none; transform: none; }
+}

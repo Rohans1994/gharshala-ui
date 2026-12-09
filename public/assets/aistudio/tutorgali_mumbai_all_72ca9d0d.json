@@ -1,0 +1,6580 @@
+{
+  "source": "TutorGali",
+  "source_url": "https://tutorgali.in/home-tuition-in-mumbai/",
+  "search": {
+    "city": "Mumbai",
+    "sort": "price_asc"
+  },
+  "total_results_on_source": 86,
+  "pages_included": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "total_pages": 5,
+  "tutor_count": 86,
+  "converted_on": "2026-11-18",
+  "notes": [
+    "Subjects ending in an ellipsis on the source were cut off; see subjects_truncated.",
+    "mode: tutor_place = at the tutor's location, student_home = at the student's home, online = online.",
+    "Session data from the pages (CSRF tokens, the viewer's own request status) was removed."
+  ],
+  "tutors": [
+    {
+      "source_tutor_id": 427,
+      "source_page": 1,
+      "name": "Araisha Siddiqui",
+      "profile_url": "https://tutorgali.in/tutors/427-araisha-siddiqui-all-subjects-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": true,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "401107",
+      "experience_years": 20,
+      "education": "B.A",
+      "modes": [
+        "tutor_place"
+      ],
+      "fee_min_inr": 900,
+      "fee_max_inr": 4000,
+      "class_min": 6,
+      "class_max": 10,
+      "rates": [
+        {
+          "grade_label": "6th",
+          "class_min": 6,
+          "class_max": 6,
+          "subjects": [
+            "Mathematics",
+            "Science",
+            "English",
+            "Hindi",
+            "Social Studies",
+            "EVS"
+          ],
+          "subjects_truncated": true,
+          "mode": "tutor_place",
+          "mode_label": "At Tutor",
+          "fee_inr": 900,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "7th",
+          "class_min": 7,
+          "class_max": 7,
+          "subjects": [
+            "Mathematics",
+            "Science",
+            "English",
+            "Hindi",
+            "Social Studies",
+            "EVS"
+          ],
+          "subjects_truncated": true,
+          "mode": "tutor_place",
+          "mode_label": "At Tutor",
+          "fee_inr": 900,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "8th",
+          "class_min": 8,
+          "class_max": 8,
+          "subjects": [
+            "All subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "tutor_place",
+          "mode_label": "At Tutor",
+          "fee_inr": 1000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "9th",
+          "class_min": 9,
+          "class_max": 9,
+          "subjects": [
+            "All subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "tutor_place",
+          "mode_label": "At Tutor",
+          "fee_inr": 2000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "10th",
+          "class_min": 10,
+          "class_max": 10,
+          "subjects": [
+            "All subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "tutor_place",
+          "mode_label": "At Tutor",
+          "fee_inr": 4000,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 2170,
+      "source_page": 1,
+      "name": "shashikala khandagale",
+      "profile_url": "https://tutorgali.in/tutors/2170-shashikala-khandagale-mathematics-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": true,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "400016",
+      "experience_years": 25,
+      "education": "B.Sc",
+      "modes": [
+        "tutor_place"
+      ],
+      "fee_min_inr": 1500,
+      "fee_max_inr": 2000,
+      "class_min": 0,
+      "class_max": 9,
+      "rates": [
+        {
+          "grade_label": "Nursery to 5th",
+          "class_min": 0,
+          "class_max": 5,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "tutor_place",
+          "mode_label": "At Tutor",
+          "fee_inr": 2000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "6th",
+          "class_min": 6,
+          "class_max": 6,
+          "subjects": [
+            "Mathematics",
+            "Science",
+            "Social Studies",
+            "Biology",
+            "EVS",
+            "GK"
+          ],
+          "subjects_truncated": false,
+          "mode": "tutor_place",
+          "mode_label": "At Tutor",
+          "fee_inr": 2000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "7th",
+          "class_min": 7,
+          "class_max": 7,
+          "subjects": [
+            "Mathematics",
+            "Science",
+            "Social Studies",
+            "Biology",
+            "EVS",
+            "GK"
+          ],
+          "subjects_truncated": false,
+          "mode": "tutor_place",
+          "mode_label": "At Tutor",
+          "fee_inr": 2000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "8th",
+          "class_min": 8,
+          "class_max": 8,
+          "subjects": [
+            "Science",
+            "Biology"
+          ],
+          "subjects_truncated": false,
+          "mode": "tutor_place",
+          "mode_label": "At Tutor",
+          "fee_inr": 1500,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "9th",
+          "class_min": 9,
+          "class_max": 9,
+          "subjects": [
+            "Science",
+            "Biology"
+          ],
+          "subjects_truncated": false,
+          "mode": "tutor_place",
+          "mode_label": "At Tutor",
+          "fee_inr": 1500,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 215,
+      "source_page": 1,
+      "name": "Pooja Bajaj",
+      "profile_url": "https://tutorgali.in/tutors/215-pooja-bajaj-english-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": true,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "400067",
+      "experience_years": 12,
+      "education": "B.Com",
+      "modes": [
+        "online"
+      ],
+      "fee_min_inr": 2000,
+      "fee_max_inr": 3000,
+      "class_min": 8,
+      "class_max": 10,
+      "rates": [
+        {
+          "grade_label": "8th",
+          "class_min": 8,
+          "class_max": 8,
+          "subjects": [
+            "Mathematics",
+            "Science"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 2000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "9th",
+          "class_min": 9,
+          "class_max": 9,
+          "subjects": [
+            "English",
+            "economics",
+            "business studies"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 3000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "10th",
+          "class_min": 10,
+          "class_max": 10,
+          "subjects": [
+            "English",
+            "economics",
+            "business studies"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 3000,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 671,
+      "source_page": 1,
+      "name": "Swati dhruv",
+      "profile_url": "https://tutorgali.in/tutors/671-swati-dhruv-all-subjects-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": true,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "400068",
+      "experience_years": 7,
+      "education": "Masters in Computer Management",
+      "modes": [
+        "tutor_place"
+      ],
+      "fee_min_inr": 2500,
+      "fee_max_inr": 3500,
+      "class_min": 0,
+      "class_max": 7,
+      "rates": [
+        {
+          "grade_label": "Nursery to 5th",
+          "class_min": 0,
+          "class_max": 5,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "tutor_place",
+          "mode_label": "At Tutor",
+          "fee_inr": 2500,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "6th",
+          "class_min": 6,
+          "class_max": 6,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "tutor_place",
+          "mode_label": "At Tutor",
+          "fee_inr": 3000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "7th",
+          "class_min": 7,
+          "class_max": 7,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "tutor_place",
+          "mode_label": "At Tutor",
+          "fee_inr": 3500,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 307,
+      "source_page": 1,
+      "name": "Diana Susairaj Thevar",
+      "profile_url": "https://tutorgali.in/tutors/307-diana-susairaj-thevar-mathematics-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": true,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "401107",
+      "experience_years": 4,
+      "education": "B. ED",
+      "modes": [
+        "online"
+      ],
+      "fee_min_inr": 1000,
+      "fee_max_inr": 1000,
+      "class_min": 0,
+      "class_max": 8,
+      "rates": [
+        {
+          "grade_label": "Nursery to 5th",
+          "class_min": 0,
+          "class_max": 5,
+          "subjects": [
+            "Mathematics",
+            "Science",
+            "English",
+            "Hindi",
+            "Social Studies",
+            "EVS"
+          ],
+          "subjects_truncated": true,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 1000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "6th",
+          "class_min": 6,
+          "class_max": 6,
+          "subjects": [
+            "Mathematics",
+            "Science",
+            "English",
+            "Hindi",
+            "Social Studies",
+            "EVS"
+          ],
+          "subjects_truncated": true,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 1000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "7th",
+          "class_min": 7,
+          "class_max": 7,
+          "subjects": [
+            "Mathematics",
+            "Science",
+            "English",
+            "Social Studies",
+            "EVS",
+            "Compute"
+          ],
+          "subjects_truncated": true,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 1000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "8th",
+          "class_min": 8,
+          "class_max": 8,
+          "subjects": [
+            "Mathematics",
+            "Science",
+            "English",
+            "Social Studies",
+            "EVS",
+            "Compute"
+          ],
+          "subjects_truncated": true,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 1000,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 542,
+      "source_page": 1,
+      "name": "Sadaf Shaikh",
+      "profile_url": "https://tutorgali.in/tutors/542-sadaf-shaikh-all-subjects-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": true,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "400059",
+      "experience_years": 10,
+      "education": "B.A",
+      "modes": [
+        "online"
+      ],
+      "fee_min_inr": 3000,
+      "fee_max_inr": 4500,
+      "class_min": 0,
+      "class_max": 9,
+      "rates": [
+        {
+          "grade_label": "Nursery to 5th",
+          "class_min": 0,
+          "class_max": 5,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 3000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "6th",
+          "class_min": 6,
+          "class_max": 6,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 3500,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "7th",
+          "class_min": 7,
+          "class_max": 7,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 3500,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "8th",
+          "class_min": 8,
+          "class_max": 8,
+          "subjects": [
+            "Math",
+            "science",
+            "social studies",
+            "english"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 4000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "9th",
+          "class_min": 9,
+          "class_max": 9,
+          "subjects": [
+            "Math",
+            "science"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 4500,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 2840,
+      "source_page": 1,
+      "name": "Rohini Ahirwar",
+      "profile_url": "https://tutorgali.in/tutors/2840-rohini-ahirwar-all-subjects-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": true,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "400070",
+      "experience_years": 3,
+      "education": "MBA",
+      "modes": [
+        "online"
+      ],
+      "fee_min_inr": 15000,
+      "fee_max_inr": 30000,
+      "class_min": 0,
+      "class_max": 12,
+      "rates": [
+        {
+          "grade_label": "Nursery to 5th",
+          "class_min": 0,
+          "class_max": 5,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 15000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "6th",
+          "class_min": 6,
+          "class_max": 6,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 18000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "7th",
+          "class_min": 7,
+          "class_max": 7,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 20000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "8th",
+          "class_min": 8,
+          "class_max": 8,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 20000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "9th",
+          "class_min": 9,
+          "class_max": 9,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 20000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "10th",
+          "class_min": 10,
+          "class_max": 10,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 25000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "11th",
+          "class_min": 11,
+          "class_max": 11,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 30000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "12th",
+          "class_min": 12,
+          "class_max": 12,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 30000,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 365,
+      "source_page": 1,
+      "name": "Sofiya Shikalgar",
+      "profile_url": "https://tutorgali.in/tutors/365-sofiya-shikalgar-mathematics-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "400071",
+      "experience_years": 2,
+      "education": "Master of commerce (advanced accountancy)",
+      "modes": [
+        "online"
+      ],
+      "fee_min_inr": 500,
+      "fee_max_inr": 1000,
+      "class_min": 0,
+      "class_max": 9,
+      "rates": [
+        {
+          "grade_label": "Nursery to 5th",
+          "class_min": 0,
+          "class_max": 5,
+          "subjects": [
+            "Mathematics",
+            "Science",
+            "English",
+            "Hindi",
+            "Social Studies",
+            "EVS"
+          ],
+          "subjects_truncated": true,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 500,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "6th",
+          "class_min": 6,
+          "class_max": 6,
+          "subjects": [
+            "Mathematics",
+            "Science",
+            "English",
+            "Hindi",
+            "Social Studies",
+            "EVS"
+          ],
+          "subjects_truncated": true,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 600,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "7th",
+          "class_min": 7,
+          "class_max": 7,
+          "subjects": [
+            "Mathematics",
+            "Science",
+            "English",
+            "Hindi",
+            "Social Studies",
+            "EVS"
+          ],
+          "subjects_truncated": true,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 700,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "8th",
+          "class_min": 8,
+          "class_max": 8,
+          "subjects": [
+            "Mathematics",
+            "Science",
+            "English",
+            "Hindi",
+            "Social Studies",
+            "EVS"
+          ],
+          "subjects_truncated": true,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 800,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "9th",
+          "class_min": 9,
+          "class_max": 9,
+          "subjects": [
+            "Mathematics",
+            "Science",
+            "English",
+            "Hindi",
+            "Social Studies",
+            "EVS"
+          ],
+          "subjects_truncated": true,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 1000,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 535,
+      "source_page": 1,
+      "name": "Saniya Vanjare",
+      "profile_url": "https://tutorgali.in/tutors/535-saniya-vanjare-all-subjects-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "400037",
+      "experience_years": 1,
+      "education": "B.A",
+      "modes": [
+        "online"
+      ],
+      "fee_min_inr": 500,
+      "fee_max_inr": 700,
+      "class_min": 6,
+      "class_max": 10,
+      "rates": [
+        {
+          "grade_label": "6th",
+          "class_min": 6,
+          "class_max": 6,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 500,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "7th",
+          "class_min": 7,
+          "class_max": 7,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 500,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "8th",
+          "class_min": 8,
+          "class_max": 8,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 500,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "9th",
+          "class_min": 9,
+          "class_max": 9,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 600,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "10th",
+          "class_min": 10,
+          "class_max": 10,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 700,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 1100,
+      "source_page": 1,
+      "name": "Vijay Sampat",
+      "profile_url": "https://tutorgali.in/tutors/1100-vijay-sampat-mathematics-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "400064",
+      "experience_years": 40,
+      "education": "B.Com",
+      "modes": [
+        "online"
+      ],
+      "fee_min_inr": 500,
+      "fee_max_inr": 500,
+      "class_min": 9,
+      "class_max": 12,
+      "rates": [
+        {
+          "grade_label": "9th",
+          "class_min": 9,
+          "class_max": 9,
+          "subjects": [
+            "Mathematics",
+            "Economics",
+            "Business Studies",
+            "Accounts"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 500,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "10th",
+          "class_min": 10,
+          "class_max": 10,
+          "subjects": [
+            "Mathematics",
+            "Economics",
+            "Business Studies",
+            "Accounts"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 500,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "11th",
+          "class_min": 11,
+          "class_max": 11,
+          "subjects": [
+            "Mathematics",
+            "Economics",
+            "Business Studies",
+            "Accounts"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 500,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "12th",
+          "class_min": 12,
+          "class_max": 12,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 500,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 1260,
+      "source_page": 1,
+      "name": "Juveriya Qureshi",
+      "profile_url": "https://tutorgali.in/tutors/1260-juveriya-qureshi-mathematics-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "400102",
+      "experience_years": 2,
+      "education": "B.Sc",
+      "modes": [
+        "online"
+      ],
+      "fee_min_inr": 500,
+      "fee_max_inr": 500,
+      "class_min": 0,
+      "class_max": 8,
+      "rates": [
+        {
+          "grade_label": "Nursery to 5th",
+          "class_min": 0,
+          "class_max": 5,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 500,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "6th",
+          "class_min": 6,
+          "class_max": 6,
+          "subjects": [
+            "Mathematics",
+            "Computer Science",
+            "English"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 500,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "7th",
+          "class_min": 7,
+          "class_max": 7,
+          "subjects": [
+            "Computer Science",
+            "English"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 500,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "8th",
+          "class_min": 8,
+          "class_max": 8,
+          "subjects": [
+            "Computer Science"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 500,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 2197,
+      "source_page": 1,
+      "name": "Annaesha das",
+      "profile_url": "https://tutorgali.in/tutors/2197-annaesha-das-english-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "400061",
+      "experience_years": 9,
+      "education": "B.Sc",
+      "modes": [
+        "student_home"
+      ],
+      "fee_min_inr": 500,
+      "fee_max_inr": 500,
+      "class_min": 0,
+      "class_max": 5,
+      "rates": [
+        {
+          "grade_label": "Nursery to 5th",
+          "class_min": 0,
+          "class_max": 5,
+          "subjects": [
+            "English",
+            "Social Studies",
+            "EVS",
+            "GK"
+          ],
+          "subjects_truncated": false,
+          "mode": "student_home",
+          "mode_label": "At Student",
+          "fee_inr": 500,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 492,
+      "source_page": 1,
+      "name": "Mohammed aqib khan",
+      "profile_url": "https://tutorgali.in/tutors/492-mohammed-aqib-khan-science-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "400037",
+      "experience_years": 7,
+      "education": "M.Sc",
+      "modes": [
+        "online"
+      ],
+      "fee_min_inr": 600,
+      "fee_max_inr": 800,
+      "class_min": 10,
+      "class_max": 12,
+      "rates": [
+        {
+          "grade_label": "10th",
+          "class_min": 10,
+          "class_max": 10,
+          "subjects": [
+            "SCIENCE",
+            "MATHS",
+            "SOCIAL STUDIES"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 600,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "11th",
+          "class_min": 11,
+          "class_max": 11,
+          "subjects": [
+            "Physics"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 700,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "12th",
+          "class_min": 12,
+          "class_max": 12,
+          "subjects": [
+            "PHYSICS"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 800,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 2044,
+      "source_page": 1,
+      "name": "Sagar Jagtap",
+      "profile_url": "https://tutorgali.in/tutors/2044-sagar-jagtap-economics-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "400022",
+      "experience_years": 16,
+      "education": "B.Com",
+      "modes": [
+        "online"
+      ],
+      "fee_min_inr": 600,
+      "fee_max_inr": 600,
+      "class_min": 8,
+      "class_max": 12,
+      "rates": [
+        {
+          "grade_label": "8th",
+          "class_min": 8,
+          "class_max": 8,
+          "subjects": [
+            "Economics",
+            "Accounts",
+            "Business Studies",
+            "Mathematics"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 600,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "9th",
+          "class_min": 9,
+          "class_max": 9,
+          "subjects": [
+            "Economics",
+            "Accounts",
+            "Business Studies",
+            "Mathematics"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 600,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "10th",
+          "class_min": 10,
+          "class_max": 10,
+          "subjects": [
+            "Economics",
+            "Accounts",
+            "Business Studies",
+            "Mathematics"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 600,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "11th",
+          "class_min": 11,
+          "class_max": 11,
+          "subjects": [
+            "Economics",
+            "Accounts",
+            "Business Studies",
+            "Mathematics"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 600,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "12th",
+          "class_min": 12,
+          "class_max": 12,
+          "subjects": [
+            "Economics",
+            "Accounts",
+            "Business Studies",
+            "Mathematics"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 600,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 3345,
+      "source_page": 1,
+      "name": "Tasnim Imtiyaz Mahaldar",
+      "profile_url": "https://tutorgali.in/tutors/3345-tasnim-imtiyaz-mahaldar-all-subjects-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "400612",
+      "experience_years": 3,
+      "education": "MBA",
+      "modes": [
+        "online"
+      ],
+      "fee_min_inr": 700,
+      "fee_max_inr": 700,
+      "class_min": 0,
+      "class_max": 5,
+      "rates": [
+        {
+          "grade_label": "Nursery to 5th",
+          "class_min": 0,
+          "class_max": 5,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 700,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 1426,
+      "source_page": 1,
+      "name": "Gayatri Vijay Rakhunde",
+      "profile_url": "https://tutorgali.in/tutors/1426-gayatri-vijay-rakhunde-social-studies-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "400074",
+      "experience_years": 1,
+      "education": "Pursuing Degree",
+      "modes": [
+        "online"
+      ],
+      "fee_min_inr": 800,
+      "fee_max_inr": 800,
+      "class_min": 6,
+      "class_max": 8,
+      "rates": [
+        {
+          "grade_label": "6th",
+          "class_min": 6,
+          "class_max": 6,
+          "subjects": [
+            "Social Studies",
+            "Hindi",
+            "Science",
+            "English",
+            "History",
+            "Geography"
+          ],
+          "subjects_truncated": true,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 800,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "7th",
+          "class_min": 7,
+          "class_max": 7,
+          "subjects": [
+            "Social Studies",
+            "Hindi",
+            "Science",
+            "English",
+            "History",
+            "Geography"
+          ],
+          "subjects_truncated": true,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 800,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "8th",
+          "class_min": 8,
+          "class_max": 8,
+          "subjects": [
+            "Social Studies",
+            "Hindi",
+            "Science",
+            "English",
+            "History",
+            "Geography"
+          ],
+          "subjects_truncated": true,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 800,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 1578,
+      "source_page": 1,
+      "name": "Humera Shaikh",
+      "profile_url": "https://tutorgali.in/tutors/1578-humera-shaikh-all-subjects-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "400612",
+      "experience_years": 10,
+      "education": "B.Com",
+      "modes": [
+        "online"
+      ],
+      "fee_min_inr": 800,
+      "fee_max_inr": 1000,
+      "class_min": 0,
+      "class_max": 9,
+      "rates": [
+        {
+          "grade_label": "Nursery to 5th",
+          "class_min": 0,
+          "class_max": 5,
+          "subjects": [
+            "Mathematics",
+            "Science",
+            "English",
+            "Hindi",
+            "Social Studies",
+            "EVS"
+          ],
+          "subjects_truncated": true,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 800,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "6th",
+          "class_min": 6,
+          "class_max": 6,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 1000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "7th",
+          "class_min": 7,
+          "class_max": 7,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 1000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "8th",
+          "class_min": 8,
+          "class_max": 8,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 1000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "9th",
+          "class_min": 9,
+          "class_max": 9,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 1000,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 3002,
+      "source_page": 1,
+      "name": "AAMENA CHAUDHARI",
+      "profile_url": "https://tutorgali.in/tutors/3002-aamena-chaudhari-all-subjects-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "400102",
+      "experience_years": 4,
+      "education": "B.Com",
+      "modes": [
+        "tutor_place"
+      ],
+      "fee_min_inr": 800,
+      "fee_max_inr": 800,
+      "class_min": 0,
+      "class_max": 5,
+      "rates": [
+        {
+          "grade_label": "Nursery to 5th",
+          "class_min": 0,
+          "class_max": 5,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "tutor_place",
+          "mode_label": "At Tutor",
+          "fee_inr": 800,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 356,
+      "source_page": 1,
+      "name": "Akash Chandra",
+      "profile_url": "https://tutorgali.in/tutors/356-akash-chandra-maths-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "400703",
+      "experience_years": 5,
+      "education": "B.Tech",
+      "modes": [
+        "online"
+      ],
+      "fee_min_inr": 1000,
+      "fee_max_inr": 1500,
+      "class_min": 6,
+      "class_max": 10,
+      "rates": [
+        {
+          "grade_label": "6th",
+          "class_min": 6,
+          "class_max": 6,
+          "subjects": [
+            "Maths",
+            "Physics",
+            "Chemistry",
+            "English",
+            "Computer"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 1000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "7th",
+          "class_min": 7,
+          "class_max": 7,
+          "subjects": [
+            "Maths",
+            "Physics",
+            "Chemistry",
+            "English",
+            "Computer"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 1000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "8th",
+          "class_min": 8,
+          "class_max": 8,
+          "subjects": [
+            "Maths",
+            "Physics",
+            "Chemistry",
+            "English",
+            "Computer"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 1200,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "9th",
+          "class_min": 9,
+          "class_max": 9,
+          "subjects": [
+            "Maths",
+            "Physics",
+            "Chemistry",
+            "English",
+            "Computer"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 1500,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "10th",
+          "class_min": 10,
+          "class_max": 10,
+          "subjects": [
+            "Maths",
+            "Physics",
+            "Chemistry",
+            "English",
+            "Computer"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 1500,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 379,
+      "source_page": 1,
+      "name": "Roshan Agre",
+      "profile_url": "https://tutorgali.in/tutors/379-roshan-agre-mathematics-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "400099",
+      "experience_years": 10,
+      "education": "Diploma",
+      "modes": [
+        "student_home"
+      ],
+      "fee_min_inr": 1000,
+      "fee_max_inr": 1500,
+      "class_min": 6,
+      "class_max": 10,
+      "rates": [
+        {
+          "grade_label": "6th",
+          "class_min": 6,
+          "class_max": 6,
+          "subjects": [
+            "Mathematics",
+            "Science",
+            "English",
+            "Hindi",
+            "Social Studies",
+            "EVS"
+          ],
+          "subjects_truncated": true,
+          "mode": "student_home",
+          "mode_label": "At Student",
+          "fee_inr": 1000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "7th",
+          "class_min": 7,
+          "class_max": 7,
+          "subjects": [
+            "Mathematics",
+            "Science",
+            "English",
+            "Hindi",
+            "Social Studies",
+            "EVS"
+          ],
+          "subjects_truncated": true,
+          "mode": "student_home",
+          "mode_label": "At Student",
+          "fee_inr": 1000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "8th",
+          "class_min": 8,
+          "class_max": 8,
+          "subjects": [
+            "Mathematics",
+            "Science",
+            "English",
+            "Hindi",
+            "Social Studies",
+            "EVS"
+          ],
+          "subjects_truncated": true,
+          "mode": "student_home",
+          "mode_label": "At Student",
+          "fee_inr": 1000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "9th",
+          "class_min": 9,
+          "class_max": 9,
+          "subjects": [
+            "Mathematics",
+            "Science",
+            "English",
+            "Hindi",
+            "Social Studies",
+            "EVS"
+          ],
+          "subjects_truncated": true,
+          "mode": "student_home",
+          "mode_label": "At Student",
+          "fee_inr": 1200,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "10th",
+          "class_min": 10,
+          "class_max": 10,
+          "subjects": [
+            "Mathematics",
+            "Science",
+            "English",
+            "Hindi",
+            "Social Studies",
+            "EVS"
+          ],
+          "subjects_truncated": true,
+          "mode": "student_home",
+          "mode_label": "At Student",
+          "fee_inr": 1500,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 1197,
+      "source_page": 2,
+      "name": "Tanvi Sawant",
+      "profile_url": "https://tutorgali.in/tutors/1197-tanvi-sawant-hindi-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "400012",
+      "experience_years": 5,
+      "education": "Mcom (Advance Accountancy)",
+      "modes": [
+        "online"
+      ],
+      "fee_min_inr": 1000,
+      "fee_max_inr": 2000,
+      "class_min": 6,
+      "class_max": 12,
+      "rates": [
+        {
+          "grade_label": "6th",
+          "class_min": 6,
+          "class_max": 6,
+          "subjects": [
+            "Hindi",
+            "Social Studies",
+            "EVS",
+            "Accounts",
+            "Economics",
+            "Geography"
+          ],
+          "subjects_truncated": true,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 1000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "7th",
+          "class_min": 7,
+          "class_max": 7,
+          "subjects": [
+            "Hindi",
+            "Social Studies",
+            "EVS",
+            "Accounts",
+            "Economics",
+            "Geography"
+          ],
+          "subjects_truncated": true,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 1000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "8th",
+          "class_min": 8,
+          "class_max": 8,
+          "subjects": [
+            "Hindi",
+            "Social Studies",
+            "EVS",
+            "Accounts",
+            "Economics",
+            "Geography"
+          ],
+          "subjects_truncated": true,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 1500,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "9th",
+          "class_min": 9,
+          "class_max": 9,
+          "subjects": [
+            "Hindi",
+            "Social Studies",
+            "EVS",
+            "Accounts",
+            "Economics",
+            "Geography"
+          ],
+          "subjects_truncated": true,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 1500,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "10th",
+          "class_min": 10,
+          "class_max": 10,
+          "subjects": [
+            "Hindi",
+            "Social Studies",
+            "EVS",
+            "Accounts",
+            "Economics",
+            "Geography"
+          ],
+          "subjects_truncated": true,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 2000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "11th",
+          "class_min": 11,
+          "class_max": 11,
+          "subjects": [
+            "Economics",
+            "Accounts",
+            "Business Studies",
+            "History",
+            "Geography"
+          ],
+          "subjects_truncated": true,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 1000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "12th",
+          "class_min": 12,
+          "class_max": 12,
+          "subjects": [
+            "Accounts",
+            "Economics",
+            "History",
+            "Social Studies"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 2000,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 1412,
+      "source_page": 2,
+      "name": "Nazia Shaikh",
+      "profile_url": "https://tutorgali.in/tutors/1412-nazia-shaikh-all-subjects-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "400070",
+      "experience_years": 15,
+      "education": "B.A",
+      "modes": [
+        "student_home"
+      ],
+      "fee_min_inr": 1000,
+      "fee_max_inr": 1000,
+      "class_min": 0,
+      "class_max": 5,
+      "rates": [
+        {
+          "grade_label": "Nursery to 5th",
+          "class_min": 0,
+          "class_max": 5,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "student_home",
+          "mode_label": "At Student",
+          "fee_inr": 1000,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 1683,
+      "source_page": 2,
+      "name": "Aafreen Shaikh",
+      "profile_url": "https://tutorgali.in/tutors/1683-aafreen-shaikh-all-subjects-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "400097",
+      "experience_years": 30,
+      "education": "B.Com",
+      "modes": [
+        "online"
+      ],
+      "fee_min_inr": 1000,
+      "fee_max_inr": 4000,
+      "class_min": 0,
+      "class_max": 10,
+      "rates": [
+        {
+          "grade_label": "Nursery to 5th",
+          "class_min": 0,
+          "class_max": 5,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 1000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "6th",
+          "class_min": 6,
+          "class_max": 6,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 1200,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "7th",
+          "class_min": 7,
+          "class_max": 7,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 1600,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "8th",
+          "class_min": 8,
+          "class_max": 8,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 1600,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "9th",
+          "class_min": 9,
+          "class_max": 9,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 2000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "10th",
+          "class_min": 10,
+          "class_max": 10,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 4000,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 1803,
+      "source_page": 2,
+      "name": "Khan fareha",
+      "profile_url": "https://tutorgali.in/tutors/1803-khan-fareha-mathematics-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "400070",
+      "experience_years": 25,
+      "education": "B.A",
+      "modes": [
+        "online"
+      ],
+      "fee_min_inr": 1000,
+      "fee_max_inr": 2000,
+      "class_min": 0,
+      "class_max": 10,
+      "rates": [
+        {
+          "grade_label": "Nursery to 5th",
+          "class_min": 0,
+          "class_max": 5,
+          "subjects": [
+            "Mathematics",
+            "Science",
+            "English",
+            "Hindi"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 1000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "6th",
+          "class_min": 6,
+          "class_max": 6,
+          "subjects": [
+            "Mathematics",
+            "Science",
+            "English",
+            "Hindi"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 1000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "7th",
+          "class_min": 7,
+          "class_max": 7,
+          "subjects": [
+            "Mathematics",
+            "Science",
+            "English",
+            "Hindi"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 1200,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "8th",
+          "class_min": 8,
+          "class_max": 8,
+          "subjects": [
+            "Mathematics",
+            "Science",
+            "English",
+            "Hindi"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 1500,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "9th",
+          "class_min": 9,
+          "class_max": 9,
+          "subjects": [
+            "Mathematics",
+            "English",
+            "Hindi"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 1800,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "10th",
+          "class_min": 10,
+          "class_max": 10,
+          "subjects": [
+            "Mathematics",
+            "English",
+            "Hindi"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 2000,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 2473,
+      "source_page": 2,
+      "name": "Dr Gulista",
+      "profile_url": "https://tutorgali.in/tutors/2473-dr-gulista-ugc-net-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "400095",
+      "experience_years": 30,
+      "education": "NSD,Ph.D",
+      "modes": [],
+      "fee_min_inr": null,
+      "fee_max_inr": null,
+      "class_min": null,
+      "class_max": null,
+      "rates": []
+    },
+    {
+      "source_tutor_id": 3467,
+      "source_page": 2,
+      "name": "Ayesha Ali",
+      "profile_url": "https://tutorgali.in/tutors/3467-ayesha-ali-all-subjects-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "400072",
+      "experience_years": 1,
+      "education": "B.ed",
+      "modes": [
+        "online"
+      ],
+      "fee_min_inr": 1000,
+      "fee_max_inr": 1000,
+      "class_min": 0,
+      "class_max": 5,
+      "rates": [
+        {
+          "grade_label": "Nursery to 5th",
+          "class_min": 0,
+          "class_max": 5,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 1000,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 887,
+      "source_page": 2,
+      "name": "Sana Shaikh",
+      "profile_url": "https://tutorgali.in/tutors/887-sana-shaikh-mathematics-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "400037",
+      "experience_years": 5,
+      "education": "12th Pass",
+      "modes": [
+        "online"
+      ],
+      "fee_min_inr": 1500,
+      "fee_max_inr": 1500,
+      "class_min": 0,
+      "class_max": 5,
+      "rates": [
+        {
+          "grade_label": "Nursery to 5th",
+          "class_min": 0,
+          "class_max": 5,
+          "subjects": [
+            "Mathematics",
+            "English",
+            "Hindi",
+            "Science",
+            "EVS",
+            "Drawing"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 1500,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 1023,
+      "source_page": 2,
+      "name": "Rinki saha",
+      "profile_url": "https://tutorgali.in/tutors/1023-rinki-saha-science-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "421306",
+      "experience_years": 1,
+      "education": "B.Com",
+      "modes": [
+        "online"
+      ],
+      "fee_min_inr": 1500,
+      "fee_max_inr": 1500,
+      "class_min": 0,
+      "class_max": 5,
+      "rates": [
+        {
+          "grade_label": "Nursery to 5th",
+          "class_min": 0,
+          "class_max": 5,
+          "subjects": [
+            "Science",
+            "English",
+            "Social Studies",
+            "EVS",
+            "GK",
+            "Economics",
+            "Busin"
+          ],
+          "subjects_truncated": true,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 1500,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 955,
+      "source_page": 2,
+      "name": "Mahira keroseinwala",
+      "profile_url": "https://tutorgali.in/tutors/955-mahira-keroseinwala-mathematics-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "400009",
+      "experience_years": 3,
+      "education": "B.Com",
+      "modes": [
+        "student_home"
+      ],
+      "fee_min_inr": 1800,
+      "fee_max_inr": 1800,
+      "class_min": 0,
+      "class_max": 5,
+      "rates": [
+        {
+          "grade_label": "Nursery to 5th",
+          "class_min": 0,
+          "class_max": 5,
+          "subjects": [
+            "Mathematics",
+            "English",
+            "Hindi",
+            "EVS",
+            "Drawing",
+            "GK",
+            "History"
+          ],
+          "subjects_truncated": false,
+          "mode": "student_home",
+          "mode_label": "At Student",
+          "fee_inr": 1800,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 2068,
+      "source_page": 2,
+      "name": "Saksham Dias",
+      "profile_url": "https://tutorgali.in/tutors/2068-saksham-dias-mathematics-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "401201",
+      "experience_years": 5,
+      "education": "B.Sc",
+      "modes": [
+        "online"
+      ],
+      "fee_min_inr": 1800,
+      "fee_max_inr": 3000,
+      "class_min": 8,
+      "class_max": 12,
+      "rates": [
+        {
+          "grade_label": "8th",
+          "class_min": 8,
+          "class_max": 8,
+          "subjects": [
+            "Mathematics",
+            "Science",
+            "Computer Science"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 2000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "9th",
+          "class_min": 9,
+          "class_max": 9,
+          "subjects": [
+            "Mathematics",
+            "Science",
+            "Computer Science"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 3000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "10th",
+          "class_min": 10,
+          "class_max": 10,
+          "subjects": [
+            "Mathematics",
+            "Science",
+            "Computer Science"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 3000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "11th",
+          "class_min": 11,
+          "class_max": 11,
+          "subjects": [
+            "Computer Science"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 1800,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "12th",
+          "class_min": 12,
+          "class_max": 12,
+          "subjects": [
+            "Computer Science"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 1800,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 126,
+      "source_page": 2,
+      "name": "Abhijit Chavan",
+      "profile_url": "https://tutorgali.in/tutors/126-abhijit-chavan-maths-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "400012",
+      "experience_years": 7,
+      "education": "M.Sc",
+      "modes": [
+        "student_home"
+      ],
+      "fee_min_inr": 2000,
+      "fee_max_inr": 3000,
+      "class_min": 6,
+      "class_max": 9,
+      "rates": [
+        {
+          "grade_label": "6th",
+          "class_min": 6,
+          "class_max": 6,
+          "subjects": [
+            "Maths"
+          ],
+          "subjects_truncated": false,
+          "mode": "student_home",
+          "mode_label": "At Student",
+          "fee_inr": 2000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "7th",
+          "class_min": 7,
+          "class_max": 7,
+          "subjects": [
+            "Maths"
+          ],
+          "subjects_truncated": false,
+          "mode": "student_home",
+          "mode_label": "At Student",
+          "fee_inr": 3000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "8th",
+          "class_min": 8,
+          "class_max": 8,
+          "subjects": [
+            "Maths"
+          ],
+          "subjects_truncated": false,
+          "mode": "student_home",
+          "mode_label": "At Student",
+          "fee_inr": 3000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "9th",
+          "class_min": 9,
+          "class_max": 9,
+          "subjects": [
+            "Maths"
+          ],
+          "subjects_truncated": false,
+          "mode": "student_home",
+          "mode_label": "At Student",
+          "fee_inr": 3000,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 286,
+      "source_page": 2,
+      "name": "Eishita",
+      "profile_url": "https://tutorgali.in/tutors/286-eishita-mathematics-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "400081",
+      "experience_years": 2,
+      "education": "B.Tech",
+      "modes": [
+        "online"
+      ],
+      "fee_min_inr": 2000,
+      "fee_max_inr": 2000,
+      "class_min": 0,
+      "class_max": 10,
+      "rates": [
+        {
+          "grade_label": "Nursery to 5th",
+          "class_min": 0,
+          "class_max": 5,
+          "subjects": [
+            "Mathematics",
+            "science"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 2000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "6th",
+          "class_min": 6,
+          "class_max": 6,
+          "subjects": [
+            "Mathematics",
+            "science"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 2000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "7th",
+          "class_min": 7,
+          "class_max": 7,
+          "subjects": [
+            "Mathematics",
+            "science"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 2000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "8th",
+          "class_min": 8,
+          "class_max": 8,
+          "subjects": [
+            "Mathematics",
+            "science"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 2000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "9th",
+          "class_min": 9,
+          "class_max": 9,
+          "subjects": [
+            "Mathematics",
+            "science"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 2000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "10th",
+          "class_min": 10,
+          "class_max": 10,
+          "subjects": [
+            "Mathematics",
+            "science"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 2000,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 325,
+      "source_page": 2,
+      "name": "Shaikh mohammad hussain",
+      "profile_url": "https://tutorgali.in/tutors/325-shaikh-mohammad-hussain-mathematics-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "401107",
+      "experience_years": 25,
+      "education": "B.Com",
+      "modes": [
+        "online"
+      ],
+      "fee_min_inr": 2000,
+      "fee_max_inr": 2000,
+      "class_min": 8,
+      "class_max": 12,
+      "rates": [
+        {
+          "grade_label": "8th",
+          "class_min": 8,
+          "class_max": 8,
+          "subjects": [
+            "Mathematics",
+            "Science",
+            "English",
+            "Hindi",
+            "Social Studies",
+            "EVS"
+          ],
+          "subjects_truncated": true,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 2000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "9th",
+          "class_min": 9,
+          "class_max": 9,
+          "subjects": [
+            "Mathematics",
+            "Science",
+            "English",
+            "Hindi",
+            "Social Studies",
+            "EVS"
+          ],
+          "subjects_truncated": true,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 2000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "10th",
+          "class_min": 10,
+          "class_max": 10,
+          "subjects": [
+            "Mathematics",
+            "Science",
+            "English",
+            "Hindi",
+            "Social Studies",
+            "EVS"
+          ],
+          "subjects_truncated": true,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 2000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "11th",
+          "class_min": 11,
+          "class_max": 11,
+          "subjects": [
+            "Mathematics",
+            "Science",
+            "English",
+            "Hindi",
+            "Social Studies",
+            "EVS"
+          ],
+          "subjects_truncated": true,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 2000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "12th",
+          "class_min": 12,
+          "class_max": 12,
+          "subjects": [
+            "Mathematics",
+            "Science",
+            "English",
+            "Hindi",
+            "Social Studies",
+            "EVS"
+          ],
+          "subjects_truncated": true,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 2000,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 499,
+      "source_page": 2,
+      "name": "Faiza Ansari",
+      "profile_url": "https://tutorgali.in/tutors/499-faiza-ansari-english-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "400102",
+      "experience_years": 5,
+      "education": "B.Com",
+      "modes": [
+        "online"
+      ],
+      "fee_min_inr": 2000,
+      "fee_max_inr": 6000,
+      "class_min": 0,
+      "class_max": 8,
+      "rates": [
+        {
+          "grade_label": "Nursery to 5th",
+          "class_min": 0,
+          "class_max": 5,
+          "subjects": [
+            "English",
+            "Maths",
+            "Hindi",
+            "Marathi",
+            "Science",
+            "History",
+            "Geography"
+          ],
+          "subjects_truncated": true,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 2000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "6th",
+          "class_min": 6,
+          "class_max": 6,
+          "subjects": [
+            "English",
+            "Maths",
+            "Hindi",
+            "Marathi",
+            "Science",
+            "History",
+            "Geography"
+          ],
+          "subjects_truncated": true,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 4000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "7th",
+          "class_min": 7,
+          "class_max": 7,
+          "subjects": [
+            "English",
+            "Maths",
+            "Hindi",
+            "Marathi",
+            "Science",
+            "History",
+            "Geography"
+          ],
+          "subjects_truncated": true,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 5000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "8th",
+          "class_min": 8,
+          "class_max": 8,
+          "subjects": [
+            "English",
+            "Maths",
+            "Hindi",
+            "Marathi",
+            "Science",
+            "History",
+            "Geography"
+          ],
+          "subjects_truncated": true,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 6000,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 1541,
+      "source_page": 2,
+      "name": "Minakshi rohela",
+      "profile_url": "https://tutorgali.in/tutors/1541-minakshi-rohela-hindi-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "400101",
+      "experience_years": 3,
+      "education": "B.A",
+      "modes": [
+        "online"
+      ],
+      "fee_min_inr": 2000,
+      "fee_max_inr": 2000,
+      "class_min": 0,
+      "class_max": 5,
+      "rates": [
+        {
+          "grade_label": "Nursery to 5th",
+          "class_min": 0,
+          "class_max": 5,
+          "subjects": [
+            "Hindi",
+            "English",
+            "EVS",
+            "Mathematics",
+            "GK"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 2000,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 1672,
+      "source_page": 2,
+      "name": "Shruti Pansari",
+      "profile_url": "https://tutorgali.in/tutors/1672-shruti-pansari-drawing-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "400104",
+      "experience_years": 8,
+      "education": "B.Com",
+      "modes": [
+        "online"
+      ],
+      "fee_min_inr": 2000,
+      "fee_max_inr": 2500,
+      "class_min": 0,
+      "class_max": 12,
+      "rates": [
+        {
+          "grade_label": "Nursery to 5th",
+          "class_min": 0,
+          "class_max": 5,
+          "subjects": [
+            "English",
+            "Hindi",
+            "Mathematics",
+            "Drawing"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 2500,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "6th",
+          "class_min": 6,
+          "class_max": 6,
+          "subjects": [
+            "Mathematics",
+            "Drawing"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 2500,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "7th",
+          "class_min": 7,
+          "class_max": 7,
+          "subjects": [
+            "Mathematics",
+            "Drawing"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 2500,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "8th",
+          "class_min": 8,
+          "class_max": 8,
+          "subjects": [
+            "Mathematics",
+            "Drawing"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 2500,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "9th",
+          "class_min": 9,
+          "class_max": 9,
+          "subjects": [
+            "Drawing"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 2000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "10th",
+          "class_min": 10,
+          "class_max": 10,
+          "subjects": [
+            "Drawing"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 2000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "11th",
+          "class_min": 11,
+          "class_max": 11,
+          "subjects": [
+            "Drawing"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 2000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "12th",
+          "class_min": 12,
+          "class_max": 12,
+          "subjects": [
+            "Drawing"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 2000,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 2667,
+      "source_page": 2,
+      "name": "Naazma Shaikh",
+      "profile_url": "https://tutorgali.in/tutors/2667-naazma-shaikh-hindi-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "400074",
+      "experience_years": 20,
+      "education": "12th Pass",
+      "modes": [
+        "online"
+      ],
+      "fee_min_inr": 2000,
+      "fee_max_inr": 2500,
+      "class_min": 0,
+      "class_max": 10,
+      "rates": [
+        {
+          "grade_label": "Nursery to 5th",
+          "class_min": 0,
+          "class_max": 5,
+          "subjects": [
+            "Mathematics",
+            "Hindi"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 2000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "10th",
+          "class_min": 10,
+          "class_max": 10,
+          "subjects": [
+            "Hindi"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 2500,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 138,
+      "source_page": 2,
+      "name": "Mohammad Anas",
+      "profile_url": "https://tutorgali.in/tutors/138-mohammad-anas-mathematics-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "400029",
+      "experience_years": 1,
+      "education": "B.Tech",
+      "modes": [
+        "online"
+      ],
+      "fee_min_inr": 3000,
+      "fee_max_inr": 5000,
+      "class_min": 6,
+      "class_max": 10,
+      "rates": [
+        {
+          "grade_label": "6th",
+          "class_min": 6,
+          "class_max": 6,
+          "subjects": [
+            "Mathematics",
+            "Science",
+            "English",
+            "Hindi",
+            "Social Studies",
+            "EVS"
+          ],
+          "subjects_truncated": true,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 3000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "7th",
+          "class_min": 7,
+          "class_max": 7,
+          "subjects": [
+            "Mathematics",
+            "Science",
+            "English",
+            "Hindi",
+            "Social Studies",
+            "EVS"
+          ],
+          "subjects_truncated": true,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 3000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "8th",
+          "class_min": 8,
+          "class_max": 8,
+          "subjects": [
+            "Mathematics",
+            "Science",
+            "English",
+            "Hindi",
+            "Social Studies",
+            "EVS"
+          ],
+          "subjects_truncated": true,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 4000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "9th",
+          "class_min": 9,
+          "class_max": 9,
+          "subjects": [
+            "Mathematics",
+            "Science",
+            "English",
+            "Hindi",
+            "Social Studies",
+            "EVS"
+          ],
+          "subjects_truncated": true,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 5000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "10th",
+          "class_min": 10,
+          "class_max": 10,
+          "subjects": [
+            "Mathematics",
+            "Science",
+            "English",
+            "Hindi",
+            "Social Studies",
+            "EVS"
+          ],
+          "subjects_truncated": true,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 5000,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 778,
+      "source_page": 2,
+      "name": "Tayyaba Bhati",
+      "profile_url": "https://tutorgali.in/tutors/778-tayyaba-bhati-all-subjects-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "401203",
+      "experience_years": 6,
+      "education": "Diploma",
+      "modes": [
+        "online"
+      ],
+      "fee_min_inr": 3000,
+      "fee_max_inr": 3000,
+      "class_min": 0,
+      "class_max": 5,
+      "rates": [
+        {
+          "grade_label": "Nursery to 5th",
+          "class_min": 0,
+          "class_max": 5,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 3000,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 1460,
+      "source_page": 2,
+      "name": "KAZI SABA SARAWWAT MOHD SAYEED",
+      "profile_url": "https://tutorgali.in/tutors/1460-kazi-saba-sarawwat-mohd-sayeed-all-subjects-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "400070",
+      "experience_years": 10,
+      "education": "Diploma",
+      "modes": [
+        "online"
+      ],
+      "fee_min_inr": 3000,
+      "fee_max_inr": 3000,
+      "class_min": 0,
+      "class_max": 5,
+      "rates": [
+        {
+          "grade_label": "Nursery to 5th",
+          "class_min": 0,
+          "class_max": 5,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 3000,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 1527,
+      "source_page": 3,
+      "name": "Shagufta Zeeshanali Shaikh",
+      "profile_url": "https://tutorgali.in/tutors/1527-shagufta-zeeshanali-shaikh-all-subjects-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "400058",
+      "experience_years": 5,
+      "education": "B.Com",
+      "modes": [
+        "online"
+      ],
+      "fee_min_inr": 3000,
+      "fee_max_inr": 5000,
+      "class_min": 0,
+      "class_max": 8,
+      "rates": [
+        {
+          "grade_label": "Nursery to 5th",
+          "class_min": 0,
+          "class_max": 5,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 3000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "6th",
+          "class_min": 6,
+          "class_max": 6,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 4000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "7th",
+          "class_min": 7,
+          "class_max": 7,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 5000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "8th",
+          "class_min": 8,
+          "class_max": 8,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 5000,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 1932,
+      "source_page": 3,
+      "name": "Anam Kazi",
+      "profile_url": "https://tutorgali.in/tutors/1932-anam-kazi-mathematics-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "400010",
+      "experience_years": 1,
+      "education": "12th Pass",
+      "modes": [
+        "student_home"
+      ],
+      "fee_min_inr": 3000,
+      "fee_max_inr": 3000,
+      "class_min": 0,
+      "class_max": 5,
+      "rates": [
+        {
+          "grade_label": "Nursery to 5th",
+          "class_min": 0,
+          "class_max": 5,
+          "subjects": [
+            "Mathematics",
+            "Science",
+            "English",
+            "Hindi",
+            "Social Studies",
+            "EVS"
+          ],
+          "subjects_truncated": true,
+          "mode": "student_home",
+          "mode_label": "At Student",
+          "fee_inr": 3000,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 2171,
+      "source_page": 3,
+      "name": "Priyankka patni",
+      "profile_url": "https://tutorgali.in/tutors/2171-priyankka-patni-biology-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "400075",
+      "experience_years": 15,
+      "education": "M.Sc",
+      "modes": [
+        "online"
+      ],
+      "fee_min_inr": 3000,
+      "fee_max_inr": 7000,
+      "class_min": 0,
+      "class_max": 10,
+      "rates": [
+        {
+          "grade_label": "Nursery to 5th",
+          "class_min": 0,
+          "class_max": 5,
+          "subjects": [
+            "Mathematics",
+            "Science",
+            "English",
+            "Hindi",
+            "Social Studies",
+            "EVS"
+          ],
+          "subjects_truncated": true,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 3000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "6th",
+          "class_min": 6,
+          "class_max": 6,
+          "subjects": [
+            "Mathematics",
+            "Science",
+            "English",
+            "Hindi",
+            "Social Studies",
+            "EVS"
+          ],
+          "subjects_truncated": true,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 5000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "7th",
+          "class_min": 7,
+          "class_max": 7,
+          "subjects": [
+            "Mathematics",
+            "Science",
+            "Hindi",
+            "Social Studies",
+            "EVS",
+            "Chemistry"
+          ],
+          "subjects_truncated": true,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 6000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "8th",
+          "class_min": 8,
+          "class_max": 8,
+          "subjects": [
+            "Mathematics",
+            "Science",
+            "Hindi",
+            "Social Studies",
+            "EVS",
+            "Chemistry"
+          ],
+          "subjects_truncated": true,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 7000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "9th",
+          "class_min": 9,
+          "class_max": 9,
+          "subjects": [
+            "Science",
+            "Hindi",
+            "Social Studies",
+            "EVS",
+            "Chemistry",
+            "Biology",
+            "Po"
+          ],
+          "subjects_truncated": true,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 5000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "10th",
+          "class_min": 10,
+          "class_max": 10,
+          "subjects": [
+            "Biology",
+            "Hindi",
+            "Social Studies"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 5000,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 2709,
+      "source_page": 3,
+      "name": "Teena Chawda",
+      "profile_url": "https://tutorgali.in/tutors/2709-teena-chawda-mathematics-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "400080",
+      "experience_years": 10,
+      "education": "M.Sc",
+      "modes": [
+        "online"
+      ],
+      "fee_min_inr": 3000,
+      "fee_max_inr": 6000,
+      "class_min": 0,
+      "class_max": 12,
+      "rates": [
+        {
+          "grade_label": "Nursery to 5th",
+          "class_min": 0,
+          "class_max": 5,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 5000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "6th",
+          "class_min": 6,
+          "class_max": 6,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 6000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "7th",
+          "class_min": 7,
+          "class_max": 7,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 6000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "8th",
+          "class_min": 8,
+          "class_max": 8,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 6000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "9th",
+          "class_min": 9,
+          "class_max": 9,
+          "subjects": [
+            "Mathematics"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 3000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "10th",
+          "class_min": 10,
+          "class_max": 10,
+          "subjects": [
+            "Mathematics"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 4000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "11th",
+          "class_min": 11,
+          "class_max": 11,
+          "subjects": [
+            "Mathematics"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 5000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "12th",
+          "class_min": 12,
+          "class_max": 12,
+          "subjects": [
+            "Mathematics"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 5000,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 3178,
+      "source_page": 3,
+      "name": "Shivani Shah",
+      "profile_url": "https://tutorgali.in/tutors/3178-shivani-shah-all-subjects-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "400002",
+      "experience_years": 5,
+      "education": "B.Com",
+      "modes": [
+        "student_home"
+      ],
+      "fee_min_inr": 3000,
+      "fee_max_inr": 3000,
+      "class_min": 0,
+      "class_max": 5,
+      "rates": [
+        {
+          "grade_label": "Nursery to 5th",
+          "class_min": 0,
+          "class_max": 5,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "student_home",
+          "mode_label": "At Student",
+          "fee_inr": 3000,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 96,
+      "source_page": 3,
+      "name": "Shonnika Rodrigues",
+      "profile_url": "https://tutorgali.in/tutors/96-shonnika-rodrigues-english-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "400103",
+      "experience_years": 2,
+      "education": "Graduate in BMS",
+      "modes": [
+        "online"
+      ],
+      "fee_min_inr": 3500,
+      "fee_max_inr": 5000,
+      "class_min": 0,
+      "class_max": 12,
+      "rates": [
+        {
+          "grade_label": "Nursery to 5th",
+          "class_min": 0,
+          "class_max": 5,
+          "subjects": [
+            "English",
+            "Maths",
+            "Evs",
+            "Computer",
+            "GK",
+            "French",
+            "Value Education"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 4000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "6th",
+          "class_min": 6,
+          "class_max": 6,
+          "subjects": [
+            "English",
+            "Maths",
+            "Science",
+            "Social Studies",
+            "French"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 4000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "7th",
+          "class_min": 7,
+          "class_max": 7,
+          "subjects": [
+            "English",
+            "Maths",
+            "Science",
+            "Social Studies",
+            "French"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 4500,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "8th",
+          "class_min": 8,
+          "class_max": 8,
+          "subjects": [
+            "English",
+            "French"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 3500,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "9th",
+          "class_min": 9,
+          "class_max": 9,
+          "subjects": [
+            "English",
+            "Business Studies",
+            "French"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 4000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "10th",
+          "class_min": 10,
+          "class_max": 10,
+          "subjects": [
+            "English",
+            "Business Studies",
+            "French"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 4500,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "11th",
+          "class_min": 11,
+          "class_max": 11,
+          "subjects": [
+            "English",
+            "OCM",
+            "Business Studies",
+            "French"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 4500,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "12th",
+          "class_min": 12,
+          "class_max": 12,
+          "subjects": [
+            "English",
+            "OCM/ Business Studies",
+            "French"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 5000,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 2183,
+      "source_page": 3,
+      "name": "Ayesha Patni",
+      "profile_url": "https://tutorgali.in/tutors/2183-ayesha-patni-mathematics-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "400102",
+      "experience_years": 1,
+      "education": "BMS",
+      "modes": [
+        "online"
+      ],
+      "fee_min_inr": 3500,
+      "fee_max_inr": 5500,
+      "class_min": 0,
+      "class_max": 12,
+      "rates": [
+        {
+          "grade_label": "Nursery to 5th",
+          "class_min": 0,
+          "class_max": 5,
+          "subjects": [
+            "Mathematics",
+            "Science",
+            "English",
+            "Hindi",
+            "Social Studies",
+            "EVS"
+          ],
+          "subjects_truncated": true,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 3500,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "6th",
+          "class_min": 6,
+          "class_max": 6,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 3500,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "7th",
+          "class_min": 7,
+          "class_max": 7,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 3500,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "8th",
+          "class_min": 8,
+          "class_max": 8,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 3500,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "9th",
+          "class_min": 9,
+          "class_max": 9,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 3500,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "10th",
+          "class_min": 10,
+          "class_max": 10,
+          "subjects": [
+            "Mathematics",
+            "Science",
+            "English",
+            "GK",
+            "History",
+            "Political Scien"
+          ],
+          "subjects_truncated": true,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 5500,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "11th",
+          "class_min": 11,
+          "class_max": 11,
+          "subjects": [
+            "GK",
+            "Accounts",
+            "Business Studies",
+            "Economics"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 5500,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "12th",
+          "class_min": 12,
+          "class_max": 12,
+          "subjects": [
+            "GK",
+            "Accounts",
+            "Business Studies",
+            "Economics"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 5500,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 3480,
+      "source_page": 3,
+      "name": "Amatullah Murtaza Rajodwala",
+      "profile_url": "https://tutorgali.in/tutors/3480-amatullah-murtaza-rajodwala-english-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "400004",
+      "experience_years": 10,
+      "education": "B.Com",
+      "modes": [
+        "online"
+      ],
+      "fee_min_inr": 3500,
+      "fee_max_inr": 3500,
+      "class_min": 8,
+      "class_max": 8,
+      "rates": [
+        {
+          "grade_label": "8th",
+          "class_min": 8,
+          "class_max": 8,
+          "subjects": [
+            "English"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 3500,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 145,
+      "source_page": 3,
+      "name": "Shaikh Shahla",
+      "profile_url": "https://tutorgali.in/tutors/145-shaikh-shahla-mathematics-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "401203",
+      "experience_years": 4,
+      "education": "M.Sc",
+      "modes": [
+        "online"
+      ],
+      "fee_min_inr": 4000,
+      "fee_max_inr": 4000,
+      "class_min": 0,
+      "class_max": 12,
+      "rates": [
+        {
+          "grade_label": "Nursery to 5th",
+          "class_min": 0,
+          "class_max": 5,
+          "subjects": [
+            "Mathematics",
+            "Science",
+            "English",
+            "Hindi",
+            "Social Studies",
+            "EVS"
+          ],
+          "subjects_truncated": true,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 4000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "6th",
+          "class_min": 6,
+          "class_max": 6,
+          "subjects": [
+            "Mathematics",
+            "Science",
+            "English",
+            "Hindi",
+            "Social Studies",
+            "EVS"
+          ],
+          "subjects_truncated": true,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 4000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "7th",
+          "class_min": 7,
+          "class_max": 7,
+          "subjects": [
+            "Mathematics",
+            "Science",
+            "English",
+            "Hindi",
+            "Social Studies",
+            "EVS"
+          ],
+          "subjects_truncated": true,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 4000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "8th",
+          "class_min": 8,
+          "class_max": 8,
+          "subjects": [
+            "Mathematics",
+            "Science",
+            "English",
+            "Hindi",
+            "Social Studies",
+            "EVS"
+          ],
+          "subjects_truncated": true,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 4000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "9th",
+          "class_min": 9,
+          "class_max": 9,
+          "subjects": [
+            "Mathematics",
+            "Science",
+            "English",
+            "Hindi",
+            "Social Studies",
+            "EVS"
+          ],
+          "subjects_truncated": true,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 4000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "10th",
+          "class_min": 10,
+          "class_max": 10,
+          "subjects": [
+            "Mathematics",
+            "Science",
+            "English",
+            "Hindi",
+            "Social Studies",
+            "EVS"
+          ],
+          "subjects_truncated": true,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 4000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "11th",
+          "class_min": 11,
+          "class_max": 11,
+          "subjects": [
+            "Mathematics",
+            "Science",
+            "English",
+            "Hindi",
+            "Social Studies",
+            "EVS"
+          ],
+          "subjects_truncated": true,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 4000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "12th",
+          "class_min": 12,
+          "class_max": 12,
+          "subjects": [
+            "Mathematics",
+            "Science",
+            "English",
+            "Hindi",
+            "Social Studies",
+            "EVS"
+          ],
+          "subjects_truncated": true,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 4000,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 1001,
+      "source_page": 3,
+      "name": "Shruti Khandelwal",
+      "profile_url": "https://tutorgali.in/tutors/1001-shruti-khandelwal-all-subjects-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "400028",
+      "experience_years": 6,
+      "education": "M.Sc",
+      "modes": [
+        "student_home"
+      ],
+      "fee_min_inr": 4000,
+      "fee_max_inr": 5000,
+      "class_min": 0,
+      "class_max": 8,
+      "rates": [
+        {
+          "grade_label": "Nursery to 5th",
+          "class_min": 0,
+          "class_max": 5,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "student_home",
+          "mode_label": "At Student",
+          "fee_inr": 4000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "6th",
+          "class_min": 6,
+          "class_max": 6,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "student_home",
+          "mode_label": "At Student",
+          "fee_inr": 4500,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "7th",
+          "class_min": 7,
+          "class_max": 7,
+          "subjects": [
+            "Mathematics",
+            "Science",
+            "English",
+            "Hindi",
+            "Social Studies",
+            "EVS"
+          ],
+          "subjects_truncated": false,
+          "mode": "student_home",
+          "mode_label": "At Student",
+          "fee_inr": 4500,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "8th",
+          "class_min": 8,
+          "class_max": 8,
+          "subjects": [
+            "Mathematics",
+            "Science",
+            "English",
+            "Hindi",
+            "Social Studies",
+            "EVS"
+          ],
+          "subjects_truncated": false,
+          "mode": "student_home",
+          "mode_label": "At Student",
+          "fee_inr": 5000,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 1206,
+      "source_page": 3,
+      "name": "Sahil Shaikh",
+      "profile_url": "https://tutorgali.in/tutors/1206-sahil-shaikh-all-subjects-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "400008",
+      "experience_years": 15,
+      "education": "MBA",
+      "modes": [
+        "online"
+      ],
+      "fee_min_inr": 4000,
+      "fee_max_inr": 8000,
+      "class_min": 8,
+      "class_max": 12,
+      "rates": [
+        {
+          "grade_label": "8th",
+          "class_min": 8,
+          "class_max": 8,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 4000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "9th",
+          "class_min": 9,
+          "class_max": 9,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 5000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "10th",
+          "class_min": 10,
+          "class_max": 10,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 8000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "11th",
+          "class_min": 11,
+          "class_max": 11,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 5000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "12th",
+          "class_min": 12,
+          "class_max": 12,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 8000,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 1582,
+      "source_page": 3,
+      "name": "Riddhi P",
+      "profile_url": "https://tutorgali.in/tutors/1582-riddhi-p-all-subjects-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "400071",
+      "experience_years": 9,
+      "education": "Diploma",
+      "modes": [
+        "online"
+      ],
+      "fee_min_inr": 4000,
+      "fee_max_inr": 8000,
+      "class_min": 0,
+      "class_max": 8,
+      "rates": [
+        {
+          "grade_label": "Nursery to 5th",
+          "class_min": 0,
+          "class_max": 5,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 4000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "6th",
+          "class_min": 6,
+          "class_max": 6,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 6000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "7th",
+          "class_min": 7,
+          "class_max": 7,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 6000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "8th",
+          "class_min": 8,
+          "class_max": 8,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 8000,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 2683,
+      "source_page": 3,
+      "name": "shubham kumar",
+      "profile_url": "https://tutorgali.in/tutors/2683-shubham-kumar-mathematics-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "421306",
+      "experience_years": 2,
+      "education": "M.Tech",
+      "modes": [
+        "online"
+      ],
+      "fee_min_inr": 4000,
+      "fee_max_inr": 5000,
+      "class_min": 6,
+      "class_max": 10,
+      "rates": [
+        {
+          "grade_label": "6th",
+          "class_min": 6,
+          "class_max": 6,
+          "subjects": [
+            "Mathematics",
+            "Science",
+            "Physics",
+            "Chemistry"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 4000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "7th",
+          "class_min": 7,
+          "class_max": 7,
+          "subjects": [
+            "Mathematics",
+            "Science",
+            "Physics",
+            "Chemistry"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 4000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "8th",
+          "class_min": 8,
+          "class_max": 8,
+          "subjects": [
+            "Mathematics",
+            "Science",
+            "Physics",
+            "Chemistry"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 5000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "9th",
+          "class_min": 9,
+          "class_max": 9,
+          "subjects": [
+            "Mathematics",
+            "Science",
+            "Physics",
+            "Chemistry"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 5000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "10th",
+          "class_min": 10,
+          "class_max": 10,
+          "subjects": [
+            "Mathematics",
+            "Science",
+            "Physics",
+            "Chemistry"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 5000,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 3063,
+      "source_page": 3,
+      "name": "Vinita Khurana",
+      "profile_url": "https://tutorgali.in/tutors/3063-vinita-khurana-english-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "400052",
+      "experience_years": 29,
+      "education": "B.Com",
+      "modes": [
+        "online"
+      ],
+      "fee_min_inr": 4000,
+      "fee_max_inr": 4500,
+      "class_min": 8,
+      "class_max": 10,
+      "rates": [
+        {
+          "grade_label": "8th",
+          "class_min": 8,
+          "class_max": 8,
+          "subjects": [
+            "English",
+            "History",
+            "Geography",
+            "EVS"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 4000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "9th",
+          "class_min": 9,
+          "class_max": 9,
+          "subjects": [
+            "English",
+            "EVS",
+            "History",
+            "Geography"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 4500,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "10th",
+          "class_min": 10,
+          "class_max": 10,
+          "subjects": [
+            "English",
+            "EVS",
+            "History",
+            "Geography"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 4500,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 571,
+      "source_page": 3,
+      "name": "Firdaus Badami",
+      "profile_url": "https://tutorgali.in/tutors/571-firdaus-badami-eng-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "400010",
+      "experience_years": 18,
+      "education": "B.A",
+      "modes": [
+        "online"
+      ],
+      "fee_min_inr": 4200,
+      "fee_max_inr": 4500,
+      "class_min": 6,
+      "class_max": 8,
+      "rates": [
+        {
+          "grade_label": "6th",
+          "class_min": 6,
+          "class_max": 6,
+          "subjects": [
+            "Eng",
+            "sc",
+            "history",
+            "geog. Rs 4200 per subject"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 4200,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "7th",
+          "class_min": 7,
+          "class_max": 7,
+          "subjects": [
+            "Eng",
+            "sc",
+            "history",
+            "geog. Rs 4200 per subject"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 4200,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "8th",
+          "class_min": 8,
+          "class_max": 8,
+          "subjects": [
+            "Eng",
+            "sc",
+            "history",
+            "geog. Rs 4500 per subject"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 4500,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 234,
+      "source_page": 3,
+      "name": "Shivani Punjabi",
+      "profile_url": "https://tutorgali.in/tutors/234-shivani-punjabi-english-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "400050",
+      "experience_years": 5,
+      "education": "B.Com",
+      "modes": [
+        "tutor_place"
+      ],
+      "fee_min_inr": 5000,
+      "fee_max_inr": 5000,
+      "class_min": 0,
+      "class_max": 5,
+      "rates": [
+        {
+          "grade_label": "Nursery to 5th",
+          "class_min": 0,
+          "class_max": 5,
+          "subjects": [
+            "English",
+            "Math",
+            "Science",
+            "Hindi",
+            "Marathi",
+            "EVs",
+            "History",
+            "Geogr"
+          ],
+          "subjects_truncated": true,
+          "mode": "tutor_place",
+          "mode_label": "At Tutor",
+          "fee_inr": 5000,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 517,
+      "source_page": 3,
+      "name": "Binita bathiya",
+      "profile_url": "https://tutorgali.in/tutors/517-binita-bathiya-all-sunjects-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "400002",
+      "experience_years": 13,
+      "education": "I have done my graduation as well as eecd and phonic course",
+      "modes": [
+        "online"
+      ],
+      "fee_min_inr": 5000,
+      "fee_max_inr": 5000,
+      "class_min": 0,
+      "class_max": 5,
+      "rates": [
+        {
+          "grade_label": "Nursery to 5th",
+          "class_min": 0,
+          "class_max": 5,
+          "subjects": [
+            "All sunjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 5000,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 699,
+      "source_page": 3,
+      "name": "Ayesha Sayyed",
+      "profile_url": "https://tutorgali.in/tutors/699-ayesha-sayyed-all-subjects-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "400102",
+      "experience_years": 3,
+      "education": "B.Sc",
+      "modes": [
+        "online"
+      ],
+      "fee_min_inr": 5000,
+      "fee_max_inr": 5000,
+      "class_min": 0,
+      "class_max": 6,
+      "rates": [
+        {
+          "grade_label": "Nursery to 5th",
+          "class_min": 0,
+          "class_max": 5,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 5000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "6th",
+          "class_min": 6,
+          "class_max": 6,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 5000,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 910,
+      "source_page": 3,
+      "name": "Aslita Rodrigues",
+      "profile_url": "https://tutorgali.in/tutors/910-aslita-rodrigues-geography-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "400055",
+      "experience_years": 5,
+      "education": "M.A",
+      "modes": [
+        "online"
+      ],
+      "fee_min_inr": 5000,
+      "fee_max_inr": 6000,
+      "class_min": 0,
+      "class_max": 7,
+      "rates": [
+        {
+          "grade_label": "Nursery to 5th",
+          "class_min": 0,
+          "class_max": 5,
+          "subjects": [
+            "Geography",
+            "History",
+            "GK",
+            "Drawing",
+            "Social Studies",
+            "Mathematic"
+          ],
+          "subjects_truncated": true,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 5000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "6th",
+          "class_min": 6,
+          "class_max": 6,
+          "subjects": [
+            "Geography",
+            "History",
+            "GK",
+            "Drawing",
+            "Social Studies",
+            "Mathematic"
+          ],
+          "subjects_truncated": true,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 5000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "7th",
+          "class_min": 7,
+          "class_max": 7,
+          "subjects": [
+            "Geography",
+            "History",
+            "GK",
+            "Drawing",
+            "Social Studies",
+            "Mathematic"
+          ],
+          "subjects_truncated": true,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 6000,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 1046,
+      "source_page": 3,
+      "name": "Shilpee Mukesh Shrivastav",
+      "profile_url": "https://tutorgali.in/tutors/1046-shilpee-mukesh-shrivastav-mathematics-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "400063",
+      "experience_years": 23,
+      "education": "M.Sc",
+      "modes": [
+        "online"
+      ],
+      "fee_min_inr": 5000,
+      "fee_max_inr": 7000,
+      "class_min": 0,
+      "class_max": 9,
+      "rates": [
+        {
+          "grade_label": "Nursery to 5th",
+          "class_min": 0,
+          "class_max": 5,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 5000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "6th",
+          "class_min": 6,
+          "class_max": 6,
+          "subjects": [
+            "Mathematics",
+            "Science"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 5000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "7th",
+          "class_min": 7,
+          "class_max": 7,
+          "subjects": [
+            "Mathematics",
+            "Science"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 5000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "8th",
+          "class_min": 8,
+          "class_max": 8,
+          "subjects": [
+            "Mathematics",
+            "Science"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 6000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "9th",
+          "class_min": 9,
+          "class_max": 9,
+          "subjects": [
+            "Mathematics",
+            "Science"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 7000,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 1173,
+      "source_page": 4,
+      "name": "Raj Shelar",
+      "profile_url": "https://tutorgali.in/tutors/1173-raj-shelar-accounts-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "400064",
+      "experience_years": 5,
+      "education": "Mcom + B.ed",
+      "modes": [
+        "online"
+      ],
+      "fee_min_inr": 5000,
+      "fee_max_inr": 17000,
+      "class_min": 0,
+      "class_max": 12,
+      "rates": [
+        {
+          "grade_label": "Nursery to 5th",
+          "class_min": 0,
+          "class_max": 5,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 10000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "6th",
+          "class_min": 6,
+          "class_max": 6,
+          "subjects": [
+            "Mathematics"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 5000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "11th",
+          "class_min": 11,
+          "class_max": 11,
+          "subjects": [
+            "Accounts",
+            "Business Studies"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 15000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "12th",
+          "class_min": 12,
+          "class_max": 12,
+          "subjects": [
+            "Accounts",
+            "Business Studies"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 17000,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 1519,
+      "source_page": 4,
+      "name": "Asma Hasan Thakur",
+      "profile_url": "https://tutorgali.in/tutors/1519-asma-hasan-thakur-all-subjects-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "400024",
+      "experience_years": 4,
+      "education": "M.Sc",
+      "modes": [
+        "online"
+      ],
+      "fee_min_inr": 5000,
+      "fee_max_inr": 6000,
+      "class_min": 6,
+      "class_max": 9,
+      "rates": [
+        {
+          "grade_label": "6th",
+          "class_min": 6,
+          "class_max": 6,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 5000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "7th",
+          "class_min": 7,
+          "class_max": 7,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 5000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "8th",
+          "class_min": 8,
+          "class_max": 8,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 5500,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "9th",
+          "class_min": 9,
+          "class_max": 9,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 6000,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 1557,
+      "source_page": 4,
+      "name": "Hemali Munshi",
+      "profile_url": "https://tutorgali.in/tutors/1557-hemali-munshi-all-subjects-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "400066",
+      "experience_years": 25,
+      "education": "B.Com",
+      "modes": [
+        "online"
+      ],
+      "fee_min_inr": 5000,
+      "fee_max_inr": 8000,
+      "class_min": 6,
+      "class_max": 8,
+      "rates": [
+        {
+          "grade_label": "6th",
+          "class_min": 6,
+          "class_max": 6,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 5000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "7th",
+          "class_min": 7,
+          "class_max": 7,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 6000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "8th",
+          "class_min": 8,
+          "class_max": 8,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 8000,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 1953,
+      "source_page": 4,
+      "name": "rizwana khan",
+      "profile_url": "https://tutorgali.in/tutors/1953-rizwana-khan-all-subjects-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "400058",
+      "experience_years": 15,
+      "education": "M.com",
+      "modes": [
+        "online"
+      ],
+      "fee_min_inr": 5000,
+      "fee_max_inr": 10000,
+      "class_min": 0,
+      "class_max": 12,
+      "rates": [
+        {
+          "grade_label": "Nursery to 5th",
+          "class_min": 0,
+          "class_max": 5,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 5000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "6th",
+          "class_min": 6,
+          "class_max": 6,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 5000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "7th",
+          "class_min": 7,
+          "class_max": 7,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 6000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "8th",
+          "class_min": 8,
+          "class_max": 8,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 7000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "9th",
+          "class_min": 9,
+          "class_max": 9,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 8000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "10th",
+          "class_min": 10,
+          "class_max": 10,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 9000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "11th",
+          "class_min": 11,
+          "class_max": 11,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 10000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "12th",
+          "class_min": 12,
+          "class_max": 12,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 10000,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 2092,
+      "source_page": 4,
+      "name": "Ansh Pal",
+      "profile_url": "https://tutorgali.in/tutors/2092-ansh-pal-mathematics-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "401209",
+      "experience_years": 2,
+      "education": "12th Pass",
+      "modes": [
+        "tutor_place"
+      ],
+      "fee_min_inr": 5000,
+      "fee_max_inr": 10000,
+      "class_min": 8,
+      "class_max": 12,
+      "rates": [
+        {
+          "grade_label": "8th",
+          "class_min": 8,
+          "class_max": 8,
+          "subjects": [
+            "Mathematics",
+            "Hindi"
+          ],
+          "subjects_truncated": false,
+          "mode": "tutor_place",
+          "mode_label": "At Tutor",
+          "fee_inr": 5000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "9th",
+          "class_min": 9,
+          "class_max": 9,
+          "subjects": [
+            "Mathematics",
+            "Hindi"
+          ],
+          "subjects_truncated": false,
+          "mode": "tutor_place",
+          "mode_label": "At Tutor",
+          "fee_inr": 6000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "10th",
+          "class_min": 10,
+          "class_max": 10,
+          "subjects": [
+            "Mathematics",
+            "Hindi"
+          ],
+          "subjects_truncated": false,
+          "mode": "tutor_place",
+          "mode_label": "At Tutor",
+          "fee_inr": 7000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "11th",
+          "class_min": 11,
+          "class_max": 11,
+          "subjects": [
+            "Mathematics",
+            "Accounts",
+            "Economics"
+          ],
+          "subjects_truncated": false,
+          "mode": "tutor_place",
+          "mode_label": "At Tutor",
+          "fee_inr": 10000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "12th",
+          "class_min": 12,
+          "class_max": 12,
+          "subjects": [
+            "Mathematics",
+            "Economics",
+            "Accounts",
+            "Business Studies"
+          ],
+          "subjects_truncated": false,
+          "mode": "tutor_place",
+          "mode_label": "At Tutor",
+          "fee_inr": 10000,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 2220,
+      "source_page": 4,
+      "name": "Kasturi M",
+      "profile_url": "https://tutorgali.in/tutors/2220-kasturi-m-english-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "402107",
+      "experience_years": null,
+      "education": "12th Pass",
+      "modes": [
+        "online"
+      ],
+      "fee_min_inr": 5000,
+      "fee_max_inr": 5000,
+      "class_min": 0,
+      "class_max": 7,
+      "rates": [
+        {
+          "grade_label": "Nursery to 5th",
+          "class_min": 0,
+          "class_max": 5,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 5000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "6th",
+          "class_min": 6,
+          "class_max": 6,
+          "subjects": [
+            "English",
+            "Drawing",
+            "Mathematics"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 5000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "7th",
+          "class_min": 7,
+          "class_max": 7,
+          "subjects": [
+            "English",
+            "Drawing",
+            "Mathematics"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 5000,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 2343,
+      "source_page": 4,
+      "name": "Vaishali Bhandari",
+      "profile_url": "https://tutorgali.in/tutors/2343-vaishali-bhandari-social-studies-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "400101",
+      "experience_years": 7,
+      "education": "MBA",
+      "modes": [
+        "online"
+      ],
+      "fee_min_inr": 5000,
+      "fee_max_inr": 5000,
+      "class_min": 10,
+      "class_max": 10,
+      "rates": [
+        {
+          "grade_label": "10th",
+          "class_min": 10,
+          "class_max": 10,
+          "subjects": [
+            "Social Studies",
+            "English"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 5000,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 3114,
+      "source_page": 4,
+      "name": "Prafulla Killawala",
+      "profile_url": "https://tutorgali.in/tutors/3114-prafulla-killawala-mathematics-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "400057",
+      "experience_years": 15,
+      "education": "B.Com",
+      "modes": [
+        "online"
+      ],
+      "fee_min_inr": 5000,
+      "fee_max_inr": 5000,
+      "class_min": 0,
+      "class_max": 8,
+      "rates": [
+        {
+          "grade_label": "Nursery to 5th",
+          "class_min": 0,
+          "class_max": 5,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 5000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "6th",
+          "class_min": 6,
+          "class_max": 6,
+          "subjects": [
+            "Mathematics",
+            "Accounts"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 5000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "7th",
+          "class_min": 7,
+          "class_max": 7,
+          "subjects": [
+            "Mathematics",
+            "Accounts"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 5000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "8th",
+          "class_min": 8,
+          "class_max": 8,
+          "subjects": [
+            "Mathematics",
+            "Accounts"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 5000,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 289,
+      "source_page": 4,
+      "name": "Richa Sanjay Richharia",
+      "profile_url": "https://tutorgali.in/tutors/289-richa-sanjay-richharia-mathematics-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "400066",
+      "experience_years": 24,
+      "education": "M.Sc",
+      "modes": [
+        "online"
+      ],
+      "fee_min_inr": 5500,
+      "fee_max_inr": 7000,
+      "class_min": 6,
+      "class_max": 8,
+      "rates": [
+        {
+          "grade_label": "6th",
+          "class_min": 6,
+          "class_max": 6,
+          "subjects": [
+            "Mathematics",
+            "Science",
+            "English",
+            "Hindi",
+            "Social Studies",
+            "EVS"
+          ],
+          "subjects_truncated": true,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 5500,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "7th",
+          "class_min": 7,
+          "class_max": 7,
+          "subjects": [
+            "Mathematics",
+            "Science",
+            "English",
+            "Hindi",
+            "Social Studies",
+            "EVS"
+          ],
+          "subjects_truncated": true,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 5500,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "8th",
+          "class_min": 8,
+          "class_max": 8,
+          "subjects": [
+            "Mathematics",
+            "Science",
+            "English",
+            "Hindi",
+            "Social Studies",
+            "EVS"
+          ],
+          "subjects_truncated": true,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 7000,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 659,
+      "source_page": 4,
+      "name": "Diya Patel",
+      "profile_url": "https://tutorgali.in/tutors/659-diya-patel-all-subjects-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "400060",
+      "experience_years": 5,
+      "education": "B.Sc",
+      "modes": [
+        "online"
+      ],
+      "fee_min_inr": 5500,
+      "fee_max_inr": 13000,
+      "class_min": 0,
+      "class_max": 10,
+      "rates": [
+        {
+          "grade_label": "Nursery to 5th",
+          "class_min": 0,
+          "class_max": 5,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 5500,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "6th",
+          "class_min": 6,
+          "class_max": 6,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 8000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "7th",
+          "class_min": 7,
+          "class_max": 7,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 10500,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "8th",
+          "class_min": 8,
+          "class_max": 8,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 10500,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "9th",
+          "class_min": 9,
+          "class_max": 9,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 12500,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "10th",
+          "class_min": 10,
+          "class_max": 10,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 13000,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 245,
+      "source_page": 4,
+      "name": "Vidhi patadia",
+      "profile_url": "https://tutorgali.in/tutors/245-vidhi-patadia-mathematics-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "400060",
+      "experience_years": 1,
+      "education": "B.Com",
+      "modes": [
+        "online"
+      ],
+      "fee_min_inr": 6000,
+      "fee_max_inr": 6000,
+      "class_min": 0,
+      "class_max": 5,
+      "rates": [
+        {
+          "grade_label": "Nursery to 5th",
+          "class_min": 0,
+          "class_max": 5,
+          "subjects": [
+            "Mathematics",
+            "English",
+            "Hindi",
+            "EVS",
+            "GK",
+            "Physical Education"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 6000,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 495,
+      "source_page": 4,
+      "name": "FATIMA SAYYED",
+      "profile_url": "https://tutorgali.in/tutors/495-fatima-sayyed-mathematics-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "401208",
+      "experience_years": 15,
+      "education": "B.Com",
+      "modes": [
+        "online"
+      ],
+      "fee_min_inr": 6000,
+      "fee_max_inr": 6000,
+      "class_min": 0,
+      "class_max": 5,
+      "rates": [
+        {
+          "grade_label": "Nursery to 5th",
+          "class_min": 0,
+          "class_max": 5,
+          "subjects": [
+            "Mathematics",
+            "Science",
+            "English",
+            "Hindi",
+            "Social Studies",
+            "EVS"
+          ],
+          "subjects_truncated": true,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 6000,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 2305,
+      "source_page": 4,
+      "name": "Deepak Choudhary",
+      "profile_url": "https://tutorgali.in/tutors/2305-deepak-choudhary-neet-ug-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "400706",
+      "experience_years": 2,
+      "education": "MBBS",
+      "modes": [],
+      "fee_min_inr": null,
+      "fee_max_inr": null,
+      "class_min": null,
+      "class_max": null,
+      "rates": []
+    },
+    {
+      "source_tutor_id": 682,
+      "source_page": 4,
+      "name": "Anaya",
+      "profile_url": "https://tutorgali.in/tutors/682-anaya-all-subjects-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "400050",
+      "experience_years": 5,
+      "education": "12th Pass",
+      "modes": [
+        "online"
+      ],
+      "fee_min_inr": 6500,
+      "fee_max_inr": 8000,
+      "class_min": 0,
+      "class_max": 6,
+      "rates": [
+        {
+          "grade_label": "Nursery to 5th",
+          "class_min": 0,
+          "class_max": 5,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 6500,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "6th",
+          "class_min": 6,
+          "class_max": 6,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 8000,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 189,
+      "source_page": 4,
+      "name": "Ankita Gupta",
+      "profile_url": "https://tutorgali.in/tutors/189-ankita-gupta-mathematics-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "400101",
+      "experience_years": 15,
+      "education": "M.A",
+      "modes": [
+        "online"
+      ],
+      "fee_min_inr": 7000,
+      "fee_max_inr": 8000,
+      "class_min": 6,
+      "class_max": 8,
+      "rates": [
+        {
+          "grade_label": "6th",
+          "class_min": 6,
+          "class_max": 6,
+          "subjects": [
+            "Mathematics",
+            "Physics",
+            "Chemistry",
+            "Biology",
+            "History",
+            "Geography"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 7000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "7th",
+          "class_min": 7,
+          "class_max": 7,
+          "subjects": [
+            "Mathematics",
+            "Physics",
+            "Chemistry",
+            "Biology",
+            "History",
+            "Geography"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 7500,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "8th",
+          "class_min": 8,
+          "class_max": 8,
+          "subjects": [
+            "Mathematics",
+            "Physics",
+            "Chemistry",
+            "Biology",
+            "History",
+            "Geography"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 8000,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 462,
+      "source_page": 4,
+      "name": "Siddiqua Kazim",
+      "profile_url": "https://tutorgali.in/tutors/462-siddiqua-kazim-mathematics-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "401107",
+      "experience_years": 5,
+      "education": "M.A",
+      "modes": [
+        "online"
+      ],
+      "fee_min_inr": 7000,
+      "fee_max_inr": 7000,
+      "class_min": 0,
+      "class_max": 6,
+      "rates": [
+        {
+          "grade_label": "Nursery to 5th",
+          "class_min": 0,
+          "class_max": 5,
+          "subjects": [
+            "Mathematics",
+            "English",
+            "Hindi",
+            "EVS",
+            "Science",
+            "History",
+            "Geograp"
+          ],
+          "subjects_truncated": true,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 7000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "6th",
+          "class_min": 6,
+          "class_max": 6,
+          "subjects": [
+            "Mathematics",
+            "English",
+            "Hindi",
+            "EVS",
+            "Science",
+            "History",
+            "Geograp"
+          ],
+          "subjects_truncated": true,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 7000,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 1236,
+      "source_page": 4,
+      "name": "Muskan Ansari",
+      "profile_url": "https://tutorgali.in/tutors/1236-muskan-ansari-mathematics-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "400017",
+      "experience_years": 2,
+      "education": "B.Sc",
+      "modes": [
+        "student_home"
+      ],
+      "fee_min_inr": 7000,
+      "fee_max_inr": 7000,
+      "class_min": 0,
+      "class_max": 5,
+      "rates": [
+        {
+          "grade_label": "Nursery to 5th",
+          "class_min": 0,
+          "class_max": 5,
+          "subjects": [
+            "Mathematics",
+            "Science",
+            "English",
+            "Hindi",
+            "EVS"
+          ],
+          "subjects_truncated": false,
+          "mode": "student_home",
+          "mode_label": "At Student",
+          "fee_inr": 7000,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 2483,
+      "source_page": 4,
+      "name": "Saili Dilip Bhosale",
+      "profile_url": "https://tutorgali.in/tutors/2483-saili-dilip-bhosale-all-subjects-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "410208",
+      "experience_years": 15,
+      "education": "Masters in Education",
+      "modes": [
+        "online"
+      ],
+      "fee_min_inr": 7000,
+      "fee_max_inr": 10000,
+      "class_min": 0,
+      "class_max": 12,
+      "rates": [
+        {
+          "grade_label": "Nursery to 5th",
+          "class_min": 0,
+          "class_max": 5,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 7000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "6th",
+          "class_min": 6,
+          "class_max": 6,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 8000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "7th",
+          "class_min": 7,
+          "class_max": 7,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 9000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "8th",
+          "class_min": 8,
+          "class_max": 8,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 10000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "9th",
+          "class_min": 9,
+          "class_max": 9,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 10000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "10th",
+          "class_min": 10,
+          "class_max": 10,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 10000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "11th",
+          "class_min": 11,
+          "class_max": 11,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 10000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "12th",
+          "class_min": 12,
+          "class_max": 12,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 10000,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 3038,
+      "source_page": 4,
+      "name": "Jyoti Achary",
+      "profile_url": "https://tutorgali.in/tutors/3038-jyoti-achary-english-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "400101",
+      "experience_years": 5,
+      "education": "B.Com",
+      "modes": [
+        "student_home"
+      ],
+      "fee_min_inr": 7000,
+      "fee_max_inr": 7000,
+      "class_min": 0,
+      "class_max": 5,
+      "rates": [
+        {
+          "grade_label": "Nursery to 5th",
+          "class_min": 0,
+          "class_max": 5,
+          "subjects": [
+            "English",
+            "Mathematics",
+            "Social Studies",
+            "EVS",
+            "Science"
+          ],
+          "subjects_truncated": false,
+          "mode": "student_home",
+          "mode_label": "At Student",
+          "fee_inr": 7000,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 2469,
+      "source_page": 4,
+      "name": "Indresh Yadav",
+      "profile_url": "https://tutorgali.in/tutors/2469-indresh-yadav-mathematics-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "400097",
+      "experience_years": 15,
+      "education": "M.Sc",
+      "modes": [
+        "online"
+      ],
+      "fee_min_inr": 7500,
+      "fee_max_inr": 12000,
+      "class_min": 6,
+      "class_max": 12,
+      "rates": [
+        {
+          "grade_label": "6th",
+          "class_min": 6,
+          "class_max": 6,
+          "subjects": [
+            "Mathematics",
+            "Science"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 7500,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "7th",
+          "class_min": 7,
+          "class_max": 7,
+          "subjects": [
+            "Mathematics",
+            "Science"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 8000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "8th",
+          "class_min": 8,
+          "class_max": 8,
+          "subjects": [
+            "Mathematics",
+            "Science"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 8500,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "9th",
+          "class_min": 9,
+          "class_max": 9,
+          "subjects": [
+            "Mathematics",
+            "Science",
+            "Physics"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 10000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "10th",
+          "class_min": 10,
+          "class_max": 10,
+          "subjects": [
+            "Mathematics",
+            "Science",
+            "Physics"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 11000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "11th",
+          "class_min": 11,
+          "class_max": 11,
+          "subjects": [
+            "Mathematics",
+            "Physics"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 12000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "12th",
+          "class_min": 12,
+          "class_max": 12,
+          "subjects": [
+            "Mathematics",
+            "Physics"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 12000,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 2397,
+      "source_page": 5,
+      "name": "Deeba Mattoo",
+      "profile_url": "https://tutorgali.in/tutors/2397-deeba-mattoo-english-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "400101",
+      "experience_years": 12,
+      "education": "MBA",
+      "modes": [
+        "online"
+      ],
+      "fee_min_inr": 8000,
+      "fee_max_inr": 8000,
+      "class_min": 6,
+      "class_max": 12,
+      "rates": [
+        {
+          "grade_label": "6th",
+          "class_min": 6,
+          "class_max": 6,
+          "subjects": [
+            "English",
+            "Business Studies"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 8000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "7th",
+          "class_min": 7,
+          "class_max": 7,
+          "subjects": [
+            "English",
+            "Business Studies"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 8000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "8th",
+          "class_min": 8,
+          "class_max": 8,
+          "subjects": [
+            "English",
+            "Business Studies"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 8000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "9th",
+          "class_min": 9,
+          "class_max": 9,
+          "subjects": [
+            "English",
+            "Business Studies"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 8000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "10th",
+          "class_min": 10,
+          "class_max": 10,
+          "subjects": [
+            "English",
+            "Business Studies"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 8000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "11th",
+          "class_min": 11,
+          "class_max": 11,
+          "subjects": [
+            "English",
+            "Business Studies"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 8000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "12th",
+          "class_min": 12,
+          "class_max": 12,
+          "subjects": [
+            "English",
+            "Business Studies"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 8000,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 1073,
+      "source_page": 5,
+      "name": "Kkajal Wadhwa",
+      "profile_url": "https://tutorgali.in/tutors/1073-kkajal-wadhwa-all-subjects-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "400080",
+      "experience_years": 25,
+      "education": "M.A",
+      "modes": [
+        "online"
+      ],
+      "fee_min_inr": 10000,
+      "fee_max_inr": 20000,
+      "class_min": 8,
+      "class_max": 12,
+      "rates": [
+        {
+          "grade_label": "8th",
+          "class_min": 8,
+          "class_max": 8,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 10000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "9th",
+          "class_min": 9,
+          "class_max": 9,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 15000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "10th",
+          "class_min": 10,
+          "class_max": 10,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 20000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "11th",
+          "class_min": 11,
+          "class_max": 11,
+          "subjects": [
+            "Mathematics",
+            "English",
+            "Hindi",
+            "Social Studies",
+            "Economics",
+            "His"
+          ],
+          "subjects_truncated": true,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 18000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "12th",
+          "class_min": 12,
+          "class_max": 12,
+          "subjects": [
+            "Mathematics",
+            "English",
+            "Hindi",
+            "Social Studies",
+            "Economics",
+            "His"
+          ],
+          "subjects_truncated": true,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 18000,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 1077,
+      "source_page": 5,
+      "name": "Param kaur",
+      "profile_url": "https://tutorgali.in/tutors/1077-param-kaur-mathematics-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "400071",
+      "experience_years": 15,
+      "education": "Bsc B.ED",
+      "modes": [
+        "online"
+      ],
+      "fee_min_inr": 10000,
+      "fee_max_inr": 10000,
+      "class_min": 0,
+      "class_max": 5,
+      "rates": [
+        {
+          "grade_label": "Nursery to 5th",
+          "class_min": 0,
+          "class_max": 5,
+          "subjects": [
+            "Mathematics",
+            "Science",
+            "English",
+            "Hindi",
+            "Social Studies",
+            "EVS"
+          ],
+          "subjects_truncated": true,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 10000,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 1647,
+      "source_page": 5,
+      "name": "POOJA GOND",
+      "profile_url": "https://tutorgali.in/tutors/1647-pooja-gond-science-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "401303",
+      "experience_years": 3,
+      "education": "B.Sc",
+      "modes": [
+        "online"
+      ],
+      "fee_min_inr": 10000,
+      "fee_max_inr": 10000,
+      "class_min": 0,
+      "class_max": 6,
+      "rates": [
+        {
+          "grade_label": "Nursery to 5th",
+          "class_min": 0,
+          "class_max": 5,
+          "subjects": [
+            "Science",
+            "Sociology",
+            "English",
+            "Mathematics",
+            "Social Studies",
+            "E"
+          ],
+          "subjects_truncated": true,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 10000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "6th",
+          "class_min": 6,
+          "class_max": 6,
+          "subjects": [
+            "Science",
+            "EVS",
+            "Biology"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 10000,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 2566,
+      "source_page": 5,
+      "name": "Aditya Upadhyay",
+      "profile_url": "https://tutorgali.in/tutors/2566-aditya-upadhyay-all-subjects-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "400097",
+      "experience_years": 7,
+      "education": "M.Sc",
+      "modes": [
+        "student_home"
+      ],
+      "fee_min_inr": 10000,
+      "fee_max_inr": 20000,
+      "class_min": 6,
+      "class_max": 10,
+      "rates": [
+        {
+          "grade_label": "6th",
+          "class_min": 6,
+          "class_max": 6,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "student_home",
+          "mode_label": "At Student",
+          "fee_inr": 10000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "7th",
+          "class_min": 7,
+          "class_max": 7,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "student_home",
+          "mode_label": "At Student",
+          "fee_inr": 12000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "8th",
+          "class_min": 8,
+          "class_max": 8,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "student_home",
+          "mode_label": "At Student",
+          "fee_inr": 15000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "9th",
+          "class_min": 9,
+          "class_max": 9,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "student_home",
+          "mode_label": "At Student",
+          "fee_inr": 18000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "10th",
+          "class_min": 10,
+          "class_max": 10,
+          "subjects": [
+            "All Subjects"
+          ],
+          "subjects_truncated": false,
+          "mode": "student_home",
+          "mode_label": "At Student",
+          "fee_inr": 20000,
+          "fee_unit": "per_month"
+        }
+      ]
+    },
+    {
+      "source_tutor_id": 1985,
+      "source_page": 5,
+      "name": "kartavya gupta",
+      "profile_url": "https://tutorgali.in/tutors/1985-kartavya-gupta-mathematics-mumbai/",
+      "verified_on_source": true,
+      "featured_on_source": false,
+      "city": "Mumbai, Maharashtra",
+      "pincode": "400065",
+      "experience_years": 10,
+      "education": "M.Sc",
+      "modes": [
+        "online"
+      ],
+      "fee_min_inr": 15000,
+      "fee_max_inr": 25000,
+      "class_min": 10,
+      "class_max": 12,
+      "rates": [
+        {
+          "grade_label": "10th",
+          "class_min": 10,
+          "class_max": 10,
+          "subjects": [
+            "Mathematics"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 15000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "11th",
+          "class_min": 11,
+          "class_max": 11,
+          "subjects": [
+            "Mathematics"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 20000,
+          "fee_unit": "per_month"
+        },
+        {
+          "grade_label": "12th",
+          "class_min": 12,
+          "class_max": 12,
+          "subjects": [
+            "Mathematics"
+          ],
+          "subjects_truncated": false,
+          "mode": "online",
+          "mode_label": "Online",
+          "fee_inr": 25000,
+          "fee_unit": "per_month"
+        }
+      ]
+    }
+  ]
+}

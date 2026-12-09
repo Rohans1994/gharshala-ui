@@ -1,0 +1,272 @@
+@import "tailwindcss";
+
+@layer base {
+  /* Palette 0 (New Default — Inspired by KidsAcademy.com): Bright Sky Alabaster, Cerulean Blue & Sunny Marigold */
+  :root,
+  [data-palette="kids-academy"] {
+    --bg-canvas: #F4F8FF;
+    --bg-surface: #FFFFFF;
+    --text-main: #0F172A;
+    --text-muted: #475569;
+    --border-subtle: #D8E6FA;
+    --accent-teal: #0284C7;
+    --accent-teal-hover: #0369A1;
+    --accent-teal-soft: #E0F2FE;
+    --accent-amber: #F59E0B;
+    --accent-amber-hover: #D97706;
+    --accent-amber-soft: #FEF3C7;
+  }
+
+  /* Palette 1: Nalanda Scholarly Ivory & Deep Teal */
+  [data-palette="nalanda"] {
+    --bg-canvas: #FBF9F6;
+    --bg-surface: #FFFFFF;
+    --text-main: #1E2A38;
+    --text-muted: #64748B;
+    --border-subtle: #E2E8F0;
+    --accent-teal: #0F766E;
+    --accent-teal-hover: #115E59;
+    --accent-teal-soft: #F0FDFA;
+    --accent-amber: #D97706;
+    --accent-amber-hover: #B45309;
+    --accent-amber-soft: #FFFBEB;
+  }
+
+  /* Palette 2: Deccan Heritage — Warm Linen, Botanical Forest & Terracotta Ochre */
+  [data-palette="deccan"] {
+    --bg-canvas: #F7F4EE;
+    --bg-surface: #FFFFFF;
+    --text-main: #1C2826;
+    --text-muted: #5C6B64;
+    --border-subtle: #E2DDD2;
+    --accent-teal: #1E5641;
+    --accent-teal-hover: #164231;
+    --accent-teal-soft: #EEF6F2;
+    --accent-amber: #C85A32;
+    --accent-amber-hover: #A84622;
+    --accent-amber-soft: #FDF3EF;
+  }
+
+  /* Palette 3: Malabar Coastal — Crisp Alabaster, Oxford Indigo & Marigold Brass */
+  [data-palette="malabar"] {
+    --bg-canvas: #F8FAFC;
+    --bg-surface: #FFFFFF;
+    --text-main: #0F172A;
+    --text-muted: #475569;
+    --border-subtle: #E2E8F0;
+    --accent-teal: #1E3A8A;
+    --accent-teal-hover: #172554;
+    --accent-teal-soft: #EFF6FF;
+    --accent-amber: #B45309;
+    --accent-amber-hover: #92400E;
+    --accent-amber-soft: #FEF3C7;
+  }
+
+  :root {
+    --font-display: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-sans: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--bg-canvas);
+    color: var(--text-main);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    transition: background-color 180ms ease, color 180ms ease;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+    color: var(--text-main);
+    text-wrap: balance;
+    line-height: 1.22;
+    letter-spacing: -0.015em;
+  }
+
+  p, li {
+    line-height: 1.6;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@layer components {
+  /* Kids Academy-inspired Friendly Educational Card */
+  .gs-card {
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.04);
+    transition: transform 180ms cubic-bezier(0.16, 1, 0.3, 1),
+                box-shadow 180ms cubic-bezier(0.16, 1, 0.3, 1),
+                border-color 180ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .gs-card-interactive {
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.04);
+    transition: transform 180ms cubic-bezier(0.16, 1, 0.3, 1),
+                box-shadow 180ms cubic-bezier(0.16, 1, 0.3, 1),
+                border-color 180ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .gs-card-interactive:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 24px rgba(2, 132, 199, 0.09);
+    border-color: var(--accent-teal);
+  }
+
+  /* Sub-surface inset container */
+  .gs-subcard {
+    background-color: var(--bg-canvas);
+    border: 1px solid var(--border-subtle);
+  }
+
+  /* Tactile Primary Button (--accent-teal) inspired by Kids Academy CTA buttons */
+  .gs-btn-primary {
+    background-color: var(--accent-teal);
+    color: #FFFFFF;
+    transition: transform 150ms cubic-bezier(0.16, 1, 0.3, 1),
+                box-shadow 150ms cubic-bezier(0.16, 1, 0.3, 1),
+                background-color 150ms ease;
+    box-shadow: 0 3px 0 var(--accent-teal-hover), 0 4px 10px rgba(2, 132, 199, 0.18);
+  }
+
+  .gs-btn-primary:hover:not(:disabled) {
+    background-color: var(--accent-teal-hover);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 0 var(--accent-teal-hover), 0 8px 16px rgba(2, 132, 199, 0.24);
+  }
+
+  .gs-btn-primary:active:not(:disabled) {
+    transform: translateY(1px);
+    box-shadow: 0 1px 0 var(--accent-teal-hover);
+  }
+
+  /* Tactile Secondary / Sunny Milestone Button (--accent-amber) */
+  .gs-btn-amber {
+    background-color: var(--accent-amber);
+    color: #FFFFFF;
+    transition: transform 150ms cubic-bezier(0.16, 1, 0.3, 1),
+                box-shadow 150ms cubic-bezier(0.16, 1, 0.3, 1),
+                background-color 150ms ease;
+    box-shadow: 0 3px 0 var(--accent-amber-hover), 0 4px 10px rgba(245, 158, 11, 0.2);
+  }
+
+  .gs-btn-amber:hover:not(:disabled) {
+    background-color: var(--accent-amber-hover);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 0 var(--accent-amber-hover), 0 8px 16px rgba(245, 158, 11, 0.26);
+  }
+
+  .gs-btn-amber:active:not(:disabled) {
+    transform: translateY(1px);
+    box-shadow: 0 1px 0 var(--accent-amber-hover);
+  }
+
+  /* Outlined / Quiet Button */
+  .gs-btn-outline {
+    background-color: var(--bg-surface);
+    color: var(--text-main);
+    border: 1px solid var(--border-subtle);
+    transition: transform 150ms cubic-bezier(0.16, 1, 0.3, 1),
+                box-shadow 150ms cubic-bezier(0.16, 1, 0.3, 1),
+                border-color 150ms ease,
+                background-color 150ms ease;
+  }
+
+  .gs-btn-outline:hover:not(:disabled) {
+    background-color: var(--bg-canvas);
+    border-color: var(--accent-teal);
+    transform: translateY(-1px);
+    box-shadow: 0 3px 8px rgba(15, 23, 42, 0.06);
+  }
+
+  /* Standardized Form Input */
+  .gs-input {
+    background-color: var(--bg-surface);
+    color: var(--text-main);
+    border: 1px solid var(--border-subtle);
+    transition: border-color 150ms ease, box-shadow 150ms ease;
+  }
+
+  .gs-input:focus {
+    outline: none;
+    border-color: var(--accent-teal);
+    box-shadow: 0 0 0 3px var(--accent-teal-soft);
+  }
+}
+
+/* ---- Coming soon page (ComingSoonPage.tsx) ------------------------------------------------ */
+@keyframes cs-rise {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes cs-zoom {
+  from { transform: scale(1.08); }
+  to { transform: scale(1); }
+}
+@keyframes cs-tick {
+  from { opacity: 0.35; transform: translateY(-4px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes cs-pulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(245, 158, 11, 0.55); }
+  50% { box-shadow: 0 0 0 6px rgba(245, 158, 11, 0); }
+}
+@keyframes cs-nudge {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-3px); }
+}
+
+.cs-rise {
+  animation: cs-rise 700ms cubic-bezier(0.16, 1, 0.3, 1) both;
+  animation-delay: var(--cs-delay, 0ms);
+}
+.cs-zoom { animation: cs-zoom 14s cubic-bezier(0.16, 1, 0.3, 1) both; }
+.cs-tick { animation: cs-tick 380ms ease-out; }
+.cs-pulse { animation: cs-pulse 2.2s ease-in-out infinite; }
+
+/* Locked feature cards: the photo leans in and the lock nudges on hover. */
+.cs-feature-img {
+  filter: blur(1.5px) saturate(0.9);
+  transform: scale(1.04);
+  transition: filter 500ms cubic-bezier(0.16, 1, 0.3, 1), transform 500ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+.cs-feature:hover .cs-feature-img { filter: blur(0.5px) saturate(1); transform: scale(1.08); }
+.cs-feature:hover .cs-lock { animation: cs-nudge 900ms ease-in-out infinite; }
+
+.cs-question { transition: padding-left 250ms cubic-bezier(0.16, 1, 0.3, 1); }
+.cs-question:hover { padding-left: 0.5rem; }
+
+@keyframes cs-pop {
+  from { opacity: 0; transform: translateY(-6px) scale(0.98); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes cs-swap {
+  from { opacity: 0; transform: translateX(10px); }
+  to { opacity: 1; transform: none; }
+}
+.cs-pop { animation: cs-pop 220ms cubic-bezier(0.16, 1, 0.3, 1) both; transform-origin: top center; }
+.cs-swap { animation: cs-swap 380ms cubic-bezier(0.16, 1, 0.3, 1) both; }
+
+/* Interactive timetable: hovered block lifts, the rest of its row/column stays bright. */
+.cs-cell { transition: transform 180ms cubic-bezier(0.16, 1, 0.3, 1), opacity 180ms ease, box-shadow 180ms ease; cursor: default; }
+.cs-cell-active { transform: scale(1.08); box-shadow: 0 6px 16px rgba(15, 23, 42, 0.18); position: relative; z-index: 1; }
+.cs-cell:focus-visible { box-shadow: 0 0 0 2px var(--bg-surface), 0 0 0 4px var(--accent-teal); }
+
+/* Expandable answers (height animates via grid rows). */
+.cs-answer { grid-template-rows: 0fr; transition: grid-template-rows 320ms cubic-bezier(0.16, 1, 0.3, 1); }
+.cs-answer-open { grid-template-rows: 1fr; }
+
+@media (prefers-reduced-motion: reduce) {
+  .cs-rise, .cs-zoom, .cs-tick, .cs-pulse, .cs-pop, .cs-swap, .cs-feature:hover .cs-lock { animation: none; }
+  .cs-feature-img, .cs-question, .cs-cell, .cs-answer { transition: none; }
+  .cs-feature:hover .cs-feature-img { transform: scale(1.04); }
+  .cs-cell-active { transform: none; }
+}
