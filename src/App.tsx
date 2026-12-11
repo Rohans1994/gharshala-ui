@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import { X } from 'lucide-react';
 import {
   TRANSLATIONS,
@@ -54,6 +54,20 @@ import { AdminAuthScreen } from './components/AdminAuthScreen.tsx';
 import { AdminDashboard } from './components/AdminDashboard.tsx';
 import { GharShalaLogo } from './components/GharShalaLogo.tsx';
 import { useAppRouter, type AppScreen } from './lib/router.ts';
+import { useThemedReveal } from './lib/useThemedReveal.ts';
+import './landing-clay.css';
+
+/** Public pages that use the aqua theme (the landing page applies it itself). */
+const AQUA_PUBLIC_SCREENS: ReadonlySet<AppScreen> = new Set<AppScreen>([
+  'why-homeschooling',
+  'which-board',
+  'homeschooling-challenges',
+  'curriculum-map',
+  'nios-centers',
+  'faqs',
+  'quiz',
+  'results',
+]);
 import {
   SiteHeader,
   type SiteHeaderAction,
@@ -438,6 +452,16 @@ export default function App() {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
+  // Aqua theme on public pages (not sign-in, account or dashboard screens).
+  // Kept above the early returns below so the hook runs on every render.
+  const viewportRef = useRef<HTMLDivElement | null>(null);
+  const isAquaPublicScreen =
+    !(isAdminLoggedIn || isActivityProviderLoggedIn || isTutorLoggedIn || isParentLoggedIn) &&
+    AQUA_PUBLIC_SCREENS.has(screen);
+  useThemedReveal(viewportRef, isAquaPublicScreen && !booting, booting ? 'booting' : screen, {
+    tint: screen !== 'quiz',
+  });
+
   if (booting) {
     return (
       <div className="gs-clay min-h-screen bg-[var(--bg-canvas)] flex items-center justify-center p-6">
@@ -576,7 +600,7 @@ export default function App() {
       />
 
       {/* Active Screen Viewport */}
-      <div className="flex-1">
+      <div ref={viewportRef} className={`flex-1 ${isAquaPublicScreen ? 'gs-landing-page' : ''}`}>
         {isAdminLoggedIn && adminSession && (
           <AdminDashboard session={adminSession} onSignOut={handleAdminSignOut} />
         )}

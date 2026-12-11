@@ -1,4 +1,4 @@
-import React, { useRef, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import {
   ChevronDown,
   ChevronUp,
@@ -19,6 +19,9 @@ import {
   GharShalaExplainerPlayer,
   GharShalaExplainerPlayerHandle,
 } from './GharShalaExplainerPlayer.tsx';
+import { FreeDemoBooking } from './FreeDemoBooking.tsx';
+import { LandingHeroClay, DAY_TINTS } from './LandingHeroClay.tsx';
+import { ChallengeSolutionCard } from './ChallengeSolutionCard.tsx';
 
 interface LandingPageProps {
   t: TranslationStrings;
@@ -260,7 +263,6 @@ export const LandingPage: React.FC<LandingPageProps> = ({
   const [pathwayFilter, setPathwayFilter] = useState<PathwayFilter>('all');
   const [selectedFaqCat, setSelectedFaqCat] = useState<FaqCategory>('ALL');
   const [heroImgFailed, setHeroImgFailed] = useState(false);
-  const [introImgFailed, setIntroImgFailed] = useState<Record<string, boolean>>({});
   const [pathwayImgFailed, setPathwayImgFailed] = useState<Record<string, boolean>>({});
   const [solutionImgFailed, setSolutionImgFailed] = useState<Record<string, boolean>>({});
 
@@ -273,6 +275,51 @@ export const LandingPage: React.FC<LandingPageProps> = ({
   });
 
   const explainerRef = useRef<GharShalaExplainerPlayerHandle | null>(null);
+  const pageRef = useRef<HTMLDivElement | null>(null);
+
+  // Scroll reveal for every landing section below the hero: headings fade up and
+  // each card in a row pops in one after another (styles in landing-clay.css).
+  useEffect(() => {
+    const root = pageRef.current;
+    if (!root || typeof IntersectionObserver === 'undefined') return;
+    // Reduced motion is handled in landing-clay.css (no animation, content always visible).
+    const sections = Array.from(root.querySelectorAll<HTMLElement>(':scope > section')).filter(
+      (sec) => !sec.classList.contains('gs-landing')
+    );
+    sections.forEach((sec) => {
+      sec.classList.add('gs-section');
+      // Colour tints (timetable day palette) for card rows; the video and FAQ list stay neutral.
+      const tintable = sec.id !== 'faqs' && sec.id !== 'gharshala-walkthrough-video';
+      let tintIndex = 0;
+      sec
+        .querySelectorAll<HTMLElement>('.gs-card, .gs-card-interactive, article')
+        .forEach((card, i) => {
+          card.classList.add('gs-stagger');
+          card.style.setProperty('--d', `${Math.min(i, 8) * 90}ms`);
+          const nested = card.parentElement?.closest('.gs-card, .gs-card-interactive, article');
+          if (tintable && !nested && !card.hasAttribute('data-no-tint')) {
+            const [tintColour, ink] = DAY_TINTS[tintIndex % DAY_TINTS.length];
+            card.classList.add('gs-tint');
+            card.style.setProperty('--tint', tintColour);
+            card.style.setProperty('--tint-ink', ink);
+            tintIndex += 1;
+          }
+        });
+    });
+    const io = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-in');
+            io.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.08 }
+    );
+    sections.forEach((sec) => io.observe(sec));
+    return () => io.disconnect();
+  }, []);
 
   const handleWatchWalkthrough = () => {
     const el = document.getElementById('gharshala-walkthrough-video');
@@ -299,301 +346,20 @@ export const LandingPage: React.FC<LandingPageProps> = ({
   );
 
   return (
-    <div className="min-h-screen bg-[var(--bg-canvas)] text-[var(--text-main)]">
-      {/* What is GharShala? Introduction, NIOS & OBE Alignment, and Working-Parent Support */}
-      <section
-        id="what-is-gharshala"
-        className="bg-[var(--bg-surface)] border-b border-[var(--border-subtle)]"
-      >
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-12 lg:pt-12 lg:pb-14">
-          {/* Top Editorial Split: What is GharShala? + Balanced 16:9 Home Learning Card */}
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
-            <div className="lg:col-span-6 flex flex-col justify-between">
-              <div>
-                <div className="flex flex-wrap items-center gap-2 text-xs font-mono font-semibold text-[var(--accent-teal)] mb-3">
-                  <span>What Is GharShalaHub</span>
-                  <span aria-hidden="true">·</span>
-                  <span>NIOS &amp; OBE Aligned</span>
-                  <span aria-hidden="true">·</span>
-                  <span>Built for Working Parents</span>
-                </div>
-
-                <h1
-                  className="font-display font-bold text-[var(--text-main)] tracking-tight leading-[1.15] mb-4 text-balance"
-                  style={{ fontSize: 'clamp(1.9rem, 3.3vw, 2.85rem)' }}
-                >
-                  Structured Home Schooling Built Around Working Parents &amp; India’s NIOS Board
-                </h1>
-
-                <p className="text-sm sm:text-base text-[var(--text-muted)] leading-relaxed mb-4">
-                  <strong className="text-[var(--text-main)]">GharShalaHub</strong> (literally{' '}
-                  <em>“Home School”</em>) is a guided home-education operating system for Indian
-                  families—starting in Mumbai—who want deep, joyful, stress-free learning at home
-                  without either parent having to quit their career or invent a curriculum from
-                  scratch.
-                </p>
-              </div>
-
-              <div className="rounded-2xl bg-[var(--bg-canvas)] border border-[var(--border-subtle)] px-5 py-4 space-y-2.5">
-                <p className="font-display text-base sm:text-lg font-bold text-[var(--text-main)] leading-snug">
-                  “Lakhs on school fees. Hours in traffic. Still no time with your child? There’s
-                  another way.”
-                </p>
-                <p className="font-display text-sm sm:text-base font-bold text-[var(--accent-teal)] leading-snug">
-                  Give your child a better education, without the school-fee burden.
-                </p>
-                <p className="text-sm sm:text-[15px] text-[var(--text-muted)] leading-relaxed">
-                  Every year, parents spend lakhs on admission, fees, transport and tuition, and
-                  still worry whether their child is really learning. GharShalaHub helps working
-                  parents homeschool with confidence: a NIOS-recognised path, a timetable that fits
-                  your job, trusted tutors, and real-world workshops near you, from pottery to
-                  football. Less money on buildings. More time and attention for your child.
-                </p>
-              </div>
-            </div>
-
-            <div className="lg:col-span-6 flex flex-col justify-between gap-4">
-              <div className="gs-card rounded-3xl overflow-hidden flex flex-col w-full">
-                <div className="aspect-[16/9] w-full bg-[var(--accent-teal-soft)] overflow-hidden">
-                  {!introImgFailed.introHome ? (
-                    <img
-                      src="/src/assets/images/gharshala_intro_home_1794831203611.jpg"
-                      alt="Working Indian parents reading and guiding their child together at a sunlit wooden study table in Mumbai"
-                      referrerPolicy="no-referrer"
-                      onError={() =>
-                        setIntroImgFailed((prev) => ({ ...prev, introHome: true }))
-                      }
-                      className="w-full h-full object-cover object-center"
-                    />
-                  ) : (
-                    <div className="w-full h-full flex flex-col items-center justify-center p-8 text-center">
-                      <BookOpen className="w-10 h-10 text-[var(--accent-teal)] mb-2" />
-                      <p className="font-display font-bold text-base text-[var(--text-main)]">
-                        GharShalaHub Home Learning Workspace
-                      </p>
-                    </div>
-                  )}
-                </div>
-
-                <div className="p-4 sm:p-5 bg-[var(--bg-canvas)] border-t border-[var(--border-subtle)] grid grid-cols-3 gap-4 text-xs">
-                  <div>
-                    <span className="font-mono font-bold text-[var(--accent-teal)] tabular-nums block">
-                      Ages 5–16
-                    </span>
-                    <span className="text-[var(--text-muted)]">
-                      OBE Levels A–C &amp; Class 10
-                    </span>
-                  </div>
-                  <div>
-                    <span className="font-mono font-bold text-[var(--accent-amber)] tabular-nums block">
-                      100% Recognised
-                    </span>
-                    <span className="text-[var(--text-muted)]">
-                      Govt. of India NIOS Board
-                    </span>
-                  </div>
-                  <div>
-                    <span className="font-mono font-bold text-[var(--accent-teal)] tabular-nums block">
-                      Zero Work Clash
-                    </span>
-                    <span className="text-[var(--text-muted)]">
-                      Built around office hours
-                    </span>
-                  </div>
-                </div>
-
-                <div className="p-4 sm:p-5 bg-[var(--bg-surface)] border-t border-[var(--border-subtle)]">
-                  <p className="text-sm text-[var(--text-muted)] leading-relaxed">
-                    Instead of unstructured tuition or rigid school commutes, GharShalaHub pairs
-                    official{' '}
-                    <strong className="text-[var(--text-main)]">
-                      National Institute of Open Schooling (NIOS)
-                    </strong>{' '}
-                    and{' '}
-                    <strong className="text-[var(--text-main)]">
-                      Open Basic Education (OBE)
-                    </strong>{' '}
-                    academics with a family-first weekly scheduler, automated chapter pacing, lesson
-                    assessments, and weekend neighbourhood project pods.
-                  </p>
-                </div>
-              </div>
-
-              <div className="flex flex-wrap items-center gap-3">
-                <button
-                  type="button"
-                  onClick={onStartCheck}
-                  className="gs-btn-primary min-h-[46px] px-5 py-2.5 rounded-xl font-bold text-sm inline-flex items-center justify-center gap-2 cursor-pointer whitespace-nowrap flex-1 sm:flex-none"
-                >
-                  <span>Build Your Family Schedule</span>
-                  <ArrowRight className="w-4 h-4 shrink-0" />
-                </button>
-                <button
-                  type="button"
-                  onClick={handleWatchWalkthrough}
-                  className="gs-btn-outline min-h-[46px] px-4 py-2.5 rounded-xl font-semibold text-sm inline-flex items-center justify-center gap-2 cursor-pointer whitespace-nowrap flex-1 sm:flex-none"
-                >
-                  <PlayCircle className="w-4 h-4 text-[var(--accent-teal)] shrink-0" />
-                  <span>Watch How It Works (2:38)</span>
-                </button>
-                <button
-                  type="button"
-                  onClick={onOpenCurriculumMap}
-                  className="gs-btn-outline min-h-[46px] px-4 py-2.5 rounded-xl font-semibold text-sm inline-flex items-center justify-center gap-2 cursor-pointer whitespace-nowrap flex-1 sm:flex-none"
-                >
-                  <BookOpen className="w-4 h-4 text-[var(--accent-teal)] shrink-0" />
-                  <span>Explore NIOS OBE Levels</span>
-                </button>
-              </div>
-            </div>
-          </div>
-
-          {/* Two Detailed Pillar Cards with 4:3 Visuals: How It Follows NIOS/OBE & How It Helps Working Parents */}
-          <div className="mt-8 grid grid-cols-1 lg:grid-cols-2 gap-6">
-            {/* Pillar 1: How GharShala Follows NIOS & OBE */}
-            <article className="gs-card rounded-3xl overflow-hidden flex flex-col justify-between bg-[var(--bg-canvas)]">
-              <div>
-                <div className="aspect-4/3 w-full bg-[var(--accent-teal-soft)] overflow-hidden border-b border-[var(--border-subtle)]">
-                  {!introImgFailed.niosObe ? (
-                    <img
-                      src="/src/assets/images/nios_obe_pathway_1794831224305.jpg"
-                      alt="Organized oak study desk with NIOS math and science workbooks, colour-coded subject dividers, wooden geometric solids, and weekly timetable"
-                      referrerPolicy="no-referrer"
-                      onError={() =>
-                        setIntroImgFailed((prev) => ({ ...prev, niosObe: true }))
-                      }
-                      className="w-full h-full object-cover"
-                    />
-                  ) : (
-                    <div className="w-full h-full flex flex-col items-center justify-center p-6 text-center">
-                      <ShieldCheck className="w-10 h-10 text-[var(--accent-teal)] mb-2" />
-                      <p className="font-display font-bold text-base text-[var(--text-main)]">
-                        Official NIOS &amp; OBE Academic Roadmap
-                      </p>
-                    </div>
-                  )}
-                </div>
-
-                <div className="p-6">
-                  <p className="text-xs font-mono font-semibold text-[var(--accent-teal)] mb-1.5">
-                    01 · Official Academic &amp; Certification Framework
-                  </p>
-                  <h2 className="font-display text-xl sm:text-2xl font-bold text-[var(--text-main)] mb-2.5">
-                    How GharShalaHub Follows NIOS &amp; OBE Step by Step
-                  </h2>
-                  <p className="text-sm text-[var(--text-muted)] leading-relaxed mb-4">
-                    Homeschooling is 100% legal in India under the Right to Education (RTE) framework,
-                    and <strong className="text-[var(--text-main)]">NIOS</strong> (established by the
-                    Ministry of Education, Govt. of India) provides formal equivalence at every stage.
-                  </p>
-
-                  <ul className="space-y-2.5 text-xs sm:text-sm text-[var(--text-main)] border-t border-[var(--border-subtle)] pt-4">
-                    <li className="flex items-start gap-2.5">
-                      <CheckCircle2 className="w-4 h-4 text-[var(--accent-teal)] shrink-0 mt-0.5" />
-                      <span>
-                        <strong>NIOS Open Basic Education (OBE):</strong> Maps children ages 5–13
-                        across <strong>Level A</strong> (Classes 1–3), <strong>Level B</strong>{' '}
-                        (Classes 4–5), and <strong>Level C</strong> (Classes 6–8) using official
-                        NIOS Self-Learning Materials (EVS, Maths, Science, Social Science, English,
-                        Computer &amp; IKT/Vocational modules).
-                      </span>
-                    </li>
-                    <li className="flex items-start gap-2.5">
-                      <CheckCircle2 className="w-4 h-4 text-[var(--accent-teal)] shrink-0 mt-0.5" />
-                      <span>
-                        <strong>NIOS Secondary (Class 10 Board):</strong> Transitions teens ages
-                        14–16 smoothly into NIOS Class 10 subjects, Tutor Marked Assignments (20%
-                        TMA), and practical lab logs—recognised identically to CBSE/ICSE for IIT JEE,
-                        NEET, CUET, and universities.
-                      </span>
-                    </li>
-                    <li className="flex items-start gap-2.5">
-                      <CheckCircle2 className="w-4 h-4 text-[var(--accent-teal)] shrink-0 mt-0.5" />
-                      <span>
-                        <strong>Chapter Pacing &amp; Lesson Tests:</strong> Sequences every official
-                        NIOS textbook lesson across your chosen completion weeks, complete with
-                        lesson-by-lesson tests (20 MCQs + 10 Written) and a live Report Card.
-                      </span>
-                    </li>
-                  </ul>
-                </div>
-              </div>
-            </article>
-
-            {/* Pillar 2: How GharShala Helps Working Parents */}
-            <article className="gs-card rounded-3xl overflow-hidden flex flex-col justify-between bg-[var(--bg-canvas)]">
-              <div>
-                <div className="aspect-4/3 w-full bg-[var(--accent-amber-soft)] overflow-hidden border-b border-[var(--border-subtle)]">
-                  {!introImgFailed.parentSupport ? (
-                    <img
-                      src="/src/assets/images/working_parents_support_1794831204514.jpg"
-                      alt="Indian working mother and father reviewing study notes with their child and grandmother in a sunlit Mumbai home"
-                      referrerPolicy="no-referrer"
-                      onError={() =>
-                        setIntroImgFailed((prev) => ({ ...prev, parentSupport: true }))
-                      }
-                      className="w-full h-full object-cover"
-                    />
-                  ) : (
-                    <div className="w-full h-full flex flex-col items-center justify-center p-6 text-center">
-                      <Users className="w-10 h-10 text-[var(--accent-amber)] mb-2" />
-                      <p className="font-display font-bold text-base text-[var(--text-main)]">
-                        Shared Family Support Without Career Sacrifice
-                      </p>
-                    </div>
-                  )}
-                </div>
-
-                <div className="p-6">
-                  <p className="text-xs font-mono font-semibold text-[var(--accent-amber)] mb-1.5">
-                    02 · Built for working parents &amp; shared caregiving
-                  </p>
-                  <h2 className="font-display text-xl sm:text-2xl font-bold text-[var(--text-main)] mb-2.5">
-                    How GharShalaHub Helps Busy Working Parents Succeed
-                  </h2>
-                  <p className="text-sm text-[var(--text-muted)] leading-relaxed mb-4">
-                    Most working couples assume homeschooling requires one parent to leave their job.
-                    GharShalaHub removes that trade-off by planning around real office, commute, and
-                    family support schedules.
-                  </p>
-
-                  <ul className="space-y-2.5 text-xs sm:text-sm text-[var(--text-main)] border-t border-[var(--border-subtle)] pt-4">
-                    <li className="flex items-start gap-2.5">
-                      <CheckCircle2 className="w-4 h-4 text-[var(--accent-teal)] shrink-0 mt-0.5" />
-                      <span>
-                        <strong>Zero-Clash 15-Minute Timetable:</strong> Locks out both parents’
-                        work shifts, Mumbai traffic commute buffers, and sleep windows—scheduling
-                        parent-led core concepts strictly in free morning or evening slots (max 2
-                        blocks per parent/day).
-                      </span>
-                    </li>
-                    <li className="flex items-start gap-2.5">
-                      <CheckCircle2 className="w-4 h-4 text-[var(--accent-teal)] shrink-0 mt-0.5" />
-                      <span>
-                        <strong>Grandparent, Helper &amp; Independent Slots:</strong> Shifts
-                        practice worksheets, reading fluency, and self-study into daytime slots
-                        supervised by grandparents, home helpers, or tutors, alongside age-calibrated
-                        self-study.
-                      </span>
-                    </li>
-                    <li className="flex items-start gap-2.5">
-                      <CheckCircle2 className="w-4 h-4 text-[var(--accent-teal)] shrink-0 mt-0.5" />
-                      <span>
-                        <strong>Weekend Projects &amp; Local PIN-Code Pods:</strong> Keeps weekends
-                        free of dry drills—assigning hands-on NIOS PDF projects on Saturdays/Sundays
-                        and connecting nearby Mumbai families for peer socialisation.
-                      </span>
-                    </li>
-                  </ul>
-                </div>
-              </div>
-            </article>
-          </div>
-        </div>
-      </section>
+    <div ref={pageRef} className="gs-landing-page min-h-screen bg-[var(--bg-canvas)] text-[var(--text-main)]">
+      {/* What is GharShalaHub: claymorphism hero (see LandingHeroClay.tsx). Previous version: _backup_before_landing_redesign/ */}
+      <LandingHeroClay
+        onStartCheck={onStartCheck}
+        onWatchWalkthrough={handleWatchWalkthrough}
+        onOpenCurriculumMap={onOpenCurriculumMap}
+        onOpenFaqPage={onOpenFaqPage}
+      />
 
       {/* Interactive HD English Walkthrough Video Player (with Timetable Deep-Dive & WebM Export) */}
       <GharShalaExplainerPlayer ref={explainerRef} onStartQuiz={onStartCheck} />
+
+      {/* Book a free demo session (link below the video that opens the booking form) */}
+      <FreeDemoBooking />
 
       {/* Kids Academy-Inspired Split Hero Section */}
       <section className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-12 lg:pt-12 lg:pb-16">
@@ -604,9 +370,9 @@ export const LandingPage: React.FC<LandingPageProps> = ({
               <p className="text-xs sm:text-sm font-semibold text-[var(--accent-teal)] tracking-wide mb-2.5">
                 {t.landing.kicker} · Ages 5–16 Interactive Planner
               </p>
-              <h1 className="font-display text-3xl sm:text-5xl font-bold text-[var(--text-main)] tracking-tight leading-[1.14] mb-4">
+              <h2 className="font-display text-3xl sm:text-5xl font-bold text-[var(--text-main)] tracking-tight leading-[1.14] mb-4">
                 {t.landing.headline}
-              </h1>
+              </h2>
               <p className="text-base sm:text-lg text-[var(--text-muted)] leading-relaxed mb-6 max-w-2xl">
                 {t.landing.subheadline}
               </p>
@@ -643,7 +409,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({
                 </div>
 
                 {/* Live Interactive Age-Stage Curriculum Card */}
-                <div className="mt-3 gs-card rounded-2xl p-4 sm:p-5">
+                <div className="mt-3 gs-card rounded-2xl p-4 sm:p-5" data-no-tint>
                   <div className="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-[var(--border-subtle)]">
                     <span className="font-display font-bold text-sm sm:text-base text-[var(--text-main)]">
                       {activeStage.niosLevel}
@@ -903,7 +669,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({
         </div>
 
         {/* Part 2: 1-to-1 Sequential Blueprint (Challenge 01 to Challenge 06 -> GharShala Solution) */}
-        <div className="gs-card rounded-3xl p-6 sm:p-8">
+        <div className="gs-card rounded-3xl p-6 sm:p-8" data-no-tint>
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-5 border-b border-[var(--border-subtle)]">
             <div>
               <p className="text-xs font-mono font-semibold text-[var(--accent-teal)] mb-1">
@@ -918,152 +684,9 @@ export const LandingPage: React.FC<LandingPageProps> = ({
             </span>
           </div>
 
-          <div className="gs-tint-cycle grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 pt-6">
-            {SEQUENTIAL_CHALLENGE_SOLUTIONS.map((item) => (
-              <div
-                key={item.number}
-                className="gs-subcard rounded-2xl p-5 border border-[var(--border-subtle)] bg-[var(--bg-surface)] flex flex-col justify-between"
-              >
-                <div>
-                  <div className="flex items-center justify-between text-xs font-mono mb-2">
-                    <span className="font-bold text-[var(--accent-amber)]">
-                      Challenge {item.number}
-                    </span>
-                    <span className="text-[var(--accent-teal)] font-semibold">
-                      Solved ✓
-                    </span>
-                  </div>
-                  <h4 className="font-display text-base font-bold text-[var(--text-main)] mb-1.5">
-                    {item.challengeTitle}
-                  </h4>
-                  <p className="text-xs text-[var(--text-muted)] leading-relaxed pb-3.5 border-b border-[var(--border-subtle)]">
-                    <strong className="text-[var(--text-main)]">The Problem:</strong>{' '}
-                    {item.rawProblem}
-                  </p>
-                </div>
-
-                <div className="pt-3.5 mt-1">
-                  <p className="text-xs font-mono font-semibold text-[var(--accent-teal)] mb-1">
-                    GharShalaHub Solution: {item.gharshalaSolution}
-                  </p>
-                  <p className="text-xs text-[var(--text-main)] leading-relaxed">
-                    {item.mechanismDetail}
-                  </p>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Kids Academy-Inspired Interactive Learning Pathways & Subject Explorer (Placed after Challenge Mapping & before Curriculum Map) */}
-      <section className="bg-[var(--bg-surface)] border-b border-[var(--border-subtle)] py-14 sm:py-18">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8">
-            <div className="max-w-2xl">
-              <p className="text-xs font-semibold text-[var(--accent-teal)] tracking-wide mb-2">
-                How a typical week is planned
-              </p>
-              <h2 className="font-display text-2xl sm:text-3xl font-bold text-[var(--text-main)] mb-2">
-                How Every Week Balances Core Subjects &amp; Hands-On Discovery
-              </h2>
-              <p className="text-sm sm:text-base text-[var(--text-muted)] leading-relaxed">
-                Explore how GharShalaHub’s planner places core subjects into parent windows, independent practice into helper-covered hours, and collaborative projects into weekends.
-              </p>
-            </div>
-
-            {/* Interactive Segmented Filter Controls */}
-            <div className="flex flex-wrap items-center gap-1.5 p-1.5 rounded-2xl bg-[var(--bg-canvas)] border border-[var(--border-subtle)] shrink-0">
-              {(
-                [
-                  { id: 'all', label: 'All Pathways (3)' },
-                  { id: 'math', label: 'Maths & Logic' },
-                  { id: 'language', label: 'Reading & Story' },
-                  { id: 'workshop', label: 'Weekend Workshops' },
-                ] as const
-              ).map((tab) => (
-                <button
-                  key={tab.id}
-                  type="button"
-                  onClick={() => setPathwayFilter(tab.id)}
-                  className={`min-h-[38px] px-3.5 py-1.5 rounded-xl text-xs font-bold transition-all cursor-pointer whitespace-nowrap ${
-                    pathwayFilter === tab.id
-                      ? 'bg-[var(--accent-teal)] text-white shadow-xs'
-                      : 'text-[var(--text-muted)] hover:text-[var(--text-main)]'
-                  }`}
-                >
-                  {tab.label}
-                </button>
-              ))}
-            </div>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            {visiblePathways.map((pathway) => (
-              <article
-                key={pathway.id}
-                className="gs-card-interactive rounded-3xl overflow-hidden flex flex-col justify-between"
-              >
-                <div>
-                  <div className="aspect-4/3 w-full bg-[var(--bg-canvas)] overflow-hidden border-b border-[var(--border-subtle)]">
-                    {!pathwayImgFailed[pathway.id] ? (
-                      <img
-                        src={pathway.image}
-                        alt={pathway.imageAlt}
-                        referrerPolicy="no-referrer"
-                        onError={() =>
-                          setPathwayImgFailed((prev) => ({
-                            ...prev,
-                            [pathway.id]: true,
-                          }))
-                        }
-                        className="w-full h-full object-cover"
-                      />
-                    ) : (
-                      <div className="w-full h-full flex items-center justify-center p-6 text-center">
-                        <span className="font-display font-bold text-sm text-[var(--text-main)]">
-                          {pathway.title}
-                        </span>
-                      </div>
-                    )}
-                  </div>
-
-                  <div className="p-6">
-                    <p className="text-xs font-semibold text-[var(--accent-teal)] mb-1.5">
-                      {pathway.kicker}
-                    </p>
-                    <h3 className="font-display text-xl font-bold text-[var(--text-main)] mb-2">
-                      {pathway.title}
-                    </h3>
-                    <p className="text-xs font-mono text-[var(--accent-amber)] mb-3">
-                      {pathway.scheduleRule}
-                    </p>
-                    <p className="text-sm text-[var(--text-muted)] leading-relaxed mb-4">
-                      {pathway.description}
-                    </p>
-
-                    <ul className="space-y-2 text-xs text-[var(--text-main)] border-t border-[var(--border-subtle)] pt-4">
-                      {pathway.modules.map((mod, idx) => (
-                        <li key={idx} className="flex items-start gap-2">
-                          <CheckCircle2 className="w-4 h-4 text-[var(--accent-teal)] shrink-0 mt-0.5" />
-                          <span>{mod}</span>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                </div>
-
-                <div className="px-6 pb-6">
-                  <button
-                    type="button"
-                    onClick={onStartCheck}
-                    className="gs-btn-outline w-full min-h-[42px] px-4 py-2 rounded-xl font-bold text-xs sm:text-sm flex items-center justify-center gap-2 cursor-pointer"
-                  >
-                    <span>Schedule This in 10-Q Quiz</span>
-                    <ArrowRight className="w-4 h-4 text-[var(--accent-teal)]" />
-                  </button>
-                </div>
-              </article>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 pt-6">
+            {SEQUENTIAL_CHALLENGE_SOLUTIONS.map((item, i) => (
+              <ChallengeSolutionCard key={item.number} item={item} index={i} />
             ))}
           </div>
         </div>
@@ -1206,45 +829,6 @@ export const LandingPage: React.FC<LandingPageProps> = ({
                 </span>
               </div>
             </article>
-          ))}
-        </div>
-      </section>
-
-      {/* How It Works 3-Step Strip */}
-      <section
-        id="how-it-works"
-        className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-16 border-b border-[var(--border-subtle)]"
-      >
-        <div className="max-w-2xl mb-10">
-          <p className="text-xs font-semibold text-[var(--accent-teal)] tracking-wide mb-2">
-            Step-by-Step Guided Setup
-          </p>
-          <h2 className="font-display text-2xl sm:text-3xl font-bold text-[var(--text-main)] mb-3">
-            {t.landing.howItWorksTitle}
-          </h2>
-          <p className="text-[var(--text-muted)] text-base leading-relaxed">
-            {t.landing.howItWorksSubtitle}
-          </p>
-        </div>
-
-        <div className="gs-tint-cycle grid grid-cols-1 md:grid-cols-3 gap-6">
-          {t.landing.steps.map((step, idx) => (
-            <div
-              key={idx}
-              className="gs-card-interactive p-6 rounded-2xl flex flex-col justify-between"
-            >
-              <div>
-                <p className="text-xs font-mono font-semibold text-[var(--accent-amber)] mb-2">
-                  {step.number}
-                </p>
-                <h3 className="font-display text-lg font-bold text-[var(--text-main)] mb-2.5">
-                  {step.title}
-                </h3>
-                <p className="text-sm text-[var(--text-muted)] leading-relaxed">
-                  {step.description}
-                </p>
-              </div>
-            </div>
           ))}
         </div>
       </section>

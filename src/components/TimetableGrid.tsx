@@ -38,10 +38,12 @@ import {
   Compass,
   Palette,
   ShieldCheck,
+  ChevronDown,
 } from 'lucide-react';
 import { displayLessonTitle, displaySubjectName, stripSubjectCodes } from '../lib/displayText.ts';
 import { ALL_OBE_PROSPECTUS_SUBJECTS } from '../data/niosObeProspectusCatalog.ts';
 import { subjectTint } from '../lib/subjectColors.ts';
+import { DAY_TINTS } from './LandingHeroClay.tsx';
 
 /** Official OBE subject name by code (e.g. B101 -> Hindi, B111 -> Marathi, B132 -> Painting). */
 const OBE_SUBJECT_NAME_BY_CODE = new Map<string, string>(
@@ -87,6 +89,26 @@ const DAY_FULL_NAMES: Record<DayOfWeek, string> = {
   Sat: 'Saturday',
   Sun: 'Sunday',
 };
+
+/**
+ * List view day groups: same colours as the landing page's "Challenge by challenge"
+ * cards and the Courses subject chips (DAY_TINTS, the timetable's day palette).
+ * Soft tinted panel, a stronger tint behind the day label, dark-shade text.
+ */
+const LEDGER_DAY_ORDER: DayOfWeek[] = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
+const LEDGER_DAY_PALETTE = Object.fromEntries(
+  LEDGER_DAY_ORDER.map((day, i) => {
+    const [tint, ink] = DAY_TINTS[i % DAY_TINTS.length];
+    return [
+      day,
+      {
+        pill: `color-mix(in srgb, ${tint} 70%, #ffffff)`,
+        panel: `color-mix(in srgb, ${tint} 40%, #f5f9ff)`,
+        text: ink,
+      },
+    ];
+  })
+) as Record<DayOfWeek, { pill: string; panel: string; text: string }>;
 
 /**
  * Colourful Day Column Header styles inspired by the Camp Khan Kids reference schedule
@@ -384,6 +406,8 @@ export const TimetableGrid: React.FC<TimetableGridProps> = ({
   const [viewMode, setViewMode] = useState<'board' | 'cards' | 'ledger'>('ledger'); // List view opens by default
   const [boardShowWeekends, setBoardShowWeekends] = useState<boolean>(false);
   const [density, setDensity] = useState<'comfortable' | 'compact'>('compact');
+  // List view: each day's group starts collapsed; parents tap a day to expand it.
+  const [expandedLedgerDays, setExpandedLedgerDays] = useState<Partial<Record<DayOfWeek, boolean>>>({});
   const [draggedBlockId, setDraggedBlockId] = useState<string | null>(null);
   const [dragOverDay, setDragOverDay] = useState<DayOfWeek | null>(null);
   const [copiedWhatsApp, setCopiedWhatsApp] = useState(false);
@@ -1156,23 +1180,51 @@ export const TimetableGrid: React.FC<TimetableGridProps> = ({
             </button>
           </div>
 
-          <div className="space-y-6">
+          <div className="space-y-3">
             {DAYS_OF_WEEK
               .map((day) => ({ day, slots: filteredSlots.filter((s) => s.day === day) }))
               .filter((group) => group.slots.length > 0)
-              .map((group) => (
-                <section key={group.day} aria-label={`${group.day} schedule`}>
-                  <div className="flex items-center gap-3 mb-3">
-                    <span className="inline-flex items-center min-h-[34px] px-4 rounded-full bg-[var(--accent-teal)] text-white text-sm font-bold">
+              .map((group) => {
+                const dayColours = LEDGER_DAY_PALETTE[group.day];
+                const isOpen = Boolean(expandedLedgerDays[group.day]);
+                const panelId = `ledger-day-${group.day}`;
+                return (
+                <section
+                  key={group.day}
+                  aria-label={`${group.day} schedule`}
+                  className="rounded-2xl overflow-hidden"
+                  style={{ backgroundColor: dayColours.panel }}
+                >
+                  <button
+                    type="button"
+                    onClick={() =>
+                      setExpandedLedgerDays((prev) => ({ ...prev, [group.day]: !prev[group.day] }))
+                    }
+                    aria-expanded={isOpen}
+                    aria-controls={panelId}
+                    className="w-full flex items-center gap-3 px-3 sm:px-4 py-3 text-left cursor-pointer"
+                  >
+                    <span
+                      className="inline-flex items-center min-h-[34px] px-4 rounded-full text-sm font-bold"
+                      style={{ backgroundColor: dayColours.pill, color: dayColours.text }}
+                    >
                       {group.day}
                     </span>
-                    <span className="text-xs font-semibold text-[var(--text-muted)]">
+                    <span className="text-xs font-semibold" style={{ color: dayColours.text }}>
                       {group.slots.length} {group.slots.length === 1 ? 'block' : 'blocks'} ·{' '}
                       {group.slots.reduce((sum, s) => sum + (s.durationMinutes || 0), 0)} min
                     </span>
-                  </div>
+                    <ChevronDown
+                      aria-hidden="true"
+                      className={`ml-auto w-5 h-5 shrink-0 transition-transform duration-200 ${
+                        isOpen ? 'rotate-180' : ''
+                      }`}
+                      style={{ color: dayColours.text }}
+                    />
+                  </button>
 
-                  <ul className={density === 'compact' ? 'space-y-2.5' : 'space-y-4'}>
+                  {isOpen && (
+                  <ul id={panelId} className={`px-3 sm:px-4 pb-3 sm:pb-4 ${density === 'compact' ? 'space-y-2.5' : 'space-y-4'}`}>
                     {group.slots.map((slot) => {
                       const style = ROLE_STYLES[slot.role];
                       const subjectInfo = resolveSlotSubjectFilterInfo(slot);
@@ -1234,8 +1286,10 @@ export const TimetableGrid: React.FC<TimetableGridProps> = ({
                       );
                     })}
                   </ul>
+                  )}
                 </section>
-              ))}
+                );
+              })}
           </div>
         </div>
       )}

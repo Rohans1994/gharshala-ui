@@ -20,6 +20,8 @@ export * from './activities.ts';
 export * from './admin.ts';
 export * from './notifications.ts';
 export * from './waitlist.ts';
+export * from './demoBookings.ts';
+export * from './lessonVideos.ts';
 export * from './communities.ts';
 export * from './circleFeed.ts';
 export * from './circleMeetups.ts';

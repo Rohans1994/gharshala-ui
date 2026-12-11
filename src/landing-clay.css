@@ -1,0 +1,352 @@
+/* ==========================================================================
+   Landing page theme: claymorphism + motion (LandingHeroClay.tsx, LandingPage.tsx)
+   Uses the existing palette tokens (--accent-teal = blue, --accent-amber).
+   To revert: restore files from _backup_before_landing_redesign/ (original)
+   or _backup_landing_redesign_v1/ (first clay version).
+   ========================================================================== */
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&display=swap');
+
+/* ---- Page-wide theme (wrapper on LandingPage root) ------------------- */
+.gs-landing-page,
+.gs-landing {
+  --clay-bg: #eaf1fb;
+  --clay-surface: #f5f9ff;
+  --clay-shadow: 12px 12px 28px rgba(120, 145, 185, 0.3), -10px -10px 24px rgba(255, 255, 255, 0.95),
+    inset 2px 2px 4px rgba(255, 255, 255, 0.85), inset -3px -3px 8px rgba(120, 145, 185, 0.16);
+  --clay-shadow-lg: 18px 18px 40px rgba(120, 145, 185, 0.34), -12px -12px 28px rgba(255, 255, 255, 0.95),
+    inset 2px 2px 4px rgba(255, 255, 255, 0.85), inset -3px -3px 8px rgba(120, 145, 185, 0.16);
+  --clay-shadow-sm: 6px 6px 14px rgba(120, 145, 185, 0.28), -5px -5px 12px rgba(255, 255, 255, 0.95),
+    inset 1px 1px 3px rgba(255, 255, 255, 0.85);
+  --clay-inset: inset 4px 4px 10px rgba(120, 145, 185, 0.24), inset -4px -4px 10px rgba(255, 255, 255, 0.9);
+  --gs-ease: cubic-bezier(0.19, 1, 0.22, 1);
+}
+.gs-landing-page {
+  --bg-canvas: #eaf1fb;
+  --bg-surface: #f5f9ff;
+  --border-subtle: rgba(120, 145, 185, 0.2);
+  background: var(--clay-bg);
+}
+.gs-landing-page :is(h1, h2, h3, .font-display) {
+  font-family: 'Bricolage Grotesque', var(--font-display);
+  letter-spacing: -0.025em;
+}
+
+/* Existing cards and buttons on the landing page become clay */
+.gs-landing-page :is(.gs-card, .gs-card-interactive) {
+  background: var(--clay-surface);
+  border-color: transparent;
+  border-radius: 28px;
+  box-shadow: var(--clay-shadow);
+  transition: transform 260ms var(--gs-ease), box-shadow 260ms var(--gs-ease);
+}
+.gs-landing-page :is(.gs-card, .gs-card-interactive):hover {
+  transform: translateY(-4px);
+  box-shadow: var(--clay-shadow-lg);
+}
+.gs-landing-page .gs-subcard {
+  background: var(--clay-bg);
+  border-color: transparent;
+  box-shadow: var(--clay-inset);
+}
+.gs-landing-page :is(.gs-btn-primary, .gs-btn-amber, .gs-btn-outline) {
+  border-radius: 999px;
+  border-color: transparent;
+}
+.gs-landing-page .gs-btn-primary {
+  box-shadow: 6px 6px 14px rgba(120, 145, 185, 0.45), -4px -4px 10px rgba(255, 255, 255, 0.9),
+    inset 2px 2px 4px rgba(255, 255, 255, 0.35), inset -2px -2px 5px rgba(0, 0, 0, 0.12);
+}
+.gs-landing-page .gs-btn-amber {
+  box-shadow: 6px 6px 14px rgba(120, 145, 185, 0.45), -4px -4px 10px rgba(255, 255, 255, 0.9),
+    inset 2px 2px 4px rgba(255, 255, 255, 0.4), inset -2px -2px 5px rgba(0, 0, 0, 0.12);
+}
+.gs-landing-page .gs-btn-outline {
+  background: var(--clay-surface);
+  box-shadow: var(--clay-shadow-sm);
+}
+/* ---- Clay building blocks -------------------------------------------- */
+.gs-landing .clay-card {
+  background: var(--clay-surface);
+  border-radius: 28px;
+  box-shadow: var(--clay-shadow);
+}
+.gs-landing .clay-chip {
+  background: var(--clay-surface);
+  border-radius: 999px;
+  box-shadow: var(--clay-shadow-sm);
+}
+.gs-landing .clay-well {
+  background: var(--clay-bg);
+  border-radius: 20px;
+  box-shadow: var(--clay-inset);
+}
+.gs-landing .clay-btn-primary,
+.gs-landing .clay-btn-soft {
+  border-radius: 999px;
+  transition: transform 160ms var(--gs-ease), box-shadow 160ms var(--gs-ease), background-color 160ms ease;
+}
+.gs-landing .clay-btn-primary {
+  background: var(--accent-teal);
+  color: #fff;
+  box-shadow: 6px 6px 14px rgba(120, 145, 185, 0.45), -4px -4px 10px rgba(255, 255, 255, 0.9),
+    inset 2px 2px 4px rgba(255, 255, 255, 0.35), inset -2px -2px 5px rgba(0, 0, 0, 0.12);
+}
+.gs-landing .clay-btn-primary:hover {
+  background: var(--accent-teal-hover);
+  transform: translateY(-1px);
+}
+.gs-landing .clay-btn-soft {
+  background: var(--clay-surface);
+  color: var(--text-main);
+  box-shadow: var(--clay-shadow-sm);
+}
+.gs-landing .clay-btn-soft:hover {
+  transform: translateY(-1px);
+}
+.gs-landing .clay-btn-primary:active,
+.gs-landing .clay-btn-soft:active {
+  transform: translateY(1px);
+  box-shadow: inset 4px 4px 10px rgba(15, 23, 42, 0.18);
+}
+.gs-landing-page :is(button, a):focus-visible {
+  outline: 3px solid var(--accent-teal);
+  outline-offset: 3px;
+}
+
+/* Overlapping cards behind the hero planning card */
+.gs-landing .clay-peek {
+  position: absolute;
+  z-index: 1;
+  background: var(--clay-surface);
+  border-radius: 24px;
+  box-shadow: var(--clay-shadow);
+}
+
+/* Lift on hover for clay cards inside the hero component */
+.gs-landing .clay-lift {
+  transition: transform 260ms var(--gs-ease), box-shadow 260ms var(--gs-ease);
+}
+.gs-landing .clay-lift:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--clay-shadow-lg);
+}
+
+/* ---- Services strip: faded edges, coloured pills ---------------------- */
+.gs-marquee-wrap {
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 12%, #000 88%, transparent);
+  mask-image: linear-gradient(to right, transparent, #000 12%, #000 88%, transparent);
+}
+
+/* ---- Orbit (services & features) -------------------------------------- */
+.gs-orbit {
+  position: relative;
+  width: min(460px, 100%);
+  aspect-ratio: 1;
+  margin-inline: auto;
+}
+.gs-orbit-ring {
+  position: absolute;
+  border-radius: 999px;
+  border: 2px dashed rgba(2, 132, 199, 0.22);
+}
+.gs-orbit-spin {
+  position: absolute;
+  inset: 0;
+  animation: gs-orbit var(--period, 60s) linear infinite;
+}
+.gs-orbit-spin.rev {
+  animation-direction: reverse;
+}
+.gs-orbit-item {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: rotate(var(--a)) translate(var(--radius)) rotate(calc(-1 * var(--a))) translate(-50%, -50%);
+}
+.gs-orbit-upright {
+  animation: gs-orbit var(--period, 60s) linear infinite reverse;
+}
+.gs-orbit-spin.rev .gs-orbit-upright {
+  animation-direction: normal;
+}
+.gs-orbit:hover :is(.gs-orbit-spin, .gs-orbit-upright) {
+  animation-play-state: paused;
+}
+
+/* ---- Motion ---------------------------------------------------------- */
+@keyframes gs-fade-up {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes gs-pop-in {
+  from { opacity: 0; transform: translateY(18px) scale(0.94); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes gs-bob {
+  0%, 100% { transform: translateY(0) rotate(var(--r, 0deg)); }
+  50% { transform: translateY(var(--amp, -8px)) rotate(calc(var(--r, 0deg) + var(--tilt, 1deg))); }
+}
+@keyframes gs-grow {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+@keyframes gs-pulse-ring {
+  0% { box-shadow: 0 0 0 0 rgba(2, 132, 199, 0.45); }
+  100% { box-shadow: 0 0 0 10px rgba(2, 132, 199, 0); }
+}
+@keyframes gs-marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+@keyframes gs-orbit {
+  to { transform: rotate(1turn); }
+}
+
+.gs-fade-up { animation: gs-fade-up 1s var(--gs-ease) both; animation-delay: var(--d, 0ms); }
+.gs-pop-in { animation: gs-pop-in 0.9s var(--gs-ease) both; animation-delay: var(--d, 0ms); }
+.gs-bob { animation: gs-bob var(--period, 8s) ease-in-out infinite; }
+.gs-pulse-dot { animation: gs-pulse-ring 1.8s ease-out infinite; }
+.gs-marquee { animation: gs-marquee 46s linear infinite; }
+.gs-marquee-wrap:hover .gs-marquee { animation-play-state: paused; }
+
+/* Scroll reveal inside the hero component (.is-in from useReveal) */
+.gs-reveal:not(.is-in) { opacity: 0; transform: translateY(14px); }
+.gs-reveal.is-in { animation: gs-fade-up 1s var(--gs-ease) backwards; animation-delay: var(--d, 0ms); }
+.gs-grow { transform: scaleX(0); transform-origin: left center; }
+.is-in .gs-grow, .gs-grow.is-in {
+  animation: gs-grow 1.4s cubic-bezier(0.65, 0, 0.35, 1) forwards;
+  animation-delay: var(--d, 0ms);
+}
+
+/* Scroll reveal for the rest of the page: LandingPage adds .gs-section,
+   tags each card with .gs-stagger and --d, then adds .is-in in view.
+   `backwards` fill keeps hover transforms working after the animation. */
+.gs-section:not(.is-in) :is(h2, .gs-stagger) { opacity: 0; }
+.gs-section.is-in h2 { animation: gs-fade-up 1s var(--gs-ease) backwards; }
+.gs-section.is-in .gs-stagger {
+  animation: gs-pop-in 0.9s var(--gs-ease) backwards;
+  animation-delay: var(--d, 0ms);
+}
+
+/* ---- Colour tints (same day palette as the timetable) ------------------
+   Cards get --tint / --tint-ink inline (hero) or from LandingPage's effect. */
+.gs-landing-page .gs-tint {
+  /* Flat, solid tint (a lighter shade of the timetable colour so text stays readable) */
+  background: color-mix(in srgb, var(--tint) 40%, #f5f9ff);
+}
+.gs-landing-page .gs-tint :is(h2, h3, h4) {
+  color: var(--tint-ink);
+}
+.gs-landing-page .gs-tint .gs-tint-ink {
+  color: var(--tint-ink);
+}
+.gs-landing-page .gs-tint .gs-tint-well {
+  background: color-mix(in srgb, var(--tint) 70%, #ffffff);
+  color: var(--tint-ink);
+}
+
+/* ---- Two-part challenge cards (ChallengeSolutionCard.tsx) ------------- */
+.gs-landing-page .gs-challenge-card {
+  padding: 0;
+  border-radius: 28px;
+}
+.gs-landing-page .gs-soft-chip {
+  background: rgba(255, 255, 255, 0.75);
+  box-shadow: 3px 3px 8px rgba(120, 145, 185, 0.2), inset 1px 1px 2px rgba(255, 255, 255, 0.9);
+}
+.gs-landing-page .gs-solution-panel {
+  box-shadow: inset 3px 3px 8px rgba(120, 145, 185, 0.18), inset -3px -3px 8px rgba(255, 255, 255, 0.6);
+}
+@keyframes gs-word-in {
+  from { opacity: 0; filter: blur(4px); transform: translateY(4px); }
+  to { opacity: 1; filter: none; transform: none; }
+}
+.gs-solution-panel:not(.is-in) :is(.gs-solution-title, .gs-word) { opacity: 0; }
+.gs-solution-panel.is-in .gs-solution-title { animation: gs-fade-up 0.8s var(--gs-ease) 0.15s backwards; }
+.gs-word { display: inline-block; white-space: pre; }
+.gs-solution-panel.is-in .gs-word {
+  animation: gs-word-in 0.6s var(--gs-ease) backwards;
+  animation-delay: calc(0.6s + var(--w, 0) * 70ms);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gs-solution-panel:not(.is-in) :is(.gs-solution-title, .gs-word) { opacity: 1; }
+  .gs-solution-panel.is-in :is(.gs-solution-title, .gs-word) { animation: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gs-fade-up, .gs-pop-in, .gs-bob, .gs-pulse-dot, .gs-marquee, .gs-orbit-spin, .gs-orbit-upright,
+  .gs-reveal.is-in, .is-in .gs-grow, .gs-grow.is-in,
+  .gs-section.is-in h2, .gs-section.is-in .gs-stagger { animation: none; }
+  .gs-reveal:not(.is-in), .gs-section:not(.is-in) :is(h2, .gs-stagger) { opacity: 1; transform: none; }
+  .gs-grow { transform: none; }
+  .gs-landing-page :is(.gs-card, .gs-card-interactive):hover, .gs-landing .clay-lift:hover { transform: none; }
+}
+
+/* ==========================================================================
+   AQUA THEME (landing page only)
+   White base + soft, blurred aqua patches that sit at the screen edges while
+   you scroll, so the centre where text is stays near-white. Blue accents
+   become deep aqua, amber becomes coral.
+   Undo: restore landing-clay.css from _backup_landing_before_aqua/
+   (or delete this whole block).
+   ========================================================================== */
+.gs-landing-page {
+  --accent-teal: #0e7490;        /* deep aqua: white text 5.4:1 */
+  --accent-teal-hover: #155e75;
+  --accent-teal-soft: #e0f7fa;
+  --accent-amber: #c93f2a;       /* coral: white text 5.0:1 */
+  --accent-amber-hover: #a8321f;
+  --accent-amber-soft: #ffede9;
+  --bg-canvas: rgba(240, 250, 252, 0.7);
+  --bg-surface: rgba(255, 255, 255, 0.6);
+  --border-subtle: rgba(14, 116, 144, 0.14);
+  --clay-bg: #f1fafc;
+  --clay-surface: #ffffff;
+  --clay-shadow: 12px 12px 28px rgba(14, 116, 144, 0.12), -8px -8px 22px rgba(255, 255, 255, 0.9),
+    inset 2px 2px 4px rgba(255, 255, 255, 0.9), inset -3px -3px 8px rgba(14, 116, 144, 0.07);
+  --clay-shadow-lg: 18px 18px 40px rgba(14, 116, 144, 0.16), -10px -10px 26px rgba(255, 255, 255, 0.9),
+    inset 2px 2px 4px rgba(255, 255, 255, 0.9), inset -3px -3px 8px rgba(14, 116, 144, 0.07);
+  --clay-shadow-sm: 6px 6px 14px rgba(14, 116, 144, 0.12), -4px -4px 10px rgba(255, 255, 255, 0.9),
+    inset 1px 1px 3px rgba(255, 255, 255, 0.9);
+  --clay-inset: inset 3px 3px 8px rgba(14, 116, 144, 0.1), inset -3px -3px 8px rgba(255, 255, 255, 0.95);
+  position: relative;
+  isolation: isolate;
+  background: #ffffff;
+}
+.gs-landing .clay-btn-primary {
+  box-shadow: 6px 6px 14px rgba(14, 116, 144, 0.28), -4px -4px 10px rgba(255, 255, 255, 0.9),
+    inset 2px 2px 4px rgba(255, 255, 255, 0.3), inset -2px -2px 5px rgba(0, 0, 0, 0.12);
+}
+
+/* The patches: fixed to the viewport, behind all landing content */
+.gs-landing-page::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(40vw 38vh at 96% 8%, rgba(103, 232, 249, 0.42), transparent 70%),
+    radial-gradient(32vw 32vh at 0% 2%, rgba(165, 243, 252, 0.5), transparent 70%),
+    radial-gradient(30vw 44vh at 0% 62%, rgba(103, 232, 249, 0.3), transparent 70%),
+    radial-gradient(36vw 40vh at 100% 70%, rgba(165, 243, 252, 0.46), transparent 70%),
+    radial-gradient(42vw 30vh at 50% 108%, rgba(165, 243, 252, 0.4), transparent 70%);
+}
+
+@keyframes gs-pulse-ring {
+  0% { box-shadow: 0 0 0 0 rgba(14, 116, 144, 0.45); }
+  100% { box-shadow: 0 0 0 10px rgba(14, 116, 144, 0); }
+}
+.gs-orbit-ring {
+  border-color: rgba(14, 116, 144, 0.22);
+}
+
+/* Aqua theme fixes over the app-wide clay theme (styles/clay.css):
+   coral buttons need white text; primary button hover stays deep aqua. */
+html[data-ui] .gs-clay .gs-landing-page .gs-btn-amber {
+  color: #ffffff;
+}
+html[data-ui] .gs-clay .gs-landing-page .gs-btn-primary:hover:not(:disabled) {
+  background-color: var(--accent-teal-hover);
+}

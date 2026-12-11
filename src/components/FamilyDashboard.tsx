@@ -1,4 +1,4 @@
-import React, { useState, useMemo, useEffect } from 'react';
+import React, { useState, useMemo, useEffect, useCallback } from 'react';
 import {
   Calendar,
   BookOpen,
@@ -15,7 +15,10 @@ import {
   ExternalLink,
   LayoutGrid,
   GraduationCap,
+  PlayCircle,
+  ChevronDown,
 } from 'lucide-react';
+import { DAY_TINTS } from './LandingHeroClay.tsx';
 import { TranslationStrings } from '../i18n/translations.ts';
 import {
   FamilyProfile,
@@ -35,6 +38,11 @@ import {
   fetchLessonTestsForStageOrKid,
   fetchKidTestAttempts,
   subscribeToTestSyncAcrossWindows,
+  fetchLessonVideos,
+  formatLessonVideoDuration,
+  LESSON_VIDEO_LANGUAGE_LABELS,
+  type LessonVideo,
+  type LessonVideoStage,
 } from '../lib/api/index.ts';
 import {
   LessonTestRecord,
@@ -67,6 +75,7 @@ import {
 import { LessonTestsWorkspace } from './LessonTestsWorkspace.tsx';
 import { ActivitiesDirectorySection } from './ActivitiesDirectorySection.tsx';
 import { TutorsBookingSection } from './TutorsBookingSection.tsx';
+import { LessonVideoPlayerDialog } from './LessonVideoPlayerDialog.tsx';
 import { CommunityCirclesSection, type CommunityOpenTarget } from './CommunityCirclesSection.tsx';
 import { CircleNotificationBell } from './CircleNotificationBell.tsx';
 import { AdminNotificationsBanner } from './AdminNotificationsBanner.tsx';
@@ -351,6 +360,13 @@ export const FamilyDashboard: React.FC<FamilyDashboardProps> = ({
   >('ALL');
   const [coursesSubjectFilter, setCoursesSubjectFilter] =
     useState<string>('ALL');
+  // Courses tab: the three section cards and each subject inside them start collapsed.
+  const [openCourseCards, setOpenCourseCards] = useState<Record<string, boolean>>({});
+  const [openCourseSubjects, setOpenCourseSubjects] = useState<Record<string, boolean>>({});
+  const toggleCourseCard = (key: string) =>
+    setOpenCourseCards((prev) => ({ ...prev, [key]: !prev[key] }));
+  const toggleCourseSubject = (key: string) =>
+    setOpenCourseSubjects((prev) => ({ ...prev, [key]: !prev[key] }));
 
   const reloadProgressAndReportCardData = React.useCallback(async () => {
     const parentId = family.userId || family.ownerId;
@@ -1144,6 +1160,31 @@ export const FamilyDashboard: React.FC<FamilyDashboardProps> = ({
     currentAssessmentBundle.weekendProjectSlotIds,
   ]);
 
+  // Lesson explainer videos (English, Bunny Stream) for the child's NIOS level, keyed "A104:1".
+  const [lessonVideos, setLessonVideos] = useState<LessonVideo[]>([]);
+  const [playingLessonVideo, setPlayingLessonVideo] = useState<{ video: LessonVideo; contextLabel: string } | null>(null);
+  const closeLessonVideo = useCallback(() => setPlayingLessonVideo(null), []);
+  const lessonVideoStage = childCoursesAndProjectsData.stageCode as LessonVideoStage;
+  useEffect(() => {
+    let cancelled = false;
+    fetchLessonVideos(lessonVideoStage, 'en').then((videos) => {
+      if (!cancelled) setLessonVideos(videos);
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [lessonVideoStage]);
+  const kidLessonVideoByKey = useMemo(() => {
+    const map = new Map<string, LessonVideo>();
+    for (const v of lessonVideos) if (v.audience === 'kid') map.set(`${v.subjectCode}:${v.lessonNumber}`, v);
+    return map;
+  }, [lessonVideos]);
+  const parentLessonVideoByKey = useMemo(() => {
+    const map = new Map<string, LessonVideo>();
+    for (const v of lessonVideos) if (v.audience === 'parent') map.set(`${v.subjectCode}:${v.lessonNumber}`, v);
+    return map;
+  }, [lessonVideos]);
+
   const navItems: { id: DashboardTab; label: string; icon: React.ReactNode }[] = [
     {
       id: 'timetable',
@@ -1453,9 +1494,6 @@ export const FamilyDashboard: React.FC<FamilyDashboardProps> = ({
                             ★ Ideal Recommended: {activeStageMeta.idealWeeks} Weeks ({activeStageMeta.totalLessonsCount} Lessons)
                           </span>
                         </div>
-                        <p className="text-[11px] text-[var(--text-muted)] mt-1">
-                          Every week rotates subject order, independent study windows, weekday NIOS chapters, and weekend practical projects until 100% of {activeChild.name}’s syllabus is completed.
-                        </p>
                       </div>
 
                       {/* Parent Target Syllabus Duration Selector */}
@@ -2303,20 +2341,453 @@ export const FamilyDashboard: React.FC<FamilyDashboardProps> = ({
                   ))}
                 </div>
 
-                {/* TABLE 1: Subject Curriculum & Timetable Allocation Table */}
-                <div className="space-y-3">
-                  <div>
-                    <h3 className="font-display text-lg font-bold text-[var(--text-main)]">
-                      1. Subject Curriculum &amp; Weekly Timetable Allocation
-                    </h3>
-                    <p className="text-xs text-[var(--text-muted)]">
+                {/* Courses tab cards (collapsible, closed by default): 1 chapters, 2 projects, 3 allocation */}
+                <section className="gs-card rounded-3xl overflow-hidden">
+                  <button
+                    type="button"
+                    onClick={() => toggleCourseCard('chapters')}
+                    aria-expanded={Boolean(openCourseCards['chapters'])}
+                    aria-controls="courses-card-chapters"
+                    className="w-full flex items-start justify-between gap-4 p-5 sm:p-6 text-left cursor-pointer"
+                  >
+                    <span className="block">
+                      <span className="block font-display text-lg font-bold text-[var(--text-main)]">
+                        1. Chapter-Wise Curriculum, Mapped Projects &amp; Video Links
+                      </span>
+                      <span className="block text-xs text-[var(--text-muted)] mt-1">
+                      Chapter-by-chapter breakdown for{' '}
+                      {stripSubjectCodes(childCoursesAndProjectsData.stageLabel)} subjects showing
+                      each chapter title, mapped weekend projects, and video
+                      lecture links.
+                      </span>
+                    </span>
+                    <ChevronDown
+                      aria-hidden="true"
+                      className={`w-5 h-5 mt-1 shrink-0 text-[var(--accent-teal)] transition-transform duration-200 ${
+                        openCourseCards['chapters'] ? 'rotate-180' : ''
+                      }`}
+                    />
+                  </button>
+                  {openCourseCards['chapters'] && (
+                    <div id="courses-card-chapters" className="px-5 sm:px-6 pb-6 space-y-4">
+                  <div className="space-y-3">
+                    {childCoursesAndProjectsData.subjectRows
+                      .filter((sub) =>
+                        coursesSubjectFilter === 'ALL'
+                          ? true
+                          : sub.code === coursesSubjectFilter
+                      )
+                      .map((sub, subIdx) => {
+                        const [chipTint, chipInk] = DAY_TINTS[subIdx % DAY_TINTS.length];
+                        const chapterList =
+                          sub.lessons.length > 0
+                            ? sub.lessons
+                            : [`${displaySubjectName(sub.name)} — Foundational Modules`];
+
+                        return (
+                          <div
+                            key={`chapter-video-table-${sub.code}`}
+                            className="gs-subcard rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] overflow-hidden"
+                          >
+                            <button
+                              type="button"
+                              onClick={() => toggleCourseSubject(`ch:${sub.code}`)}
+                              aria-expanded={Boolean(openCourseSubjects[`ch:${sub.code}`])}
+                              className="w-full flex flex-wrap items-center justify-between gap-3 px-4 sm:px-5 py-4 text-left cursor-pointer"
+                              style={{ background: `color-mix(in srgb, ${chipTint} 40%, #f5f9ff)` }}
+                            >
+                              <span className="block">
+                                <SubjectCodeChip code={sub.code} />
+                                <span className="block font-display text-base sm:text-lg font-bold" style={{ color: chipInk }}>
+                                  {displaySubjectName(sub.name)}
+                                </span>
+                              </span>
+                              <span className="inline-flex items-center gap-2 text-xs font-mono font-semibold" style={{ color: chipInk }}>
+                                {chapterList.length} Chapters
+                                <ChevronDown
+                                  aria-hidden="true"
+                                  className={`w-5 h-5 transition-transform duration-200 ${
+                                    openCourseSubjects[`ch:${sub.code}`] ? 'rotate-180' : ''
+                                  }`}
+                                />
+                              </span>
+                            </button>
+
+                            {openCourseSubjects[`ch:${sub.code}`] && (
+                            <div className="mx-4 sm:mx-5 mb-4 sm:mb-5 border border-[var(--border-subtle)] rounded-xl overflow-hidden">
+                              <div className="overflow-x-auto">
+                                <table className="w-full text-left border-collapse">
+                                  <thead>
+                                    <tr className="bg-[var(--bg-canvas)] border-b border-[var(--border-subtle)] text-[11px] font-semibold text-[var(--text-muted)] uppercase tracking-wider">
+                                      <th className="py-3 px-4">
+                                        Chapter Title
+                                      </th>
+                                      <th className="py-3 px-4">
+                                        Mapped Subject Projects (Sat / Sun)
+                                      </th>
+                                      <th className="py-3 px-4">Video Link</th>
+                                    </tr>
+                                  </thead>
+                                  <tbody className="divide-y divide-[var(--border-subtle)] text-xs sm:text-sm bg-[var(--bg-surface)]">
+                                    {chapterList.map((chapterTitle, idx) => {
+                                      const lessonNumber = idx + 1;
+                                      const lessonMatchedProjects =
+                                        sub.projects.filter(
+                                          (p) => p.lessonNumber === lessonNumber
+                                        );
+
+                                      return (
+                                        <tr
+                                          key={`${sub.code}-ch-${lessonNumber}`}
+                                          className="hover:bg-[var(--bg-canvas)]/70 transition-colors align-top"
+                                        >
+                                          {/* Column 1: Chapter Title */}
+                                          <td className="py-3.5 px-4">
+                                            <span className="font-mono text-xs font-bold text-[var(--accent-teal)] block">
+                                              Lesson{' '}
+                                              {String(lessonNumber).padStart(
+                                                2,
+                                                '0'
+                                              )}
+                                            </span>
+                                            <span className="font-semibold text-[var(--text-main)]">
+                                              {lessonTopicOnly(chapterTitle)}
+                                            </span>
+                                          </td>
+
+                                          {/* Column 2: Mapped Subject Projects (Sat / Sun) */}
+                                          <td className="py-3.5 px-4">
+                                            {lessonMatchedProjects.length > 0 ? (
+                                              <div>
+                                                <span className="inline-block px-2 py-0.5 rounded bg-amber-100 border border-amber-300 text-amber-900 font-mono text-[11px] font-bold mb-1">
+                                                  {lessonMatchedProjects.length}{' '}
+                                                  Mapped Project
+                                                  {lessonMatchedProjects.length ===
+                                                  1
+                                                    ? ''
+                                                    : 's'}
+                                                </span>
+                                                <ul className="space-y-1 text-[11px] text-[var(--text-muted)]">
+                                                  {lessonMatchedProjects.map(
+                                                    (p) => (
+                                                      <li
+                                                        key={p.id}
+                                                        className="leading-snug"
+                                                      >
+                                                        •{' '}
+                                                        <span className="font-medium text-[var(--text-main)]">
+                                                          {displayLessonTopic(p.projectTitle)}
+                                                        </span>
+                                                      </li>
+                                                    )
+                                                  )}
+                                                </ul>
+                                              </div>
+                                            ) : sub.projects.length > 0 ? (
+                                              <span className="text-xs text-[var(--text-muted)]">
+                                                Covered via Sat/Sun subject
+                                                project cycle
+                                              </span>
+                                            ) : (
+                                              <span className="text-xs text-[var(--text-muted)]">
+                                                —
+                                              </span>
+                                            )}
+                                          </td>
+
+                                          {/* Column 3: Video Link (lesson explainer videos, Bunny Stream) */}
+                                          <td className="py-3.5 px-4">
+                                            {(() => {
+                                              const videoKey = `${sub.code}:${lessonNumber}`;
+                                              const kidVideo = kidLessonVideoByKey.get(videoKey);
+                                              const parentVideo = parentLessonVideoByKey.get(videoKey);
+                                              const contextLabel = `${displaySubjectName(sub.name)} · Lesson ${String(lessonNumber).padStart(2, '0')}`;
+                                              if (!kidVideo && !parentVideo) {
+                                                return (
+                                                  <span className="inline-block px-2.5 py-1 rounded-md bg-[var(--bg-canvas)] border border-[var(--border-subtle)] font-mono text-[11px] text-[var(--text-muted)]">
+                                                    Video coming soon
+                                                  </span>
+                                                );
+                                              }
+                                              return (
+                                                <div className="flex flex-wrap gap-1.5">
+                                                  {[kidVideo, parentVideo].filter((v): v is LessonVideo => Boolean(v)).map((v) => {
+                                                    const duration = formatLessonVideoDuration(v.durationSeconds);
+                                                    const languageLabel = LESSON_VIDEO_LANGUAGE_LABELS[v.language] ?? v.language;
+                                                    return (
+                                                      <button
+                                                        key={v.id}
+                                                        type="button"
+                                                        onClick={() => setPlayingLessonVideo({ video: v, contextLabel })}
+                                                        aria-label={`Watch ${v.audience === 'parent' ? 'parent guide' : 'video'} for ${lessonTopicOnly(chapterTitle)} (${languageLabel}${duration ? `, ${duration}` : ''})`}
+                                                        className="min-h-[36px] px-3 py-1.5 rounded-lg bg-[var(--accent-teal)] hover:opacity-90 text-white text-xs font-bold inline-flex items-center gap-1.5 cursor-pointer whitespace-nowrap"
+                                                      >
+                                                        <PlayCircle className="w-4 h-4 shrink-0" aria-hidden="true" />
+                                                        <span>{v.audience === 'parent' ? 'Parent guide' : 'Watch'}</span>
+                                                        <span className="hidden sm:inline font-normal opacity-90">· {languageLabel}{duration ? ` · ${duration}` : ''}</span>
+                                                      </button>
+                                                    );
+                                                  })}
+                                                </div>
+                                              );
+                                            })()}
+                                          </td>
+                                        </tr>
+                                      );
+                                    })}
+                                  </tbody>
+                                </table>
+                              </div>
+                            </div>
+                            )}
+                          </div>
+                        );
+                      })}
+                  </div>
+                    </div>
+                  )}
+                </section>
+
+                <section className="gs-card rounded-3xl overflow-hidden">
+                  <button
+                    type="button"
+                    onClick={() => toggleCourseCard('projects')}
+                    aria-expanded={Boolean(openCourseCards['projects'])}
+                    aria-controls="courses-card-projects"
+                    className="w-full flex items-start justify-between gap-4 p-5 sm:p-6 text-left cursor-pointer"
+                  >
+                    <span className="block">
+                      <span className="block font-display text-lg font-bold text-[var(--text-main)]">
+                        2. Subject-Wise Practical &amp; Weekend Projects Table
+                      </span>
+                      <span className="block text-xs text-[var(--text-muted)] mt-1">
+                      Detailed list of all chapter-sequenced practical projects
+                      from {activeChild.name}’s NIOS books, rotated across Saturday &amp; Sunday project slots on the
+                      timetable.
+                      </span>
+                    </span>
+                    <ChevronDown
+                      aria-hidden="true"
+                      className={`w-5 h-5 mt-1 shrink-0 text-[var(--accent-teal)] transition-transform duration-200 ${
+                        openCourseCards['projects'] ? 'rotate-180' : ''
+                      }`}
+                    />
+                  </button>
+                  {openCourseCards['projects'] && (
+                    <div id="courses-card-projects" className="px-5 sm:px-6 pb-6 space-y-4">
+                  <div className="space-y-3">
+                    {(() => {
+                      const projectRows = childCoursesAndProjectsData.allProjectRows
+                            .filter((proj) =>
+                              coursesSubjectFilter === 'ALL'
+                                ? true
+                                : proj.displaySubjectCode ===
+                                  coursesSubjectFilter
+                            );
+                      const groups: { code: string; name: string; rows: typeof projectRows }[] = [];
+                      projectRows.forEach((row) => {
+                        let group = groups.find(
+                          (g) => g.code === row.displaySubjectCode && g.name.toLowerCase() === row.displaySubjectName.toLowerCase()
+                        );
+                        if (!group) {
+                          group = { code: row.displaySubjectCode, name: row.displaySubjectName, rows: [] };
+                          groups.push(group);
+                        }
+                        group.rows.push(row);
+                      });
+                      return groups.map((group, groupIdx) => {
+                        const subjectKey = `pj:${group.code}:${group.name}`;
+                        const [chipTint, chipInk] = DAY_TINTS[groupIdx % DAY_TINTS.length];
+                        const isOpen = Boolean(openCourseSubjects[subjectKey]);
+                        return (
+                          <div
+                            key={`projects-${group.code}`}
+                            className="gs-subcard rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] overflow-hidden"
+                          >
+                            <button
+                              type="button"
+                              onClick={() => toggleCourseSubject(subjectKey)}
+                              aria-expanded={isOpen}
+                              className="w-full flex flex-wrap items-center justify-between gap-3 px-4 sm:px-5 py-4 text-left cursor-pointer"
+                              style={{ background: `color-mix(in srgb, ${chipTint} 40%, #f5f9ff)` }}
+                            >
+                              <span className="block">
+                                <SubjectCodeChip code={group.code} />
+                                <span className="block font-display text-base sm:text-lg font-bold" style={{ color: chipInk }}>
+                                  {displaySubjectName(group.name)}
+                                </span>
+                              </span>
+                              <span className="inline-flex items-center gap-2 text-xs font-mono font-semibold" style={{ color: chipInk }}>
+                                {group.rows.length} {group.rows.length === 1 ? 'Project' : 'Projects'}
+                                <ChevronDown
+                                  aria-hidden="true"
+                                  className={`w-5 h-5 transition-transform duration-200 ${
+                                    isOpen ? 'rotate-180' : ''
+                                  }`}
+                                />
+                              </span>
+                            </button>
+                            {isOpen && (
+                              <div className="mx-4 sm:mx-5 mb-4 sm:mb-5 border border-[var(--border-subtle)] rounded-xl overflow-hidden">
+                                <div className="overflow-x-auto">
+                                  <table className="w-full text-left border-collapse">
+                        <thead>
+                          <tr className="bg-[var(--bg-canvas)] border-b border-[var(--border-subtle)] text-[11px] font-semibold text-[var(--text-muted)] uppercase tracking-wider">
+                            <th className="py-3 px-4">Subject</th>
+                            <th className="py-3 px-4">
+                              Source Chapter / Lesson
+                            </th>
+                            <th className="py-3 px-4">
+                              Project Title &amp; Practical Activity Details
+                            </th>
+                            <th className="py-3 px-4">
+                              Timetable Weekend Schedule (Week {activeWeekNumber})
+                            </th>
+                            <th className="py-3 px-4">
+                              NIOS study book (PDF)
+                            </th>
+                          </tr>
+                        </thead>
+                                    <tbody className="divide-y divide-[var(--border-subtle)] text-xs sm:text-sm bg-[var(--bg-surface)]">
+                                      {group.rows.map((proj) => (
+                              <tr
+                                key={`${proj.displaySubjectCode}-${proj.id}`}
+                                className={`transition-colors align-top ${
+                                  proj.scheduledWeekendSlot
+                                    ? 'bg-[var(--accent-teal-soft)]/30 hover:bg-[var(--accent-teal-soft)]/50'
+                                    : 'hover:bg-[var(--bg-canvas)]/70'
+                                }`}
+                              >
+                                {/* Col 1: Subject */}
+                                <td className="py-3.5 px-4">
+                                  <span className="block">
+                                    <SubjectCodeChip code={proj.displaySubjectCode} />
+                                  </span>
+                                  <span className="font-semibold text-[var(--text-main)]">
+                                    {displaySubjectName(proj.displaySubjectName)}
+                                  </span>
+                                </td>
+
+                                {/* Col 2: Source Lesson */}
+                                <td className="py-3.5 px-4">
+                                  <span className="inline-block px-2 py-0.5 rounded bg-[var(--bg-canvas)] border border-[var(--border-subtle)] font-mono text-[11px] font-semibold text-[var(--text-main)] mb-1">
+                                    Project {proj.projectCycleIndex} of{' '}
+                                    {proj.totalProjectsForSubject} · Lesson{' '}
+                                    {proj.lessonNumber}
+                                  </span>
+                                  <span className="block text-xs text-[var(--text-muted)]">
+                                    {lessonTopicOnly(proj.lessonTitle)}
+                                  </span>
+                                </td>
+
+                                {/* Col 3: Project Title & Practical Notes */}
+                                <td className="py-3.5 px-4 max-w-md">
+                                  <span className="font-semibold text-[var(--text-main)] block">
+                                    {displayLessonTopic(proj.projectTitle)}
+                                  </span>
+                                  <span className="text-xs text-[var(--text-muted)] block mt-1 leading-relaxed whitespace-pre-line">
+                                    {cleanProjectNotes(proj.projectNotes)}
+                                  </span>
+                                </td>
+
+                                {/* Col 4: Weekend Timetable Schedule / Rotation */}
+                                <td className="py-3.5 px-4 font-mono text-xs">
+                                  {proj.scheduledWeekendSlot ? (
+                                    <div className="space-y-1">
+                                      <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-emerald-100 text-emerald-800 text-[11px] font-bold">
+                                        <CheckCircle2 className="w-3 h-3" />
+                                        <span>
+                                          Active in Week {activeWeekNumber}{' '}
+                                          Timetable
+                                        </span>
+                                      </span>
+                                      <span className="block text-[var(--text-main)] font-semibold">
+                                        {cleanLedBy(stripSubjectCodes(proj.scheduledWeekendSlot))}
+                                      </span>
+                                    </div>
+                                  ) : (
+                                    <div className="space-y-0.5">
+                                      <span className="inline-block px-2 py-0.5 rounded-md bg-[var(--bg-canvas)] border border-[var(--border-subtle)] text-[11px] text-[var(--text-muted)]">
+                                        Sat / Sun weekend rotation
+                                      </span>
+                                      <span className="block text-[11px] text-[var(--text-muted)]">
+                                        Guided by: {cleanLedBy(proj.subjectMentors)}
+                                      </span>
+                                    </div>
+                                  )}
+                                </td>
+
+                                {/* Col 5: PDF Link */}
+                                <td className="py-3.5 px-4">
+                                  {proj.pdfUrl ? (
+                                    <a
+                                      href={
+                                        proj.pageAnchor
+                                          ? `${proj.pdfUrl}#page=${proj.pageAnchor}`
+                                          : proj.pdfUrl
+                                      }
+                                      target="_blank"
+                                      rel="noopener noreferrer"
+                                      className="inline-flex items-center gap-1 text-xs font-semibold text-[var(--accent-teal)] hover:underline"
+                                    >
+                                      <span>
+                                        Open NIOS PDF
+                                        {proj.pageAnchor
+                                          ? ` (p.${proj.pageAnchor})`
+                                          : ''}
+                                      </span>
+                                      <ExternalLink className="w-3.5 h-3.5" />
+                                    </a>
+                                  ) : (
+                                    <span className="text-xs text-[var(--text-muted)]">
+                                      —
+                                    </span>
+                                  )}
+                                </td>
+                              </tr>
+                                      ))}
+                                    </tbody>
+                                  </table>
+                                </div>
+                              </div>
+                            )}
+                          </div>
+                        );
+                      });
+                    })()}
+                  </div>
+                    </div>
+                  )}
+                </section>
+
+                <section className="gs-card rounded-3xl overflow-hidden">
+                  <button
+                    type="button"
+                    onClick={() => toggleCourseCard('allocation')}
+                    aria-expanded={Boolean(openCourseCards['allocation'])}
+                    aria-controls="courses-card-allocation"
+                    className="w-full flex items-start justify-between gap-4 p-5 sm:p-6 text-left cursor-pointer"
+                  >
+                    <span className="block">
+                      <span className="block font-display text-lg font-bold text-[var(--text-main)]">
+                        3. Subject Curriculum &amp; Weekly Timetable Allocation
+                      </span>
+                      <span className="block text-xs text-[var(--text-muted)] mt-1">
                       Subjects assigned to {activeChild.name} for{' '}
                       {stripSubjectCodes(childCoursesAndProjectsData.stageLabel)} along with their
                       timetable hours, scheduled days, guiding mentors, and
                       associated weekend projects.
-                    </p>
-                  </div>
-
+                      </span>
+                    </span>
+                    <ChevronDown
+                      aria-hidden="true"
+                      className={`w-5 h-5 mt-1 shrink-0 text-[var(--accent-teal)] transition-transform duration-200 ${
+                        openCourseCards['allocation'] ? 'rotate-180' : ''
+                      }`}
+                    />
+                  </button>
+                  {openCourseCards['allocation'] && (
+                    <div id="courses-card-allocation" className="px-5 sm:px-6 pb-6 space-y-4">
                   <div className="border border-[var(--border-subtle)] rounded-xl overflow-hidden">
                     <div className="overflow-x-auto">
                       <table className="w-full text-left border-collapse">
@@ -2439,295 +2910,18 @@ export const FamilyDashboard: React.FC<FamilyDashboardProps> = ({
                       </table>
                     </div>
                   </div>
-                </div>
-
-                {/* NEW TABLE: Chapter Title, Mapped Subject Projects (Sat / Sun) & Video Link */}
-                <div className="space-y-4 pt-4 border-t border-[var(--border-subtle)]">
-                  <div>
-                    <h3 className="font-display text-lg font-bold text-[var(--text-main)]">
-                      Chapter-Wise Curriculum, Mapped Projects &amp; Video Links
-                    </h3>
-                    <p className="text-xs text-[var(--text-muted)]">
-                      Chapter-by-chapter breakdown for{' '}
-                      {stripSubjectCodes(childCoursesAndProjectsData.stageLabel)} subjects showing
-                      each chapter title, mapped weekend projects, and video
-                      lecture links.
-                    </p>
-                  </div>
-
-                  <div className="space-y-4">
-                    {childCoursesAndProjectsData.subjectRows
-                      .filter((sub) =>
-                        coursesSubjectFilter === 'ALL'
-                          ? true
-                          : sub.code === coursesSubjectFilter
-                      )
-                      .map((sub) => {
-                        const chapterList =
-                          sub.lessons.length > 0
-                            ? sub.lessons
-                            : [`${displaySubjectName(sub.name)} — Foundational Modules`];
-
-                        return (
-                          <div
-                            key={`chapter-video-table-${sub.code}`}
-                            className="gs-subcard rounded-2xl p-5 sm:p-6 space-y-3 border border-[var(--border-subtle)] bg-[var(--bg-surface)]"
-                          >
-                            <div className="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-[var(--border-subtle)]">
-                              <div>
-                                <SubjectCodeChip code={sub.code} />
-                                <h4 className="font-display text-base sm:text-lg font-bold text-[var(--text-main)]">
-                                  {displaySubjectName(sub.name)}
-                                </h4>
-                              </div>
-                              <span className="text-xs font-mono text-[var(--text-muted)]">
-                                {chapterList.length} Chapters
-                              </span>
-                            </div>
-
-                            <div className="border border-[var(--border-subtle)] rounded-xl overflow-hidden">
-                              <div className="overflow-x-auto">
-                                <table className="w-full text-left border-collapse">
-                                  <thead>
-                                    <tr className="bg-[var(--bg-canvas)] border-b border-[var(--border-subtle)] text-[11px] font-semibold text-[var(--text-muted)] uppercase tracking-wider">
-                                      <th className="py-3 px-4">
-                                        Chapter Title
-                                      </th>
-                                      <th className="py-3 px-4">
-                                        Mapped Subject Projects (Sat / Sun)
-                                      </th>
-                                      <th className="py-3 px-4">Video Link</th>
-                                    </tr>
-                                  </thead>
-                                  <tbody className="divide-y divide-[var(--border-subtle)] text-xs sm:text-sm bg-[var(--bg-surface)]">
-                                    {chapterList.map((chapterTitle, idx) => {
-                                      const lessonNumber = idx + 1;
-                                      const lessonMatchedProjects =
-                                        sub.projects.filter(
-                                          (p) => p.lessonNumber === lessonNumber
-                                        );
-
-                                      return (
-                                        <tr
-                                          key={`${sub.code}-ch-${lessonNumber}`}
-                                          className="hover:bg-[var(--bg-canvas)]/70 transition-colors align-top"
-                                        >
-                                          {/* Column 1: Chapter Title */}
-                                          <td className="py-3.5 px-4">
-                                            <span className="font-mono text-xs font-bold text-[var(--accent-teal)] block">
-                                              Lesson{' '}
-                                              {String(lessonNumber).padStart(
-                                                2,
-                                                '0'
-                                              )}
-                                            </span>
-                                            <span className="font-semibold text-[var(--text-main)]">
-                                              {lessonTopicOnly(chapterTitle)}
-                                            </span>
-                                          </td>
-
-                                          {/* Column 2: Mapped Subject Projects (Sat / Sun) */}
-                                          <td className="py-3.5 px-4">
-                                            {lessonMatchedProjects.length > 0 ? (
-                                              <div>
-                                                <span className="inline-block px-2 py-0.5 rounded bg-amber-100 border border-amber-300 text-amber-900 font-mono text-[11px] font-bold mb-1">
-                                                  {lessonMatchedProjects.length}{' '}
-                                                  Mapped Project
-                                                  {lessonMatchedProjects.length ===
-                                                  1
-                                                    ? ''
-                                                    : 's'}
-                                                </span>
-                                                <ul className="space-y-1 text-[11px] text-[var(--text-muted)]">
-                                                  {lessonMatchedProjects.map(
-                                                    (p) => (
-                                                      <li
-                                                        key={p.id}
-                                                        className="leading-snug"
-                                                      >
-                                                        •{' '}
-                                                        <span className="font-medium text-[var(--text-main)]">
-                                                          {displayLessonTopic(p.projectTitle)}
-                                                        </span>
-                                                      </li>
-                                                    )
-                                                  )}
-                                                </ul>
-                                              </div>
-                                            ) : sub.projects.length > 0 ? (
-                                              <span className="text-xs text-[var(--text-muted)]">
-                                                Covered via Sat/Sun subject
-                                                project cycle
-                                              </span>
-                                            ) : (
-                                              <span className="text-xs text-[var(--text-muted)]">
-                                                —
-                                              </span>
-                                            )}
-                                          </td>
-
-                                          {/* Column 3: Video Link */}
-                                          <td className="py-3.5 px-4">
-                                            <span className="inline-block px-2.5 py-1 rounded-md bg-[var(--bg-canvas)] border border-[var(--border-subtle)] font-mono text-[11px] text-[var(--text-muted)]">
-                                              No video link attached
-                                            </span>
-                                          </td>
-                                        </tr>
-                                      );
-                                    })}
-                                  </tbody>
-                                </table>
-                              </div>
-                            </div>
-                          </div>
-                        );
-                      })}
-                  </div>
-                </div>
-
-                {/* TABLE 2: Detailed Subject-Wise Projects Table */}
-                <div className="space-y-3 pt-4 border-t border-[var(--border-subtle)]">
-                  <div>
-                    <h3 className="font-display text-lg font-bold text-[var(--text-main)]">
-                      2. Subject-Wise Practical &amp; Weekend Projects Table
-                    </h3>
-                    <p className="text-xs text-[var(--text-muted)]">
-                      Detailed list of all chapter-sequenced practical projects
-                      from {activeChild.name}’s NIOS books, rotated across Saturday &amp; Sunday project slots on the
-                      timetable.
-                    </p>
-                  </div>
-
-                  <div className="border border-[var(--border-subtle)] rounded-xl overflow-hidden">
-                    <div className="overflow-x-auto">
-                      <table className="w-full text-left border-collapse">
-                        <thead>
-                          <tr className="bg-[var(--bg-canvas)] border-b border-[var(--border-subtle)] text-[11px] font-semibold text-[var(--text-muted)] uppercase tracking-wider">
-                            <th className="py-3 px-4">Subject</th>
-                            <th className="py-3 px-4">
-                              Source Chapter / Lesson
-                            </th>
-                            <th className="py-3 px-4">
-                              Project Title &amp; Practical Activity Details
-                            </th>
-                            <th className="py-3 px-4">
-                              Timetable Weekend Schedule (Week {activeWeekNumber})
-                            </th>
-                            <th className="py-3 px-4">
-                              NIOS study book (PDF)
-                            </th>
-                          </tr>
-                        </thead>
-                        <tbody className="divide-y divide-[var(--border-subtle)] text-xs sm:text-sm bg-[var(--bg-surface)]">
-                          {childCoursesAndProjectsData.allProjectRows
-                            .filter((proj) =>
-                              coursesSubjectFilter === 'ALL'
-                                ? true
-                                : proj.displaySubjectCode ===
-                                  coursesSubjectFilter
-                            )
-                            .map((proj) => (
-                              <tr
-                                key={`${proj.displaySubjectCode}-${proj.id}`}
-                                className={`transition-colors align-top ${
-                                  proj.scheduledWeekendSlot
-                                    ? 'bg-[var(--accent-teal-soft)]/30 hover:bg-[var(--accent-teal-soft)]/50'
-                                    : 'hover:bg-[var(--bg-canvas)]/70'
-                                }`}
-                              >
-                                {/* Col 1: Subject */}
-                                <td className="py-3.5 px-4">
-                                  <span className="block">
-                                    <SubjectCodeChip code={proj.displaySubjectCode} />
-                                  </span>
-                                  <span className="font-semibold text-[var(--text-main)]">
-                                    {displaySubjectName(proj.displaySubjectName)}
-                                  </span>
-                                </td>
-
-                                {/* Col 2: Source Lesson */}
-                                <td className="py-3.5 px-4">
-                                  <span className="inline-block px-2 py-0.5 rounded bg-[var(--bg-canvas)] border border-[var(--border-subtle)] font-mono text-[11px] font-semibold text-[var(--text-main)] mb-1">
-                                    Project {proj.projectCycleIndex} of{' '}
-                                    {proj.totalProjectsForSubject} · Lesson{' '}
-                                    {proj.lessonNumber}
-                                  </span>
-                                  <span className="block text-xs text-[var(--text-muted)]">
-                                    {lessonTopicOnly(proj.lessonTitle)}
-                                  </span>
-                                </td>
-
-                                {/* Col 3: Project Title & Practical Notes */}
-                                <td className="py-3.5 px-4 max-w-md">
-                                  <span className="font-semibold text-[var(--text-main)] block">
-                                    {displayLessonTopic(proj.projectTitle)}
-                                  </span>
-                                  <span className="text-xs text-[var(--text-muted)] block mt-1 leading-relaxed whitespace-pre-line">
-                                    {cleanProjectNotes(proj.projectNotes)}
-                                  </span>
-                                </td>
-
-                                {/* Col 4: Weekend Timetable Schedule / Rotation */}
-                                <td className="py-3.5 px-4 font-mono text-xs">
-                                  {proj.scheduledWeekendSlot ? (
-                                    <div className="space-y-1">
-                                      <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-emerald-100 text-emerald-800 text-[11px] font-bold">
-                                        <CheckCircle2 className="w-3 h-3" />
-                                        <span>
-                                          Active in Week {activeWeekNumber}{' '}
-                                          Timetable
-                                        </span>
-                                      </span>
-                                      <span className="block text-[var(--text-main)] font-semibold">
-                                        {cleanLedBy(stripSubjectCodes(proj.scheduledWeekendSlot))}
-                                      </span>
-                                    </div>
-                                  ) : (
-                                    <div className="space-y-0.5">
-                                      <span className="inline-block px-2 py-0.5 rounded-md bg-[var(--bg-canvas)] border border-[var(--border-subtle)] text-[11px] text-[var(--text-muted)]">
-                                        Sat / Sun weekend rotation
-                                      </span>
-                                      <span className="block text-[11px] text-[var(--text-muted)]">
-                                        Guided by: {cleanLedBy(proj.subjectMentors)}
-                                      </span>
-                                    </div>
-                                  )}
-                                </td>
-
-                                {/* Col 5: PDF Link */}
-                                <td className="py-3.5 px-4">
-                                  {proj.pdfUrl ? (
-                                    <a
-                                      href={
-                                        proj.pageAnchor
-                                          ? `${proj.pdfUrl}#page=${proj.pageAnchor}`
-                                          : proj.pdfUrl
-                                      }
-                                      target="_blank"
-                                      rel="noopener noreferrer"
-                                      className="inline-flex items-center gap-1 text-xs font-semibold text-[var(--accent-teal)] hover:underline"
-                                    >
-                                      <span>
-                                        Open NIOS PDF
-                                        {proj.pageAnchor
-                                          ? ` (p.${proj.pageAnchor})`
-                                          : ''}
-                                      </span>
-                                      <ExternalLink className="w-3.5 h-3.5" />
-                                    </a>
-                                  ) : (
-                                    <span className="text-xs text-[var(--text-muted)]">
-                                      —
-                                    </span>
-                                  )}
-                                </td>
-                              </tr>
-                            ))}
-                        </tbody>
-                      </table>
                     </div>
-                  </div>
-                </div>
+                  )}
+                </section>
+
+                {playingLessonVideo && (
+                  <LessonVideoPlayerDialog
+                    video={playingLessonVideo.video}
+                    contextLabel={playingLessonVideo.contextLabel}
+                    onClose={closeLessonVideo}
+                  />
+                )}
+
               </div>
             </div>
           ) : activeTab === 'activities' ? (

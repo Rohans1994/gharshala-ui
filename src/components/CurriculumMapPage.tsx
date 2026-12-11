@@ -880,39 +880,6 @@ export const CurriculumMapPage: React.FC<CurriculumMapPageProps> = ({
   return (
     <div className="min-h-screen bg-[var(--bg-canvas)] py-8 sm:py-12 px-4 sm:px-6 lg:px-8">
       <div className="max-w-6xl mx-auto space-y-8">
-        {/* Top Back Navigation & Official NIOS Source Verification Link */}
-        <div className="flex flex-wrap items-center justify-between gap-4">
-          <button
-            type="button"
-            onClick={onBackToLanding}
-            className="inline-flex items-center gap-2 text-xs sm:text-sm font-semibold text-[var(--accent-teal)] hover:underline cursor-pointer"
-          >
-            <ArrowLeft className="w-4 h-4" />
-            <span>Back to Home</span>
-          </button>
-
-          <div className="flex flex-wrap items-center gap-4">
-            <a
-              href={NIOS_OBE_ENGLISH_MEDIUM_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 text-xs font-mono font-semibold text-[var(--accent-teal)] hover:underline"
-            >
-              <span>NIOS OBE study material (Level A–C)</span>
-              <ExternalLink className="w-3.5 h-3.5" />
-            </a>
-            <a
-              href={NIOS_SECONDARY_COURSES_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 text-xs font-mono font-semibold text-[var(--accent-teal)] hover:underline"
-            >
-              <span>NIOS Secondary Courses (Class X)</span>
-              <ExternalLink className="w-3.5 h-3.5" />
-            </a>
-          </div>
-        </div>
-
         {/* Hero Section: Visual 4-Stage Curriculum Map & Interactive Level Progression */}
         <div className="gs-card rounded-3xl overflow-hidden">
           {/* Top Header (Single Full-Width Row) */}
@@ -990,7 +957,11 @@ export const CurriculumMapPage: React.FC<CurriculumMapPageProps> = ({
                         {lvl.shortLabel}
                       </span>
                     </div>
-                    <p className="font-display font-bold text-sm sm:text-base leading-snug">
+                    <p
+                      className={`font-display font-bold text-sm sm:text-base leading-snug ${
+                        isSelected ? 'text-white' : 'text-[var(--text-main)]'
+                      }`}
+                    >
                       {lvl.id === 'level-a'
                         ? 'Class 3 Equiv. · Min 4 Subj.'
                         : lvl.id === 'level-b'
@@ -1208,6 +1179,36 @@ export const CurriculumMapPage: React.FC<CurriculumMapPageProps> = ({
                   <strong className="text-[var(--text-main)]">Block Rule:</strong>{' '}
                   {activeLevel.maxBlockCap}
                 </span>
+              </div>
+
+              {/* Quick links (moved here from the top of the page) */}
+              <div className="pt-3 flex flex-wrap items-center gap-2">
+                <button
+                  type="button"
+                  onClick={onBackToLanding}
+                  className="gs-btn-outline inline-flex items-center gap-1.5 min-h-[40px] px-4 rounded-full text-xs sm:text-sm font-semibold text-[var(--accent-teal)] cursor-pointer"
+                >
+                  <ArrowLeft className="w-4 h-4" />
+                  <span>Back to Home</span>
+                </button>
+                <a
+                  href={NIOS_OBE_ENGLISH_MEDIUM_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="gs-btn-outline inline-flex items-center gap-1.5 min-h-[40px] px-4 rounded-full text-xs sm:text-sm font-semibold text-[var(--accent-teal)]"
+                >
+                  <span>NIOS OBE study material (Level A–C)</span>
+                  <ExternalLink className="w-3.5 h-3.5" />
+                </a>
+                <a
+                  href={NIOS_SECONDARY_COURSES_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="gs-btn-outline inline-flex items-center gap-1.5 min-h-[40px] px-4 rounded-full text-xs sm:text-sm font-semibold text-[var(--accent-teal)]"
+                >
+                  <span>NIOS Secondary Courses (Class X)</span>
+                  <ExternalLink className="w-3.5 h-3.5" />
+                </a>
               </div>
             </div>
 
